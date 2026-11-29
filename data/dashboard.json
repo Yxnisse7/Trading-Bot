@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:16:20.741757+01:00",
+  "updated_at": "2026-11-30T00:21:22.370980+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -8107,7 +8107,7 @@
     }
   },
   "state": {
-    "last_scan": "2026-11-29T23:16:13Z",
+    "last_scan": "2026-11-29T23:21:16Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-11-29T23:06:09Z",
     "last_track": "2026-11-28T17:56:02Z",
@@ -21938,18 +21938,18 @@
           "entry": 3664.39990234375,
           "risk": 62.357718,
           "stop": 3602.042184,
-          "status": "open",
-          "reason": null,
-          "exit_ts": null,
-          "exit": null,
-          "last": 3679.89990234375,
-          "r_topstep": null,
-          "r_bot": null
+          "status": "closed",
+          "reason": "heure",
+          "exit_ts": 1795806000,
+          "exit": 3679.89990234375,
+          "last": null,
+          "r_topstep": 0.2439,
+          "r_bot": 0.2368
         }
       ],
-      "checked_hour": "2026-11-29T22:00:00Z",
-      "n": 30,
-      "mean_r": 0.4875,
+      "checked_hour": "2026-11-29T23:00:00Z",
+      "n": 31,
+      "mean_r": 0.4796,
       "live": false
     },
     "creux_repris_15m:nasdaq": {
@@ -22635,12 +22635,27 @@
           "last": null,
           "r_topstep": -1.0044,
           "r_bot": -1.0132
+        },
+        {
+          "entry_ts": 1795792500,
+          "entry_at": "2026-11-27T15:15:00Z",
+          "direction": "long",
+          "entry": 26378.5,
+          "risk": 180.034602,
+          "stop": 26198.465398,
+          "status": "closed",
+          "reason": "heure",
+          "exit_ts": 1795994100,
+          "exit": 26807.25,
+          "last": null,
+          "r_topstep": 2.3767,
+          "r_bot": 2.3668
         }
       ],
       "live": false,
-      "checked_hour": "2026-11-29T22:00:00Z",
-      "n": 45,
-      "mean_r": -0.222
+      "checked_hour": "2026-11-29T23:00:00Z",
+      "n": 46,
+      "mean_r": -0.1655
     },
     "noise_area:nasdaq": {
       "strategy": "noise_area",
@@ -23201,7 +23216,7 @@
         }
       ],
       "live": false,
-      "checked_hour": "2026-11-29T22:00:00Z",
+      "checked_hour": "2026-11-29T23:00:00Z",
       "n": 36,
       "mean_r": 0.2584
     },
@@ -23977,7 +23992,7 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-11-27T18:00:00Z",
+      "checked_hour": "2026-11-29T23:00:00Z",
       "n": 39,
       "mean_r": 0.2361
     },
@@ -24750,15 +24765,15 @@
         }
       ],
       "live": false,
-      "checked_hour": "2026-11-29T22:00:00Z",
+      "checked_hour": "2026-11-29T23:00:00Z",
       "n": 25,
       "mean_r": -0.2987,
       "levels": {
         "kind": "window",
         "from": 1795647600,
         "to": 1795680000,
-        "entry": 3619.800048828125,
-        "stop": 3583.602
+        "entry": 3618.5,
+        "stop": 3582.315
       }
     },
     "cassure_williams:bitcoin": {
@@ -25078,7 +25093,7 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-11-29T23:00:00Z",
+      "checked_hour": "2026-11-29T23:15:00Z",
       "n": 16,
       "mean_r": -0.385,
       "levels": {
@@ -25222,7 +25237,7 @@
     }
   },
   "drift": {
-    "updated_at": "2026-11-29T22:06:00Z",
+    "updated_at": "2026-11-29T23:21:16Z",
     "cells": {
       "donchian_1h:bitcoin": {
         "n": 40,
@@ -25269,19 +25284,19 @@
         "since_status": "2026-10-13T14:01:13Z"
       },
       "donchian_day:gold": {
-        "n": 30,
-        "cum_r": 14.6246,
+        "n": 31,
+        "cum_r": 14.8685,
         "dd_r": 2.8658,
         "ref_n": 482,
         "ref_mean_r": 0.0882,
-        "cum_pct": 0.9722,
-        "dd_pct": 0.1384,
+        "cum_pct": 0.973,
+        "dd_pct": 0.125,
         "status": "dans la norme",
         "band": {
-          "cum_p5": -6.719,
-          "cum_p50": 2.714,
-          "cum_p95": 12.631,
-          "dd_p95": 9.476
+          "cum_p5": -6.607,
+          "cum_p50": 2.692,
+          "cum_p95": 13.135,
+          "dd_p95": 9.624
         },
         "label": "Donchian fermé chaque soir · or",
         "ref_period": [
@@ -25291,19 +25306,19 @@
         "since_status": "2026-10-13T20:10:37Z"
       },
       "creux_repris_15m:nasdaq": {
-        "n": 45,
-        "cum_r": -9.9889,
+        "n": 46,
+        "cum_r": -7.6122,
         "dd_r": 24.0196,
         "ref_n": 661,
         "ref_mean_r": 0.0933,
-        "cum_pct": 0.0968,
-        "dd_pct": 0.9906,
+        "cum_pct": 0.1446,
+        "dd_pct": 0.991,
         "status": "décroché",
         "band": {
-          "cum_p5": -13.241,
-          "cum_p50": 3.758,
-          "cum_p95": 22.796,
-          "dd_p95": 18.698
+          "cum_p5": -13.529,
+          "cum_p50": 3.967,
+          "cum_p95": 23.064,
+          "dd_p95": 18.924
         },
         "label": "creux_repris_15m:nasdaq",
         "ref_period": [
