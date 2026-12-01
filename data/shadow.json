@@ -91,7 +91,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796129460
+        "last_ts": 1796129700
       }
     }
   },
@@ -187,7 +187,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796129460
+        "last_ts": 1796129700
       }
     }
   },
@@ -283,7 +283,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796129460
+        "last_ts": 1796129700
       }
     }
   },
@@ -378,7 +378,7 @@
           "0.8": true,
           "1.0": false
         },
-        "last_ts": 1796129460
+        "last_ts": 1796129700
       }
     }
   },
@@ -460,6 +460,102 @@
         "source": "essai 29"
       },
       "price_time": "2026-12-01T12:55:00Z",
+      "variant": "horizon_3h",
+      "exc": {
+        "mfe": 0.0,
+        "mae": 0.0718,
+        "armed": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "be": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "last_ts": null
+      }
+    }
+  },
+  {
+    "id": "784f49d4d1",
+    "asset": "nasdaq",
+    "asset_label": "Nasdaq 100 (NQ)",
+    "direction": "long",
+    "entry": 27320.75,
+    "take_profit": 27738.0,
+    "stop_loss": 27181.5,
+    "risk_reward": 3.0,
+    "confidence": "fort",
+    "score": 7.25,
+    "criteria": [
+      "adx",
+      "pdhl",
+      "rsi",
+      "trend_15m",
+      "trend_1h",
+      "trend_5m",
+      "vwap"
+    ],
+    "rationale": "Achat : tendance forte (ADX), cassure des extrêmes de la veille, RSI en momentum, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 231.94 (0.85 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 3 h ≈ 50%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+    "news_context": "actualité à surveiller (score 2) : Euro zone inflation eases from three-year high — but rate hike still looms",
+    "created_at": "2026-12-01T13:05:51Z",
+    "expires_at": "2026-12-02T13:05:51Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 231.942308,
+    "source": "shadow",
+    "horizon": "24h",
+    "horizon_minutes": 1440,
+    "meta": {
+      "tick": 0.25,
+      "details": {
+        "trend_5m": "EMA20 27273.14 / EMA50 27203.96 (15 min)",
+        "trend_15m": "EMA20 27197.86 / EMA50 26972.54",
+        "trend_1h": "prix vs EMA20 1 h 26824.21",
+        "adx": "ADX15 30.2 (+DI 28.6 / -DI 11.8)",
+        "vwap": "VWAP jour 27204.17",
+        "rsi": "RSI14 5 min 59.9",
+        "macd": "histogramme MACD 5.5921",
+        "level": "support 27040.75 / résistance -",
+        "volume": "z-score volume -1.66",
+        "pdhl": "veille : haut 27239.50 / bas 26870.25",
+        "corr": "VIX +0.3 % sur 15 min"
+      },
+      "support": 27040.75,
+      "resistance": null,
+      "atr_5m": 53.939893762714235,
+      "atr_ratio": 0.635791453838165,
+      "hourly_range_pct": 0.849,
+      "adx_15m": 30.16604817207454,
+      "sigma_5m": 0.0012099871359507884,
+      "p_resolution": 0.5036666666666667,
+      "p_tp_neutral": 0.16633333333333333,
+      "activity_ratio": null,
+      "base_minutes": 15,
+      "ctx": {
+        "adx": 30.17,
+        "rsi_dir": 59.91,
+        "vwap_ext": 0.5026,
+        "ema_ext": 0.2053,
+        "atr_ratio": 0.636,
+        "range_pct": 0.849,
+        "cost_r": 0.0295,
+        "us_open_min": -84.2,
+        "weekday": 1
+      },
+      "exit_override": {
+        "stop_x": 1.5,
+        "target_x": 3.0,
+        "minutes": 1440,
+        "source": "essai 29"
+      },
+      "price_time": "2026-12-01T13:00:00Z",
       "variant": "horizon_3h"
     }
   }
