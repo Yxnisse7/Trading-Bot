@@ -91,7 +91,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796111760
+        "last_ts": 1796112060
       }
     }
   },
@@ -187,7 +187,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796111760
+        "last_ts": 1796112060
       }
     }
   },
@@ -283,7 +283,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796111760
+        "last_ts": 1796112060
       }
     }
   },
@@ -378,7 +378,7 @@
           "0.8": true,
           "1.0": false
         },
-        "last_ts": 1796111760
+        "last_ts": 1796112060
       }
     }
   },
@@ -469,10 +469,10 @@
       "filters_checked": true,
       "variant": "modele_arbres",
       "exc": {
-        "mfe": 0.2597,
+        "mfe": 0.6364,
         "mae": 0.0649,
         "armed": {
-          "0.5": false,
+          "0.5": true,
           "0.8": false,
           "1.0": false
         },
@@ -481,7 +481,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796111760
+        "last_ts": 1796112060
       }
     }
   },
@@ -573,7 +573,7 @@
       "filters_checked": true,
       "variant": "modele_arbres",
       "exc": {
-        "mfe": 0.0519,
+        "mfe": 0.0779,
         "mae": 0.0,
         "armed": {
           "0.5": false,
@@ -668,6 +668,110 @@
         "minutes depuis l'ouverture américaine : plus de 30 min avant l'ouverture US"
       ],
       "model_r": -0.0941,
+      "filters": [
+        "filtre_contexte",
+        "modele_arbres",
+        "bot_en_ombre"
+      ],
+      "filters_checked": true,
+      "variant": "modele_arbres",
+      "exc": {
+        "mfe": 0.0,
+        "mae": 0.1169,
+        "armed": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "be": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "last_ts": null
+      }
+    }
+  },
+  {
+    "id": "0cd78acde5",
+    "asset": "gold",
+    "asset_label": "Or (XAU/USD)",
+    "direction": "long",
+    "entry": 3673.9,
+    "take_profit": 3685.6,
+    "stop_loss": 3666.1,
+    "risk_reward": 1.5,
+    "confidence": "fort",
+    "score": 7.25,
+    "criteria": [
+      "adx",
+      "corr",
+      "level",
+      "rsi",
+      "trend_15m",
+      "trend_1h",
+      "trend_5m",
+      "vwap"
+    ],
+    "rationale": "Achat : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 19.50 (0.53 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 70%.",
+    "news_context": "actualité calme sur les 2 dernières heures",
+    "created_at": "2026-12-01T08:11:18Z",
+    "expires_at": "2026-12-01T09:11:18Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 19.499989,
+    "source": "shadow",
+    "horizon": "1h",
+    "horizon_minutes": 60,
+    "meta": {
+      "tick": 0.1,
+      "details": {
+        "trend_5m": "EMA20 3669.70 / EMA50 3662.88 (5 min)",
+        "trend_15m": "EMA20 3662.69 / EMA50 3657.90",
+        "trend_1h": "prix vs EMA20 1 h 3660.63",
+        "adx": "ADX15 24.1 (+DI 29.8 / -DI 16.1)",
+        "vwap": "VWAP jour 3647.46",
+        "rsi": "RSI14 5 min 59.5",
+        "macd": "histogramme MACD 0.1155",
+        "level": "support 3672.60 / résistance 3686.90",
+        "volume": "z-score volume -1.47",
+        "pdhl": "veille : haut 3731.30 / bas 3634.60",
+        "activity": "activité de l'heure 1.05× la moyenne",
+        "corr": "DXY -0.17 % sur 1 h"
+      },
+      "support": 3672.60009765625,
+      "resistance": 3686.89990234375,
+      "atr_5m": 4.670560893553153,
+      "atr_ratio": 0.8992967554196509,
+      "hourly_range_pct": 0.5308,
+      "adx_15m": 24.071424984243013,
+      "sigma_5m": 0.0009825416817157806,
+      "p_resolution": 0.703,
+      "p_tp_neutral": 0.2633333333333333,
+      "activity_ratio": 1.051,
+      "base_minutes": 5,
+      "ctx": {
+        "adx": 24.07,
+        "rsi_dir": 59.47,
+        "vwap_ext": 1.356,
+        "ema_ext": 0.2154,
+        "atr_ratio": 0.899,
+        "activity": 1.051,
+        "range_pct": 0.5308,
+        "cost_r": 0.0942,
+        "us_open_min": -378.7,
+        "weekday": 1
+      },
+      "price_time": "2026-12-01T08:05:00Z",
+      "ctx_avoid": [
+        "volatilité du moment / moyenne 24 h : bas (< 1,08)",
+        "minutes depuis l'ouverture américaine : plus de 30 min avant l'ouverture US"
+      ],
+      "model_r": -0.0897,
       "filters": [
         "filtre_contexte",
         "modele_arbres",
