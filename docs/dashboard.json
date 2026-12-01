@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:16:21.108549+01:00",
+  "updated_at": "2026-12-01T18:21:17.063387+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2121,15 +2121,15 @@
       "avg_pnl_pct": -0.0427
     },
     "shadow": {
-      "n": 2101,
+      "n": 2102,
       "tp": 588,
-      "sl": 1133,
+      "sl": 1134,
       "expired": 380,
-      "win_rate": 0.34166182452062754,
+      "win_rate": 0.34146341463414637,
       "neutral_win_rate": 0.3627,
-      "edge": -0.021,
-      "pnl_pct": -71.4572,
-      "avg_pnl_pct": -0.034
+      "edge": -0.0212,
+      "pnl_pct": -71.5785,
+      "avg_pnl_pct": -0.0341
     },
     "open": 4,
     "open_shadow": 23
@@ -2169,15 +2169,15 @@
       "avg_pnl_pct": 0.0
     },
     "shadow": {
-      "n": 2101,
+      "n": 2102,
       "tp": 588,
-      "sl": 1133,
+      "sl": 1134,
       "expired": 380,
-      "win_rate": 0.34166182452062754,
+      "win_rate": 0.34146341463414637,
       "neutral_win_rate": 0.3627,
-      "edge": -0.021,
-      "pnl_pct": -71.4572,
-      "avg_pnl_pct": -0.034
+      "edge": -0.0212,
+      "pnl_pct": -71.5785,
+      "avg_pnl_pct": -0.0341
     }
   },
   "by_horizon": {
@@ -2277,15 +2277,15 @@
         "avg_pnl_pct": -0.0182
       },
       "shadow": {
-        "n": 150,
+        "n": 151,
         "tp": 46,
-        "sl": 86,
+        "sl": 87,
         "expired": 18,
-        "win_rate": 0.3484848484848485,
-        "neutral_win_rate": 0.4124,
-        "edge": -0.0639,
-        "pnl_pct": -1.9157,
-        "avg_pnl_pct": -0.0128
+        "win_rate": 0.3458646616541353,
+        "neutral_win_rate": 0.4126,
+        "edge": -0.0667,
+        "pnl_pct": -2.037,
+        "avg_pnl_pct": -0.0135
       },
       "open": 0,
       "session_utc": [
@@ -2509,14 +2509,14 @@
       "label": "Tendance 5 min",
       "weight": 1.0,
       "stats": {
-        "n": 2090,
+        "n": 2091,
         "tp": 600,
-        "sl": 1128,
+        "sl": 1129,
         "expired": 362,
-        "win_rate": 0.3472222222222222,
-        "neutral_win_rate": 0.3602,
-        "edge": -0.013,
-        "pnl_pct": -64.9377,
+        "win_rate": 0.3470213996529786,
+        "neutral_win_rate": 0.3603,
+        "edge": -0.0133,
+        "pnl_pct": -65.059,
         "avg_pnl_pct": -0.0311
       },
       "by_source": {
@@ -2554,18 +2554,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 1910,
+          "n": 1911,
           "tp": 546,
-          "sl": 1038,
+          "sl": 1039,
           "expired": 326,
-          "win_rate": 0.3446969696969697,
+          "win_rate": 0.3444794952681388,
           "neutral_win_rate": 0.3593,
-          "edge": -0.0146,
-          "pnl_pct": -58.4837,
-          "avg_pnl_pct": -0.0306
+          "edge": -0.0148,
+          "pnl_pct": -58.605,
+          "avg_pnl_pct": -0.0307
         }
       },
       "last_trades": [
+        {
+          "id": "c4b0e47eec",
+          "asset": "sp500",
+          "asset_label": "S&P 500 (ES)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 7411.0,
+          "take_profit": 7421.0,
+          "stop_loss": 7402.75,
+          "risk_reward": 1.21,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1213,
+          "pnl_gross_pct": -0.1113,
+          "duration_minutes": 10,
+          "close_price": 7402.75,
+          "created_at": "2026-12-01T16:56:14Z",
+          "closed_at": "2026-12-01T17:07:00Z",
+          "created_local": "01/12 17:56",
+          "expires_at": "2026-12-01T17:56:14Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 28.12 (0.38 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 97%.",
+          "news_context": "actualité à surveiller (score 2) : These small-cap stocks are relatively cheap and expected to soar, analysts say",
+          "manual_exit": null
+        },
         {
           "id": "2240728e06",
           "asset": "oil",
@@ -2808,42 +2842,6 @@
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.82 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 74%.",
           "news_context": "actualité à surveiller (score 1) : Gold’s rebound: what the data says ahead of the December FOMC",
           "manual_exit": null
-        },
-        {
-          "id": "86be8cd73b",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 3634.6,
-          "take_profit": 3622.5,
-          "stop_loss": 3642.7,
-          "risk_reward": 1.49,
-          "confidence": "fort",
-          "score": 7.25,
-          "criteria": [
-            "adx",
-            "corr",
-            "level",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.3129,
-          "pnl_gross_pct": 0.3329,
-          "duration_minutes": 24,
-          "close_price": 3622.5,
-          "created_at": "2026-12-01T15:51:04Z",
-          "closed_at": "2026-12-01T16:16:00Z",
-          "created_local": "01/12 16:51",
-          "expires_at": "2026-12-01T16:51:04Z",
-          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 20.18 (0.56 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
-          "news_context": "actualité à surveiller (score 2) : Gold’s rebound: what the data says ahead of the December FOMC",
-          "manual_exit": null
         }
       ]
     },
@@ -2852,14 +2850,14 @@
       "label": "Tendance 15 min",
       "weight": 1.0,
       "stats": {
-        "n": 2299,
+        "n": 2300,
         "tp": 646,
-        "sl": 1234,
+        "sl": 1235,
         "expired": 419,
-        "win_rate": 0.34361702127659577,
+        "win_rate": 0.3434343434343434,
         "neutral_win_rate": 0.3636,
-        "edge": -0.02,
-        "pnl_pct": -79.7875,
+        "edge": -0.0202,
+        "pnl_pct": -79.9088,
         "avg_pnl_pct": -0.0347
       },
       "by_source": {
@@ -2897,18 +2895,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2101,
+          "n": 2102,
           "tp": 588,
-          "sl": 1133,
+          "sl": 1134,
           "expired": 380,
-          "win_rate": 0.34166182452062754,
+          "win_rate": 0.34146341463414637,
           "neutral_win_rate": 0.3627,
-          "edge": -0.021,
-          "pnl_pct": -71.4572,
-          "avg_pnl_pct": -0.034
+          "edge": -0.0212,
+          "pnl_pct": -71.5785,
+          "avg_pnl_pct": -0.0341
         }
       },
       "last_trades": [
+        {
+          "id": "c4b0e47eec",
+          "asset": "sp500",
+          "asset_label": "S&P 500 (ES)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 7411.0,
+          "take_profit": 7421.0,
+          "stop_loss": 7402.75,
+          "risk_reward": 1.21,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1213,
+          "pnl_gross_pct": -0.1113,
+          "duration_minutes": 10,
+          "close_price": 7402.75,
+          "created_at": "2026-12-01T16:56:14Z",
+          "closed_at": "2026-12-01T17:07:00Z",
+          "created_local": "01/12 17:56",
+          "expires_at": "2026-12-01T17:56:14Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 28.12 (0.38 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 97%.",
+          "news_context": "actualité à surveiller (score 2) : These small-cap stocks are relatively cheap and expected to soar, analysts say",
+          "manual_exit": null
+        },
         {
           "id": "2240728e06",
           "asset": "oil",
@@ -3151,40 +3183,6 @@
           "rationale": "Vente : tendance forte (ADX), niveau clé favorable, cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 20.20 (0.56 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
           "news_context": "actualité à surveiller (score 2) : Gold’s rebound: what the data says ahead of the December FOMC",
           "manual_exit": null
-        },
-        {
-          "id": "2d47eed6b3",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 86.38,
-          "take_profit": 86.87,
-          "stop_loss": 86.05,
-          "risk_reward": 1.48,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.5373,
-          "pnl_gross_pct": 0.5673,
-          "duration_minutes": 35,
-          "close_price": 86.87,
-          "created_at": "2026-12-01T15:56:10Z",
-          "closed_at": "2026-12-01T16:32:00Z",
-          "created_local": "01/12 16:56",
-          "expires_at": "2026-12-01T16:56:10Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.82 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 74%.",
-          "news_context": "actualité à surveiller (score 1) : Gold’s rebound: what the data says ahead of the December FOMC",
-          "manual_exit": null
         }
       ]
     },
@@ -3193,14 +3191,14 @@
       "label": "Tendance 1 h",
       "weight": 1.0,
       "stats": {
-        "n": 2273,
+        "n": 2274,
         "tp": 638,
-        "sl": 1222,
+        "sl": 1223,
         "expired": 413,
-        "win_rate": 0.34301075268817205,
+        "win_rate": 0.34282643739924773,
         "neutral_win_rate": 0.3634,
-        "edge": -0.0204,
-        "pnl_pct": -77.9673,
+        "edge": -0.0206,
+        "pnl_pct": -78.0886,
         "avg_pnl_pct": -0.0343
       },
       "by_source": {
@@ -3238,18 +3236,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2075,
+          "n": 2076,
           "tp": 580,
-          "sl": 1121,
+          "sl": 1122,
           "expired": 374,
-          "win_rate": 0.3409758965314521,
+          "win_rate": 0.3407755581668625,
           "neutral_win_rate": 0.3625,
-          "edge": -0.0215,
-          "pnl_pct": -69.637,
+          "edge": -0.0217,
+          "pnl_pct": -69.7583,
           "avg_pnl_pct": -0.0336
         }
       },
       "last_trades": [
+        {
+          "id": "c4b0e47eec",
+          "asset": "sp500",
+          "asset_label": "S&P 500 (ES)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 7411.0,
+          "take_profit": 7421.0,
+          "stop_loss": 7402.75,
+          "risk_reward": 1.21,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1213,
+          "pnl_gross_pct": -0.1113,
+          "duration_minutes": 10,
+          "close_price": 7402.75,
+          "created_at": "2026-12-01T16:56:14Z",
+          "closed_at": "2026-12-01T17:07:00Z",
+          "created_local": "01/12 17:56",
+          "expires_at": "2026-12-01T17:56:14Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 28.12 (0.38 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 97%.",
+          "news_context": "actualité à surveiller (score 2) : These small-cap stocks are relatively cheap and expected to soar, analysts say",
+          "manual_exit": null
+        },
         {
           "id": "2240728e06",
           "asset": "oil",
@@ -3492,40 +3524,6 @@
           "rationale": "Vente : tendance forte (ADX), niveau clé favorable, cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 20.20 (0.56 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
           "news_context": "actualité à surveiller (score 2) : Gold’s rebound: what the data says ahead of the December FOMC",
           "manual_exit": null
-        },
-        {
-          "id": "2d47eed6b3",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 86.38,
-          "take_profit": 86.87,
-          "stop_loss": 86.05,
-          "risk_reward": 1.48,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.5373,
-          "pnl_gross_pct": 0.5673,
-          "duration_minutes": 35,
-          "close_price": 86.87,
-          "created_at": "2026-12-01T15:56:10Z",
-          "closed_at": "2026-12-01T16:32:00Z",
-          "created_local": "01/12 16:56",
-          "expires_at": "2026-12-01T16:56:10Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.82 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 74%.",
-          "news_context": "actualité à surveiller (score 1) : Gold’s rebound: what the data says ahead of the December FOMC",
-          "manual_exit": null
         }
       ]
     },
@@ -3534,14 +3532,14 @@
       "label": "Force de tendance (ADX)",
       "weight": 1.0,
       "stats": {
-        "n": 2299,
+        "n": 2300,
         "tp": 646,
-        "sl": 1234,
+        "sl": 1235,
         "expired": 419,
-        "win_rate": 0.34361702127659577,
+        "win_rate": 0.3434343434343434,
         "neutral_win_rate": 0.3636,
-        "edge": -0.02,
-        "pnl_pct": -79.7875,
+        "edge": -0.0202,
+        "pnl_pct": -79.9088,
         "avg_pnl_pct": -0.0347
       },
       "by_source": {
@@ -3579,18 +3577,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2101,
+          "n": 2102,
           "tp": 588,
-          "sl": 1133,
+          "sl": 1134,
           "expired": 380,
-          "win_rate": 0.34166182452062754,
+          "win_rate": 0.34146341463414637,
           "neutral_win_rate": 0.3627,
-          "edge": -0.021,
-          "pnl_pct": -71.4572,
-          "avg_pnl_pct": -0.034
+          "edge": -0.0212,
+          "pnl_pct": -71.5785,
+          "avg_pnl_pct": -0.0341
         }
       },
       "last_trades": [
+        {
+          "id": "c4b0e47eec",
+          "asset": "sp500",
+          "asset_label": "S&P 500 (ES)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 7411.0,
+          "take_profit": 7421.0,
+          "stop_loss": 7402.75,
+          "risk_reward": 1.21,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1213,
+          "pnl_gross_pct": -0.1113,
+          "duration_minutes": 10,
+          "close_price": 7402.75,
+          "created_at": "2026-12-01T16:56:14Z",
+          "closed_at": "2026-12-01T17:07:00Z",
+          "created_local": "01/12 17:56",
+          "expires_at": "2026-12-01T17:56:14Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 28.12 (0.38 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 97%.",
+          "news_context": "actualité à surveiller (score 2) : These small-cap stocks are relatively cheap and expected to soar, analysts say",
+          "manual_exit": null
+        },
         {
           "id": "2240728e06",
           "asset": "oil",
@@ -3833,40 +3865,6 @@
           "rationale": "Vente : tendance forte (ADX), niveau clé favorable, cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 20.20 (0.56 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
           "news_context": "actualité à surveiller (score 2) : Gold’s rebound: what the data says ahead of the December FOMC",
           "manual_exit": null
-        },
-        {
-          "id": "2d47eed6b3",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 86.38,
-          "take_profit": 86.87,
-          "stop_loss": 86.05,
-          "risk_reward": 1.48,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.5373,
-          "pnl_gross_pct": 0.5673,
-          "duration_minutes": 35,
-          "close_price": 86.87,
-          "created_at": "2026-12-01T15:56:10Z",
-          "closed_at": "2026-12-01T16:32:00Z",
-          "created_local": "01/12 16:56",
-          "expires_at": "2026-12-01T16:56:10Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.82 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 74%.",
-          "news_context": "actualité à surveiller (score 1) : Gold’s rebound: what the data says ahead of the December FOMC",
-          "manual_exit": null
         }
       ]
     },
@@ -3875,14 +3873,14 @@
       "label": "VWAP",
       "weight": 0.75,
       "stats": {
-        "n": 2246,
+        "n": 2247,
         "tp": 634,
-        "sl": 1207,
+        "sl": 1208,
         "expired": 405,
-        "win_rate": 0.34437805540467137,
+        "win_rate": 0.34419109663409336,
         "neutral_win_rate": 0.3625,
-        "edge": -0.0181,
-        "pnl_pct": -74.9384,
+        "edge": -0.0183,
+        "pnl_pct": -75.0597,
         "avg_pnl_pct": -0.0334
       },
       "by_source": {
@@ -3920,18 +3918,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2050,
+          "n": 2051,
           "tp": 576,
-          "sl": 1108,
+          "sl": 1109,
           "expired": 366,
-          "win_rate": 0.342042755344418,
-          "neutral_win_rate": 0.3615,
-          "edge": -0.0195,
-          "pnl_pct": -67.2245,
+          "win_rate": 0.34183976261127597,
+          "neutral_win_rate": 0.3616,
+          "edge": -0.0198,
+          "pnl_pct": -67.3458,
           "avg_pnl_pct": -0.0328
         }
       },
       "last_trades": [
+        {
+          "id": "c4b0e47eec",
+          "asset": "sp500",
+          "asset_label": "S&P 500 (ES)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 7411.0,
+          "take_profit": 7421.0,
+          "stop_loss": 7402.75,
+          "risk_reward": 1.21,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1213,
+          "pnl_gross_pct": -0.1113,
+          "duration_minutes": 10,
+          "close_price": 7402.75,
+          "created_at": "2026-12-01T16:56:14Z",
+          "closed_at": "2026-12-01T17:07:00Z",
+          "created_local": "01/12 17:56",
+          "expires_at": "2026-12-01T17:56:14Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 28.12 (0.38 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 97%.",
+          "news_context": "actualité à surveiller (score 2) : These small-cap stocks are relatively cheap and expected to soar, analysts say",
+          "manual_exit": null
+        },
         {
           "id": "2240728e06",
           "asset": "oil",
@@ -4174,40 +4206,6 @@
           "rationale": "Vente : tendance forte (ADX), niveau clé favorable, cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 20.20 (0.56 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
           "news_context": "actualité à surveiller (score 2) : Gold’s rebound: what the data says ahead of the December FOMC",
           "manual_exit": null
-        },
-        {
-          "id": "2d47eed6b3",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 86.38,
-          "take_profit": 86.87,
-          "stop_loss": 86.05,
-          "risk_reward": 1.48,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.5373,
-          "pnl_gross_pct": 0.5673,
-          "duration_minutes": 35,
-          "close_price": 86.87,
-          "created_at": "2026-12-01T15:56:10Z",
-          "closed_at": "2026-12-01T16:32:00Z",
-          "created_local": "01/12 16:56",
-          "expires_at": "2026-12-01T16:56:10Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.82 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 74%.",
-          "news_context": "actualité à surveiller (score 1) : Gold’s rebound: what the data says ahead of the December FOMC",
-          "manual_exit": null
         }
       ]
     },
@@ -4216,14 +4214,14 @@
       "label": "RSI",
       "weight": 1.0,
       "stats": {
-        "n": 1786,
+        "n": 1787,
         "tp": 522,
-        "sl": 954,
+        "sl": 955,
         "expired": 310,
-        "win_rate": 0.35365853658536583,
+        "win_rate": 0.35341909275558564,
         "neutral_win_rate": 0.3612,
-        "edge": -0.0075,
-        "pnl_pct": -46.72,
+        "edge": -0.0078,
+        "pnl_pct": -46.8413,
         "avg_pnl_pct": -0.0262
       },
       "by_source": {
@@ -4261,18 +4259,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 1615,
+          "n": 1616,
           "tp": 469,
-          "sl": 871,
+          "sl": 872,
           "expired": 275,
-          "win_rate": 0.35,
-          "neutral_win_rate": 0.36,
-          "edge": -0.01,
-          "pnl_pct": -42.0126,
-          "avg_pnl_pct": -0.026
+          "win_rate": 0.3497390007457122,
+          "neutral_win_rate": 0.3601,
+          "edge": -0.0104,
+          "pnl_pct": -42.1339,
+          "avg_pnl_pct": -0.0261
         }
       },
       "last_trades": [
+        {
+          "id": "c4b0e47eec",
+          "asset": "sp500",
+          "asset_label": "S&P 500 (ES)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 7411.0,
+          "take_profit": 7421.0,
+          "stop_loss": 7402.75,
+          "risk_reward": 1.21,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1213,
+          "pnl_gross_pct": -0.1113,
+          "duration_minutes": 10,
+          "close_price": 7402.75,
+          "created_at": "2026-12-01T16:56:14Z",
+          "closed_at": "2026-12-01T17:07:00Z",
+          "created_local": "01/12 17:56",
+          "expires_at": "2026-12-01T17:56:14Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 28.12 (0.38 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 97%.",
+          "news_context": "actualité à surveiller (score 2) : These small-cap stocks are relatively cheap and expected to soar, analysts say",
+          "manual_exit": null
+        },
         {
           "id": "2240728e06",
           "asset": "oil",
@@ -4517,40 +4549,6 @@
           "expires_at": "2026-12-02T15:11:24Z",
           "rationale": "Achat : tendance forte (ADX), MACD en expansion, cassure des extrêmes de la veille, RSI en momentum, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 208.19 (0.76 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 3 h ≈ 77%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
           "news_context": "actualité à surveiller (score 3) : This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead. | Bank of England’s Breeden says another rate hike might be needed",
-          "manual_exit": null
-        },
-        {
-          "id": "6dc3ea3feb",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 85.44,
-          "take_profit": 85.93,
-          "stop_loss": 85.12,
-          "risk_reward": 1.53,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.5786,
-          "pnl_gross_pct": 0.6086,
-          "duration_minutes": 10,
-          "close_price": 85.96,
-          "created_at": "2026-12-01T14:36:13Z",
-          "closed_at": "2026-12-01T14:46:15Z",
-          "created_local": "01/12 15:36",
-          "expires_at": "2026-12-01T15:36:13Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.81 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 69%.",
-          "news_context": "actualité à surveiller (score 1) : Bank of England’s Breeden says another rate hike might be needed",
           "manual_exit": null
         }
       ]
@@ -5602,6 +5600,40 @@
   ],
   "open_signals": [
     {
+      "id": "23e55e4ad2",
+      "asset": "nasdaq",
+      "asset_label": "Nasdaq 100 (NQ)",
+      "direction": "long",
+      "horizon": "24h",
+      "entry": 27424.25,
+      "take_profit": 27818.0,
+      "stop_loss": 27293.0,
+      "risk_reward": 3.0,
+      "confidence": "fort",
+      "score": 5.75,
+      "criteria": [
+        "adx",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-01T17:21:08Z",
+      "closed_at": null,
+      "created_local": "01/12 18:21",
+      "expires_at": "2026-12-02T17:21:08Z",
+      "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 218.77 (0.80 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 3 h ≈ 90%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+      "news_context": "actualité à surveiller (score 1) : Jim Cramer’s SharkNinja Pick Faces a Holiday Test After Tariff Refunds",
+      "manual_exit": null
+    },
+    {
       "id": "56bac085b0",
       "asset": "nasdaq",
       "asset_label": "Nasdaq 100 (NQ)",
@@ -5772,40 +5804,6 @@
       "expires_at": "2026-12-02T16:56:14Z",
       "rationale": "Achat : tendance forte (ADX), cassure du range d'ouverture, RSI en momentum, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 217.66 (0.79 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 3 h ≈ 91%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
       "news_context": "actualité calme sur les 2 dernières heures",
-      "manual_exit": null
-    },
-    {
-      "id": "c4b0e47eec",
-      "asset": "sp500",
-      "asset_label": "S&P 500 (ES)",
-      "direction": "long",
-      "horizon": "1h",
-      "entry": 7411.0,
-      "take_profit": 7421.0,
-      "stop_loss": 7402.75,
-      "risk_reward": 1.21,
-      "confidence": "fort",
-      "score": 5.75,
-      "criteria": [
-        "adx",
-        "rsi",
-        "trend_15m",
-        "trend_1h",
-        "trend_5m",
-        "vwap"
-      ],
-      "source": "shadow",
-      "status": "open",
-      "pnl_pct": null,
-      "pnl_gross_pct": null,
-      "duration_minutes": null,
-      "close_price": null,
-      "created_at": "2026-12-01T16:56:14Z",
-      "closed_at": null,
-      "created_local": "01/12 17:56",
-      "expires_at": "2026-12-01T17:56:14Z",
-      "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 28.12 (0.38 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 97%.",
-      "news_context": "actualité à surveiller (score 2) : These small-cap stocks are relatively cheap and expected to soar, analysts say",
       "manual_exit": null
     },
     {
@@ -8183,10 +8181,10 @@
       12,
       19
     ],
-    "sample": 3298,
+    "sample": 3299,
     "sample_by_source": {
       "bot": 198,
-      "shadow": 2101,
+      "shadow": 2102,
       "manual": 1,
       "backtest": 998
     },
@@ -8221,12 +8219,12 @@
         "corr": 0.5
       },
       "ethereum": {
-        "trend_5m": 0.809,
-        "trend_15m": 0.809,
-        "trend_1h": 0.809,
-        "adx": 0.809,
-        "vwap": 0.68,
-        "rsi": 0.662,
+        "trend_5m": 0.81,
+        "trend_15m": 0.81,
+        "trend_1h": 0.81,
+        "adx": 0.81,
+        "vwap": 0.681,
+        "rsi": 0.663,
         "macd": 0.837,
         "level": 0.5,
         "volume": 0.75,
@@ -8313,9 +8311,9 @@
           "trend_1h",
           "adx"
         ],
-        "n": 3297,
-        "n_eff": 2869.6,
-        "mean_r": 0.0067,
+        "n": 3298,
+        "n_eff": 2870.6,
+        "mean_r": 0.0064,
         "margin_r": 0.0475,
         "multiplier": 1.0
       },
@@ -8323,9 +8321,9 @@
         "members": [
           "vwap"
         ],
-        "n": 3006,
-        "n_eff": 2660.7,
-        "mean_r": 0.013,
+        "n": 3007,
+        "n_eff": 2661.7,
+        "mean_r": 0.0126,
         "margin_r": 0.0497,
         "multiplier": 1.0
       },
@@ -8333,9 +8331,9 @@
         "members": [
           "rsi"
         ],
-        "n": 2604,
-        "n_eff": 2249.7,
-        "mean_r": 0.0302,
+        "n": 2605,
+        "n_eff": 2250.7,
+        "mean_r": 0.0297,
         "margin_r": 0.0545,
         "multiplier": 1.0
       },
@@ -8407,8 +8405,8 @@
         "margin_r": 0.1777
       },
       "fantômes": {
-        "n": 2101,
-        "mean_r": 0.0132,
+        "n": 2102,
+        "mean_r": 0.0128,
         "margin_r": 0.0567
       },
       "backtest": {
@@ -8460,11 +8458,11 @@
       },
       "essai_sp500": {
         "label": "nouvel actif : S&P 500 (ES)",
-        "n": 76,
-        "mean_net_r": 0.027,
-        "lower_r": -0.3808,
+        "n": 77,
+        "mean_net_r": 0.0125,
+        "lower_r": -0.392,
         "promoted": false,
-        "missing": 24
+        "missing": 23
       },
       "essai_bitcoin": {
         "label": "nouvel actif : Bitcoin (BTC/USD)",
@@ -8513,9 +8511,9 @@
     },
     "variants_z": 2.75,
     "promoted_variants": [],
-    "updated_at": "2026-12-01T17:11:15.931366+00:00",
+    "updated_at": "2026-12-01T17:21:10.015993+00:00",
     "context": {
-      "n": 3066,
+      "n": 3067,
       "features": {
         "adx": {
           "label": "force de tendance (ADX 15 min)",
@@ -8523,31 +8521,31 @@
             {
               "label": "bas (< 27)",
               "lo": -1000000000.0,
-              "hi": 27.28,
-              "n": 1022,
-              "n_eff": 886.6,
-              "mean_r": -0.1039,
-              "margin_r": 0.1048,
+              "hi": 27.25,
+              "n": 1020,
+              "n_eff": 885.5,
+              "mean_r": -0.1016,
+              "margin_r": 0.1049,
               "avoid": false
             },
             {
               "label": "milieu (27 à 37)",
-              "lo": 27.28,
-              "hi": 37.15,
-              "n": 1022,
-              "n_eff": 895.9,
-              "mean_r": 0.0269,
-              "margin_r": 0.1094,
+              "lo": 27.25,
+              "hi": 37.14,
+              "n": 1024,
+              "n_eff": 897.1,
+              "mean_r": 0.0245,
+              "margin_r": 0.1093,
               "avoid": false
             },
             {
               "label": "haut (≥ 37)",
-              "lo": 37.15,
+              "lo": 37.14,
               "hi": 1000000000.0,
-              "n": 1022,
-              "n_eff": 901.3,
-              "mean_r": 0.0885,
-              "margin_r": 0.1136,
+              "n": 1023,
+              "n_eff": 902.3,
+              "mean_r": 0.0872,
+              "margin_r": 0.1135,
               "avoid": false
             }
           ]
@@ -8559,10 +8557,10 @@
               "label": "bas (< 59)",
               "lo": -1000000000.0,
               "hi": 58.92,
-              "n": 1019,
-              "n_eff": 906.8,
-              "mean_r": -0.0444,
-              "margin_r": 0.1009,
+              "n": 1020,
+              "n_eff": 907.8,
+              "mean_r": -0.0455,
+              "margin_r": 0.1008,
               "avoid": false
             },
             {
@@ -8593,7 +8591,7 @@
             {
               "label": "bas (< 0,86)",
               "lo": -1000000000.0,
-              "hi": 0.8591,
+              "hi": 0.8587,
               "n": 950,
               "n_eff": 853.4,
               "mean_r": -0.083,
@@ -8602,22 +8600,22 @@
             },
             {
               "label": "milieu (0,86 à 1,49)",
-              "lo": 0.8591,
-              "hi": 1.4928,
+              "lo": 0.8587,
+              "hi": 1.4921,
               "n": 950,
-              "n_eff": 836.5,
-              "mean_r": -0.0417,
+              "n_eff": 836.8,
+              "mean_r": -0.0423,
               "margin_r": 0.1132,
               "avoid": false
             },
             {
               "label": "haut (≥ 1,49)",
-              "lo": 1.4928,
+              "lo": 1.4921,
               "hi": 1000000000.0,
-              "n": 950,
-              "n_eff": 846.6,
-              "mean_r": 0.154,
-              "margin_r": 0.1209,
+              "n": 951,
+              "n_eff": 847.3,
+              "mean_r": 0.1535,
+              "margin_r": 0.1208,
               "avoid": false
             }
           ]
@@ -8636,23 +8634,23 @@
               "avoid": false
             },
             {
-              "label": "milieu (0,23 à 0,54)",
+              "label": "milieu (0,23 à 0,53)",
               "lo": 0.2345,
-              "hi": 0.5351,
-              "n": 1022,
-              "n_eff": 892.6,
-              "mean_r": -0.0166,
+              "hi": 0.5348,
+              "n": 1021,
+              "n_eff": 892.1,
+              "mean_r": -0.0192,
               "margin_r": 0.1115,
               "avoid": false
             },
             {
-              "label": "haut (≥ 0,54)",
-              "lo": 0.5351,
+              "label": "haut (≥ 0,53)",
+              "lo": 0.5348,
               "hi": 1000000000.0,
-              "n": 1022,
-              "n_eff": 886.8,
-              "mean_r": 0.0692,
-              "margin_r": 0.1184,
+              "n": 1024,
+              "n_eff": 888.2,
+              "mean_r": 0.0705,
+              "margin_r": 0.1183,
               "avoid": false
             }
           ]
@@ -8684,10 +8682,10 @@
               "label": "haut (≥ 1,44)",
               "lo": 1.441,
               "hi": 1000000000.0,
-              "n": 1022,
-              "n_eff": 882.6,
-              "mean_r": 0.0944,
-              "margin_r": 0.1257,
+              "n": 1023,
+              "n_eff": 883.6,
+              "mean_r": 0.0931,
+              "margin_r": 0.1256,
               "avoid": false
             }
           ]
@@ -8719,10 +8717,10 @@
               "label": "haut (≥ 1,29)",
               "lo": 1.295,
               "hi": 1000000000.0,
-              "n": 890,
-              "n_eff": 730.4,
-              "mean_r": 0.2103,
-              "margin_r": 0.1366,
+              "n": 891,
+              "n_eff": 731.4,
+              "mean_r": 0.2086,
+              "margin_r": 0.1365,
               "avoid": false
             }
           ]
@@ -8733,7 +8731,7 @@
             {
               "label": "bas (< 0,43)",
               "lo": -1000000000.0,
-              "hi": 0.4339,
+              "hi": 0.4334,
               "n": 1022,
               "n_eff": 885.3,
               "mean_r": 0.0713,
@@ -8742,22 +8740,22 @@
             },
             {
               "label": "milieu (0,43 à 0,78)",
-              "lo": 0.4339,
-              "hi": 0.7841,
-              "n": 1022,
-              "n_eff": 917.8,
-              "mean_r": 0.0953,
+              "lo": 0.4334,
+              "hi": 0.7835,
+              "n": 1021,
+              "n_eff": 917.1,
+              "mean_r": 0.0958,
               "margin_r": 0.1072,
               "avoid": false
             },
             {
               "label": "haut (≥ 0,78)",
-              "lo": 0.7841,
+              "lo": 0.7835,
               "hi": 1000000000.0,
-              "n": 1022,
-              "n_eff": 885.2,
-              "mean_r": -0.1704,
-              "margin_r": 0.1028,
+              "n": 1024,
+              "n_eff": 886.9,
+              "mean_r": -0.1719,
+              "margin_r": 0.1027,
               "avoid": true
             }
           ]
@@ -8779,10 +8777,10 @@
               "label": "milieu (0,07 à 0,12)",
               "lo": 0.0725,
               "hi": 0.1221,
-              "n": 1021,
-              "n_eff": 899.9,
-              "mean_r": 0.0914,
-              "margin_r": 0.1044,
+              "n": 1022,
+              "n_eff": 900.9,
+              "mean_r": 0.0901,
+              "margin_r": 0.1043,
               "avoid": false
             },
             {
@@ -8824,9 +8822,9 @@
               "label": "plus de 1 h 30 après l'ouverture US",
               "lo": 90.0,
               "hi": 1000000000.0,
-              "n": 1387,
-              "n_eff": 1205.5,
-              "mean_r": 0.0278,
+              "n": 1388,
+              "n_eff": 1206.5,
+              "mean_r": 0.027,
               "margin_r": 0.0986,
               "avoid": false
             }
@@ -8849,10 +8847,10 @@
               "label": "mardi",
               "lo": 1,
               "hi": 2,
-              "n": 491,
-              "n_eff": 427.5,
-              "mean_r": -0.0706,
-              "margin_r": 0.1419,
+              "n": 492,
+              "n_eff": 428.5,
+              "mean_r": -0.0729,
+              "margin_r": 0.1417,
               "avoid": false
             },
             {
@@ -8919,11 +8917,11 @@
         },
         {
           "feature": "range_pct",
-          "lo": 0.7841,
+          "lo": 0.7835,
           "hi": 1000000000.0,
           "label": "taille du range (%) : haut (≥ 0,78)",
-          "mean_r": -0.1704,
-          "n": 1022
+          "mean_r": -0.1719,
+          "n": 1024
         },
         {
           "feature": "us_open_min",
@@ -8945,30 +8943,30 @@
     },
     "exits": {
       "réels et en ombre": {
-        "n": 2069,
-        "current_net_r": -0.078,
+        "n": 2070,
+        "current_net_r": -0.0785,
         "mfe_median": 0.828,
         "sl_reached": {
-          "0.5": 433,
+          "0.5": 434,
           "0.8": 245,
           "1.0": 167
         },
-        "n_sl": 1122,
+        "n_sl": 1123,
         "rules": {
           "0.5": {
             "net_r": -0.0712,
-            "diff_r": 0.0068,
+            "diff_r": 0.0073,
             "margin_r": 0.0352,
             "better": false
           },
           "0.8": {
-            "net_r": -0.0908,
+            "net_r": -0.0913,
             "diff_r": -0.0128,
             "margin_r": 0.0283,
             "better": false
           },
           "1.0": {
-            "net_r": -0.0917,
+            "net_r": -0.0921,
             "diff_r": -0.0136,
             "margin_r": 0.0245,
             "better": false
@@ -9085,10 +9083,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-01T17:16:14Z",
+    "last_scan": "2026-12-01T17:21:08Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-11-30T23:06:01Z",
-    "last_track": "2026-12-01T17:16:14Z",
+    "last_track": "2026-12-01T17:21:08Z",
     "last_summary_day": "2026-11-30",
     "pc_down": 1794622543
   },
@@ -27046,14 +27044,14 @@
           "entry_ts": 1796115300,
           "entry_at": "2026-12-01T08:55:00Z",
           "direction": "long",
-          "entry": 60923.005859375,
-          "risk": 1381.865234,
-          "stop": 59541.140625,
+          "entry": 60923.078125,
+          "risk": 1379.0,
+          "stop": 59544.078125,
           "status": "open",
           "reason": null,
           "exit_ts": null,
           "exit": null,
-          "last": 60700.578125,
+          "last": 60699.2109375,
           "r_topstep": null,
           "r_bot": null,
           "notified_entry": "2026-12-01T09:06:11Z",
@@ -27062,16 +27060,16 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-12-01T17:00:00Z",
+      "checked_hour": "2026-12-01T17:15:00Z",
       "n": 16,
       "mean_r": -0.385,
       "levels": {
         "kind": "level",
         "from": 1796083200,
         "to": 1796169600,
-        "level": 60923.0059,
-        "stop": 59541.1406,
-        "range": 2763.7305
+        "level": 60923.0781,
+        "stop": 59544.0781,
+        "range": 2758.0
       }
     },
     "double7:nasdaq": {
