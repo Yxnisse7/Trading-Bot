@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:31:32Z",
+  "updated_at": "2026-12-01T23:36:13Z",
   "rules": {
     "account": "50K",
     "start_balance": 50000.0,
@@ -89,18 +89,18 @@
       "file": "history/5.json"
     }
   ],
-  "balance": 50471.55,
-  "profit": 471.55,
+  "balance": 50330.04,
+  "profit": 330.04,
   "mll": 49165.48,
-  "room_to_mll": 1306.07,
+  "room_to_mll": 1164.56,
   "peak_eod": 51165.48,
   "target_balance": 53631.56,
   "needed_profit": 3631.56,
   "best_day": 1815.78,
   "consistency_ok": false,
   "today": "2026-12-02",
-  "today_pnl": 0.0,
-  "room_today": 1000.0,
+  "today_pnl": -141.51,
+  "room_today": 858.49,
   "status": "en cours",
   "failed": null,
   "violations": [],
@@ -144,6 +144,10 @@
     {
       "day": "2026-12-01",
       "pnl": -262.82
+    },
+    {
+      "day": "2026-12-02",
+      "pnl": -141.51
     }
   ],
   "trades": [
@@ -901,30 +905,33 @@
       "past_flat_time": false,
       "note": "signal réel noise_area_v2:nasdaq",
       "balance_after": 50471.55
-    }
-  ],
-  "open": [
+    },
     {
       "id": "j12010855bit",
       "asset": "bitcoin",
       "asset_label": "Bitcoin (BTC/USD)",
       "symbol": "MBT",
       "direction": "long",
-      "entry": 60923.078125,
-      "take_profit": null,
-      "stop_loss": 59544.078125,
+      "entry": 60923.005859375,
+      "exit": 59541.140625,
       "contracts": 1,
-      "multiplier": 0.1,
-      "origin": "stratégie",
+      "status": "journal",
+      "origin": "journal",
       "opened_at": "2026-12-01T08:55:00Z",
-      "expires_at": "2026-12-02T08:55:00Z",
-      "risk": 137.9,
-      "notional": 6092.31,
-      "cost_pct": 0.0,
-      "fee_per_order": 1.66
+      "closed_at": "2026-12-01T23:20:00Z",
+      "day": "2026-12-02",
+      "pnl_gross": -138.19,
+      "fees": 2.82,
+      "slippage": 0.5,
+      "cost": 3.32,
+      "pnl": -141.51,
+      "past_flat_time": false,
+      "note": "signal réel cassure_williams:bitcoin",
+      "balance_after": 50330.04
     }
   ],
-  "journal_count": 62,
+  "open": [],
+  "journal_count": 63,
   "daily_target": 1200.0,
   "skipped": [],
   "day_closed": null,
