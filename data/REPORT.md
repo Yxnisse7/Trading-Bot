@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 01/12/2026 à 17:26 (Europe/Paris)._
+_Mis à jour le 01/12/2026 à 17:31 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 01/12/2026 à 17:26 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **36%** — hasard attendu 37%, avantage **-1%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-8.49 %** (brut -4.14 %)
 - Signaux ouverts : **4**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2094** clôturés, 18 ouverts, taux de réussite 34% (hasard attendu 36%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2095** clôturés, 18 ouverts, taux de réussite 34% (hasard attendu 36%)
 
 ## Signaux ouverts
 
@@ -123,18 +123,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2094 | 587 | 1129 | 378 | 34% | -0.034 % |
+| adx | 2095 | 587 | 1130 | 378 | 34% | -0.034 % |
 | corr | 222 | 62 | 127 | 33 | 33% | +0.004 % |
 | level | 202 | 59 | 96 | 47 | 38% | -0.045 % |
 | macd | 540 | 138 | 300 | 102 | 32% | -0.019 % |
-| orb | 136 | 44 | 58 | 34 | 43% | +0.068 % |
+| orb | 137 | 44 | 59 | 34 | 43% | +0.066 % |
 | pdhl | 239 | 77 | 116 | 46 | 40% | +0.066 % |
-| rsi | 1611 | 468 | 869 | 274 | 35% | -0.026 % |
-| trend_15m | 2094 | 587 | 1129 | 378 | 34% | -0.034 % |
-| trend_1h | 2068 | 579 | 1117 | 372 | 34% | -0.033 % |
-| trend_5m | 1903 | 545 | 1034 | 324 | 35% | -0.030 % |
+| rsi | 1612 | 468 | 870 | 274 | 35% | -0.026 % |
+| trend_15m | 2095 | 587 | 1130 | 378 | 34% | -0.034 % |
+| trend_1h | 2069 | 579 | 1118 | 372 | 34% | -0.033 % |
+| trend_5m | 1904 | 545 | 1035 | 324 | 34% | -0.030 % |
 | volume | 55 | 12 | 37 | 6 | 24% | -0.122 % |
-| vwap | 2043 | 575 | 1104 | 364 | 34% | -0.033 % |
+| vwap | 2044 | 575 | 1105 | 364 | 34% | -0.033 % |
 
 ### Fantômes par actif
 
@@ -146,7 +146,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | gold | 711 | 218 | 317 | 176 | 41% | -0.014 % |
 | nasdaq | 736 | 180 | 459 | 97 | 28% | -0.018 % |
 | oil | 169 | 52 | 84 | 33 | 38% | -0.036 % |
-| sp500 | 149 | 46 | 85 | 18 | 35% | -0.011 % |
+| sp500 | 150 | 46 | 86 | 18 | 35% | -0.013 % |
 
 ## Derniers trades
 
@@ -196,7 +196,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | macd | 1.0 |
 | level | 1.0 |
 | volume | 0.75 |
-| orb | 1.021 |
+| orb | 1.009 |
 | pdhl | 1.041 |
 | corr | 0.5 |
 
@@ -205,7 +205,7 @@ Tranches horaires évitées (UTC) : [9, 10, 12, 19]
 Corrections par actif :
 
 - bitcoin : {'macd': 0.5, 'pdhl': 0.68}
-- ethereum : {'trend_5m': 0.806, 'trend_15m': 0.806, 'trend_1h': 0.806, 'adx': 0.806, 'vwap': 0.678, 'rsi': 0.661, 'macd': 0.837, 'level': 0.5, 'pdhl': 0.52}
+- ethereum : {'trend_5m': 0.807, 'trend_15m': 0.807, 'trend_1h': 0.807, 'adx': 0.807, 'vwap': 0.678, 'rsi': 0.662, 'macd': 0.837, 'level': 0.5, 'pdhl': 0.52}
 - nasdaq : {'pdhl': 1.371}
 
 | Variante testée en fantôme | Trades | Gain net moyen | Statut |
@@ -215,7 +215,7 @@ Corrections par actif :
 | confiance moyenne | 92 | -0.09 R | en test |
 | entrées dans l'heure avant l'ouverture américaine | 32 | +0.33 R | en test |
 | reprise juste après un stop | 33 | -0.06 R | en test |
-| nouvel actif : S&P 500 (ES) | 75 | +0.04 R | en test |
+| nouvel actif : S&P 500 (ES) | 76 | +0.03 R | en test |
 | nouvel actif : Bitcoin (BTC/USD) | 114 | -0.44 R | en test |
 | nouvel actif : Ethereum (ETH/USD) | 102 | -0.44 R | en test |
 | horizon ~3 h sur Or (XAU/USD) | 81 | +0.04 R | en test |
@@ -225,7 +225,7 @@ Corrections par actif :
 Notes :
 
 - trades réels : +0,02 R ± 0,18 R par trade avant frais sur 199 trades (0 R = hasard)
-- orb : +0,21 R ± 0,20 R sur 189 trades éq. → poids ×1,02
+- orb : +0,20 R ± 0,20 R sur 190 trades éq. → poids ×1,01
 - pdhl : +0,16 R ± 0,14 R sur 348 trades éq. → poids ×1,04
 - tranche 09h UTC : -0,20 R sur 171 trades éq. → évitée
 - tranche 10h UTC : -0,28 R sur 110 trades éq. → évitée
