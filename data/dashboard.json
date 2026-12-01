@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T17:16:35.032838+01:00",
+  "updated_at": "2026-12-01T17:21:30.509612+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2131,8 +2131,8 @@
       "pnl_pct": -70.5975,
       "avg_pnl_pct": -0.0337
     },
-    "open": 2,
-    "open_shadow": 17
+    "open": 3,
+    "open_shadow": 19
   },
   "by_source": {
     "bot": {
@@ -2246,7 +2246,7 @@
         "pnl_pct": -12.9041,
         "avg_pnl_pct": -0.0175
       },
-      "open": 2,
+      "open": 3,
       "session_utc": [
         13,
         20
@@ -5590,6 +5590,111 @@
   ],
   "open_signals": [
     {
+      "id": "fa33b05ab8",
+      "asset": "nasdaq",
+      "asset_label": "Nasdaq 100 (NQ)",
+      "direction": "long",
+      "horizon": "24h",
+      "entry": 27470.5,
+      "take_profit": 27803.5,
+      "stop_loss": 27359.5,
+      "risk_reward": 3.0,
+      "confidence": "fort",
+      "score": 6.77,
+      "criteria": [
+        "adx",
+        "orb",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "bot",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-01T16:21:17Z",
+      "closed_at": null,
+      "created_local": "01/12 17:21",
+      "expires_at": "2026-12-02T16:21:17Z",
+      "rationale": "Achat : tendance forte (ADX), cassure du range d'ouverture, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 184.88 (0.67 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 80%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+      "news_context": "actualité à surveiller (score 2) : Gold’s rebound: what the data says ahead of the December FOMC",
+      "manual_exit": null
+    },
+    {
+      "id": "90900140cd",
+      "asset": "nasdaq",
+      "asset_label": "Nasdaq 100 (NQ)",
+      "direction": "long",
+      "horizon": "24h",
+      "entry": 27470.5,
+      "take_profit": 27845.0,
+      "stop_loss": 27345.5,
+      "risk_reward": 3.0,
+      "confidence": "fort",
+      "score": 7.77,
+      "criteria": [
+        "adx",
+        "macd",
+        "orb",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-01T16:21:17Z",
+      "closed_at": null,
+      "created_local": "01/12 17:21",
+      "expires_at": "2026-12-02T16:21:17Z",
+      "rationale": "Achat : tendance forte (ADX), MACD en expansion, cassure du range d'ouverture, RSI en momentum, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 208.19 (0.76 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 3 h ≈ 92%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+      "news_context": "actualité à surveiller (score 2) : Gold’s rebound: what the data says ahead of the December FOMC",
+      "manual_exit": null
+    },
+    {
+      "id": "a2ca25bef4",
+      "asset": "gold",
+      "asset_label": "Or (XAU/USD)",
+      "direction": "short",
+      "horizon": "1h",
+      "entry": 3626.1,
+      "take_profit": 3614.4,
+      "stop_loss": 3634.1,
+      "risk_reward": 1.46,
+      "confidence": "fort",
+      "score": 5.79,
+      "criteria": [
+        "adx",
+        "pdhl",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-01T16:21:17Z",
+      "closed_at": null,
+      "created_local": "01/12 17:21",
+      "expires_at": "2026-12-01T17:21:17Z",
+      "rationale": "Vente : tendance forte (ADX), cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 19.95 (0.55 %), TP = 59 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 87%.",
+      "news_context": "actualité à surveiller (score 2) : Gold’s rebound: what the data says ahead of the December FOMC",
+      "manual_exit": null
+    },
+    {
       "id": "f627742944",
       "asset": "nasdaq",
       "asset_label": "Nasdaq 100 (NQ)",
@@ -8794,10 +8899,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-01T16:16:23Z",
+    "last_scan": "2026-12-01T16:21:17Z",
     "last_scan_note": "1 signal(aux)",
     "last_summary": "2026-11-30T23:06:01Z",
-    "last_track": "2026-12-01T16:16:23Z",
+    "last_track": "2026-12-01T16:21:17Z",
     "last_summary_day": "2026-11-30",
     "pc_down": 1794622543
   },
@@ -8823,7 +8928,7 @@
     "avg_win": 177.66,
     "avg_loss": -111.99,
     "open_positions": 5,
-    "skipped": 42,
+    "skipped": 43,
     "risky": 195
   },
   "stress": {
@@ -26762,7 +26867,7 @@
           "reason": null,
           "exit_ts": null,
           "exit": null,
-          "last": 61031.80859375,
+          "last": 60890.48828125,
           "r_topstep": null,
           "r_bot": null,
           "notified_entry": "2026-12-01T09:06:11Z",
@@ -26771,7 +26876,7 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-12-01T16:00:00Z",
+      "checked_hour": "2026-12-01T16:15:00Z",
       "n": 16,
       "mean_r": -0.385,
       "levels": {
