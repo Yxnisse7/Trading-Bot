@@ -91,7 +91,7 @@
           "0.8": true,
           "1.0": true
         },
-        "last_ts": 1796140860
+        "last_ts": 1796141160
       }
     }
   },
@@ -187,7 +187,7 @@
           "0.8": true,
           "1.0": true
         },
-        "last_ts": 1796140860
+        "last_ts": 1796141160
       }
     }
   },
@@ -283,7 +283,7 @@
           "0.8": true,
           "1.0": true
         },
-        "last_ts": 1796140860
+        "last_ts": 1796141160
       }
     }
   },
@@ -378,7 +378,7 @@
           "0.8": true,
           "1.0": true
         },
-        "last_ts": 1796140860
+        "last_ts": 1796141160
       }
     }
   },
@@ -475,7 +475,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796140860
+        "last_ts": 1796141160
       }
     }
   },
@@ -565,19 +565,19 @@
       "filters_checked": true,
       "variant": "modele_arbres",
       "exc": {
-        "mfe": 0.8395,
+        "mfe": 1.2963,
         "mae": 0.1481,
         "armed": {
           "0.5": true,
           "0.8": true,
-          "1.0": false
+          "1.0": true
         },
         "be": {
           "0.5": true,
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796140860
+        "last_ts": 1796141160
       }
     }
   },
@@ -675,7 +675,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796140860
+        "last_ts": 1796141160
       }
     }
   },
@@ -754,10 +754,10 @@
       "price_time": "2026-12-01T15:50:00Z",
       "variant": "essai_oil",
       "exc": {
-        "mfe": 0.1818,
+        "mfe": 0.5152,
         "mae": 0.3333,
         "armed": {
-          "0.5": false,
+          "0.5": true,
           "0.8": false,
           "1.0": false
         },
@@ -766,7 +766,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796140860
+        "last_ts": 1796141160
       }
     }
   },
@@ -845,18 +845,18 @@
       "variant": "essai_bitcoin",
       "exc": {
         "mfe": 0.8038,
-        "mae": 0.0,
+        "mae": 0.4236,
         "armed": {
           "0.5": true,
           "0.8": true,
           "1.0": false
         },
         "be": {
-          "0.5": false,
-          "0.8": false,
+          "0.5": true,
+          "0.8": true,
           "1.0": false
         },
-        "last_ts": 1796141460
+        "last_ts": 1796141760
       }
     }
   },
@@ -941,7 +941,7 @@
       "price_time": "2026-12-01T15:55:00Z",
       "variant": "horizon_3h",
       "exc": {
-        "mfe": 0.8016,
+        "mfe": 0.8637,
         "mae": 0.0,
         "armed": {
           "0.5": true,
@@ -953,7 +953,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": null
+        "last_ts": 1796141160
       }
     }
   },
@@ -1042,19 +1042,19 @@
       "filters_checked": true,
       "variant": "modele_arbres",
       "exc": {
-        "mfe": 0.4938,
+        "mfe": 1.0988,
         "mae": 0.0741,
         "armed": {
-          "0.5": false,
-          "0.8": false,
-          "1.0": false
+          "0.5": true,
+          "0.8": true,
+          "1.0": true
         },
         "be": {
           "0.5": false,
           "0.8": false,
           "1.0": false
         },
-        "last_ts": null
+        "last_ts": 1796141160
       }
     }
   },
@@ -1235,7 +1235,22 @@
         "source": "essai 29"
       },
       "price_time": "2026-12-01T16:05:00Z",
-      "variant": "horizon_3h"
+      "variant": "horizon_3h",
+      "exc": {
+        "mfe": 0.3687,
+        "mae": 0.0,
+        "armed": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "be": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "last_ts": null
+      }
     }
   },
   {
@@ -1314,6 +1329,266 @@
       },
       "price_time": "2026-12-01T16:05:00Z",
       "model_r": -0.0753,
+      "filters": [
+        "sans_etirement_or",
+        "modele_arbres",
+        "bot_en_ombre"
+      ],
+      "filters_checked": true,
+      "variant": "modele_arbres",
+      "exc": {
+        "mfe": 0.6375,
+        "mae": 0.0,
+        "armed": {
+          "0.5": true,
+          "0.8": false,
+          "1.0": false
+        },
+        "be": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "last_ts": null
+      }
+    }
+  },
+  {
+    "id": "705132b347",
+    "asset": "nasdaq",
+    "asset_label": "Nasdaq 100 (NQ)",
+    "direction": "long",
+    "entry": 27477.0,
+    "take_profit": 27851.5,
+    "stop_loss": 27352.0,
+    "risk_reward": 3.0,
+    "confidence": "fort",
+    "score": 7.77,
+    "criteria": [
+      "adx",
+      "macd",
+      "orb",
+      "rsi",
+      "trend_15m",
+      "trend_1h",
+      "trend_5m",
+      "vwap"
+    ],
+    "rationale": "Achat : tendance forte (ADX), MACD en expansion, cassure du range d'ouverture, RSI en momentum, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 208.19 (0.76 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 3 h ≈ 92%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+    "news_context": "actualité à surveiller (score 2) : Gold’s rebound: what the data says ahead of the December FOMC",
+    "created_at": "2026-12-01T16:16:23Z",
+    "expires_at": "2026-12-02T16:16:23Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 208.192308,
+    "source": "shadow",
+    "horizon": "24h",
+    "horizon_minutes": 1440,
+    "meta": {
+      "tick": 0.25,
+      "details": {
+        "trend_5m": "EMA20 27304.95 / EMA50 27243.13 (15 min)",
+        "trend_15m": "EMA20 27253.46 / EMA50 27029.52",
+        "trend_1h": "prix vs EMA20 1 h 26894.56",
+        "adx": "ADX15 29.9 (+DI 28.4 / -DI 11.8)",
+        "vwap": "VWAP jour 27256.59",
+        "rsi": "RSI14 5 min 62.5",
+        "macd": "histogramme MACD 16.4334",
+        "level": "support 27040.75 / résistance -",
+        "volume": "z-score volume -0.30",
+        "orb": "range d'ouverture 27140.50 – 27439.25",
+        "pdhl": "veille : haut 27239.50 / bas 26870.25",
+        "corr": "VIX -0.2 % sur 15 min"
+      },
+      "support": 27040.75,
+      "resistance": null,
+      "atr_5m": 94.65343135259823,
+      "atr_ratio": 1.1242675485249014,
+      "hourly_range_pct": 0.7577,
+      "adx_15m": 29.902654364299604,
+      "sigma_5m": 0.0021338955571611634,
+      "p_resolution": 0.9203333333333333,
+      "p_tp_neutral": 0.383,
+      "activity_ratio": null,
+      "base_minutes": 15,
+      "ctx": {
+        "adx": 29.9,
+        "rsi_dir": 62.52,
+        "vwap_ext": 1.0587,
+        "ema_ext": 0.8264,
+        "atr_ratio": 1.124,
+        "range_pct": 0.7577,
+        "cost_r": 0.033,
+        "us_open_min": 106.4,
+        "weekday": 1
+      },
+      "exit_override": {
+        "stop_x": 1.5,
+        "target_x": 3.0,
+        "minutes": 1440,
+        "source": "essai 29"
+      },
+      "price_time": "2026-12-01T16:10:00Z",
+      "variant": "horizon_3h"
+    }
+  },
+  {
+    "id": "4c71a13749",
+    "asset": "sp500",
+    "asset_label": "S&P 500 (ES)",
+    "direction": "long",
+    "entry": 7415.5,
+    "take_profit": 7437.5,
+    "stop_loss": 7400.75,
+    "risk_reward": 1.49,
+    "confidence": "fort",
+    "score": 6.77,
+    "criteria": [
+      "adx",
+      "orb",
+      "rsi",
+      "trend_15m",
+      "trend_1h",
+      "trend_5m",
+      "vwap"
+    ],
+    "rationale": "Achat : tendance forte (ADX), cassure du range d'ouverture, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 36.75 (0.50 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 66%.",
+    "news_context": "actualité à surveiller (score 2) : Gold’s rebound: what the data says ahead of the December FOMC",
+    "created_at": "2026-12-01T16:16:23Z",
+    "expires_at": "2026-12-01T17:16:23Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 36.75,
+    "source": "shadow",
+    "horizon": "1h",
+    "horizon_minutes": 60,
+    "meta": {
+      "tick": 0.25,
+      "details": {
+        "trend_5m": "EMA20 7396.22 / EMA50 7390.64 (5 min)",
+        "trend_15m": "EMA20 7391.37 / EMA50 7381.84",
+        "trend_1h": "prix vs EMA20 1 h 7380.62",
+        "adx": "ADX15 18.4 (+DI 30.0 / -DI 16.1)",
+        "vwap": "VWAP jour 7385.96",
+        "rsi": "RSI14 5 min 64.8",
+        "macd": "histogramme MACD 3.2703",
+        "level": "support 7364.00 / résistance -",
+        "volume": "z-score volume -2.78",
+        "orb": "range d'ouverture 7369.25 – 7411.25",
+        "pdhl": "veille : haut 7383.75 / bas 7314.50",
+        "activity": "activité de l'heure 1.60× la moyenne",
+        "corr": "VIX -0.2 % sur 15 min"
+      },
+      "support": 7364.0,
+      "resistance": null,
+      "atr_5m": 11.933780396521419,
+      "atr_ratio": 1.6557901430550102,
+      "hourly_range_pct": 0.4956,
+      "adx_15m": 18.38866926570527,
+      "sigma_5m": 0.000865123780011916,
+      "p_resolution": 0.6566666666666666,
+      "p_tp_neutral": 0.24266666666666667,
+      "activity_ratio": 1.605,
+      "base_minutes": 5,
+      "ctx": {
+        "adx": 18.39,
+        "rsi_dir": 64.78,
+        "vwap_ext": 0.8037,
+        "ema_ext": 0.5246,
+        "atr_ratio": 1.656,
+        "activity": 1.605,
+        "range_pct": 0.4956,
+        "cost_r": 0.0503,
+        "us_open_min": 106.4,
+        "weekday": 1
+      },
+      "price_time": "2026-12-01T16:10:00Z",
+      "variant": "essai_sp500"
+    }
+  },
+  {
+    "id": "27cd179206",
+    "asset": "gold",
+    "asset_label": "Or (XAU/USD)",
+    "direction": "short",
+    "entry": 3626.0,
+    "take_profit": 3614.4,
+    "stop_loss": 3634.0,
+    "risk_reward": 1.45,
+    "confidence": "fort",
+    "score": 5.79,
+    "criteria": [
+      "adx",
+      "pdhl",
+      "trend_15m",
+      "trend_1h",
+      "trend_5m",
+      "vwap"
+    ],
+    "rationale": "Vente : tendance forte (ADX), cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 19.95 (0.55 %), TP = 58 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 87%.",
+    "news_context": "actualité à surveiller (score 2) : Gold’s rebound: what the data says ahead of the December FOMC",
+    "created_at": "2026-12-01T16:16:23Z",
+    "expires_at": "2026-12-01T17:16:23Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 19.952148,
+    "source": "shadow",
+    "horizon": "1h",
+    "horizon_minutes": 60,
+    "meta": {
+      "tick": 0.1,
+      "details": {
+        "trend_5m": "EMA20 3643.74 / EMA50 3659.17 (5 min)",
+        "trend_15m": "EMA20 3660.23 / EMA50 3665.60",
+        "trend_1h": "prix vs EMA20 1 h 3661.73",
+        "adx": "ADX15 24.0 (+DI 15.5 / -DI 34.2)",
+        "vwap": "VWAP jour 3661.04",
+        "rsi": "RSI14 5 min 28.0",
+        "macd": "histogramme MACD -1.2088",
+        "level": "support 3613.10 / résistance 3634.70",
+        "volume": "z-score volume -2.11",
+        "orb": "range d'ouverture 3652.40 – 3679.30",
+        "pdhl": "veille : haut 3731.30 / bas 3634.60",
+        "activity": "activité de l'heure 0.97× la moyenne",
+        "corr": "DXY -0.10 % sur 1 h, taux 10 ans +0.5 % sur 1 h"
+      },
+      "support": 3613.10009765625,
+      "resistance": 3634.699951171875,
+      "atr_5m": 7.033144760044546,
+      "atr_ratio": 1.3438731622110331,
+      "hourly_range_pct": 0.5503,
+      "adx_15m": 23.978524073779305,
+      "sigma_5m": 0.0013436420946621318,
+      "p_resolution": 0.867,
+      "p_tp_neutral": 0.3596666666666667,
+      "activity_ratio": 0.973,
+      "base_minutes": 5,
+      "ctx": {
+        "adx": 23.98,
+        "rsi_dir": 71.97,
+        "vwap_ext": 1.7563,
+        "ema_ext": 0.8889,
+        "atr_ratio": 1.344,
+        "activity": 0.973,
+        "range_pct": 0.5503,
+        "cost_r": 0.0906,
+        "us_open_min": 106.4,
+        "weekday": 1
+      },
+      "price_time": "2026-12-01T16:10:00Z",
+      "model_r": -0.0698,
       "filters": [
         "sans_etirement_or",
         "modele_arbres",
