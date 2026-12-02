@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T08:56:16.912688+01:00",
+  "updated_at": "2026-12-02T09:01:57.385129+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2168,7 +2168,7 @@
       "avg_pnl_pct": -0.038
     },
     "open": 0,
-    "open_shadow": 8
+    "open_shadow": 9
   },
   "by_source": {
     "bot": {
@@ -5623,6 +5623,40 @@
   ],
   "open_signals": [
     {
+      "id": "9d8a524f53",
+      "asset": "nasdaq",
+      "asset_label": "Nasdaq 100 (NQ)",
+      "direction": "short",
+      "horizon": "24h",
+      "entry": 27269.0,
+      "take_profit": 27064.25,
+      "stop_loss": 27337.25,
+      "risk_reward": 3.0,
+      "confidence": "fort",
+      "score": 5.75,
+      "criteria": [
+        "adx",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-02T08:01:45Z",
+      "closed_at": null,
+      "created_local": "02/12 09:01",
+      "expires_at": "2026-12-03T08:01:45Z",
+      "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 113.53 (0.42 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 40%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+      "news_context": "actualité calme sur les 2 dernières heures",
+      "manual_exit": null
+    },
+    {
       "id": "33c43f1420",
       "asset": "nasdaq",
       "asset_label": "Nasdaq 100 (NQ)",
@@ -8452,10 +8486,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-02T07:56:04Z",
+    "last_scan": "2026-12-02T08:01:45Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-01T23:06:10Z",
-    "last_track": "2026-12-02T07:56:04Z",
+    "last_track": "2026-12-02T08:01:45Z",
     "last_summary_day": "2026-12-01",
     "pc_down": 1794622543
   },
@@ -21614,23 +21648,18 @@
           "reason": null,
           "exit_ts": null,
           "exit": null,
-          "last": 3637.699951171875,
+          "last": 3634.800048828125,
           "r_topstep": null,
           "r_bot": null
         }
       ],
-      "checked_hour": "2026-12-02T07:00:00Z",
+      "checked_hour": "2026-12-02T08:00:00Z",
       "n": 26,
       "mean_r": 0.2231,
       "live": false,
       "levels": {
         "kind": "channel",
         "points": [
-          [
-            1796014800,
-            3731.3,
-            3561.8999
-          ],
           [
             1796018400,
             3731.3,
@@ -21863,6 +21892,11 @@
           ],
           [
             1796191200,
+            3704.2,
+            3594.8
+          ],
+          [
+            1796194800,
             3704.2,
             3594.8
           ]
@@ -26494,7 +26528,7 @@
       "since": "2026-10-26T12:00:00Z",
       "trades": [],
       "live": true,
-      "checked_hour": "2026-12-02T07:45:00Z",
+      "checked_hour": "2026-12-02T08:00:00Z",
       "n": 0,
       "mean_r": null
     },
@@ -26535,7 +26569,7 @@
         }
       ],
       "live": false,
-      "checked_hour": "2026-12-02T07:00:00Z",
+      "checked_hour": "2026-12-02T08:00:00Z",
       "n": 2,
       "mean_r": 1.359
     },
@@ -26629,7 +26663,7 @@
         "stop": 1661.87,
         "range": 75.4
       },
-      "checked_hour": "2026-12-02T07:00:00Z",
+      "checked_hour": "2026-12-02T08:00:00Z",
       "n": 5,
       "mean_r": -1.095
     }
