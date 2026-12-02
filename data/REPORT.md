@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 02/12/2026 à 04:06 (Europe/Paris)._
+_Mis à jour le 02/12/2026 à 04:11 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 02/12/2026 à 04:06 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **36%** — hasard attendu 37%, avantage **-2%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-10.13 %** (brut -5.74 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2115** clôturés, 24 ouverts, taux de réussite 34% (hasard attendu 36%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2116** clôturés, 23 ouverts, taux de réussite 34% (hasard attendu 36%)
 
 ## Statistiques
 
@@ -114,18 +114,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2115 | 589 | 1140 | 386 | 34% | -0.033 % |
+| adx | 2116 | 589 | 1141 | 386 | 34% | -0.033 % |
 | corr | 223 | 62 | 128 | 33 | 33% | +0.002 % |
 | level | 205 | 59 | 97 | 49 | 38% | -0.048 % |
 | macd | 545 | 138 | 302 | 105 | 31% | -0.015 % |
-| orb | 141 | 44 | 63 | 34 | 41% | +0.051 % |
+| orb | 142 | 44 | 64 | 34 | 41% | +0.047 % |
 | pdhl | 243 | 77 | 118 | 48 | 39% | +0.062 % |
-| rsi | 1629 | 470 | 878 | 281 | 35% | -0.025 % |
-| trend_15m | 2115 | 589 | 1140 | 386 | 34% | -0.033 % |
-| trend_1h | 2089 | 581 | 1128 | 380 | 34% | -0.033 % |
-| trend_5m | 1924 | 547 | 1045 | 332 | 34% | -0.030 % |
+| rsi | 1630 | 470 | 879 | 281 | 35% | -0.025 % |
+| trend_15m | 2116 | 589 | 1141 | 386 | 34% | -0.033 % |
+| trend_1h | 2090 | 581 | 1129 | 380 | 34% | -0.033 % |
+| trend_5m | 1925 | 547 | 1046 | 332 | 34% | -0.030 % |
 | volume | 55 | 12 | 37 | 6 | 24% | -0.122 % |
-| vwap | 2064 | 577 | 1115 | 372 | 34% | -0.032 % |
+| vwap | 2065 | 577 | 1116 | 372 | 34% | -0.032 % |
 
 ### Fantômes par actif
 
@@ -135,7 +135,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | ethereum | 109 | 25 | 68 | 16 | 27% | -0.219 % |
 | euro | 85 | 33 | 45 | 7 | 42% | -0.012 % |
 | gold | 715 | 218 | 319 | 178 | 41% | -0.015 % |
-| nasdaq | 745 | 180 | 464 | 101 | 28% | -0.015 % |
+| nasdaq | 746 | 180 | 465 | 101 | 28% | -0.016 % |
 | oil | 172 | 53 | 85 | 34 | 38% | -0.034 % |
 | sp500 | 153 | 47 | 87 | 19 | 35% | -0.013 % |
 
@@ -196,13 +196,13 @@ Tranches horaires évitées (UTC) : [9, 10, 12, 19]
 Corrections par actif :
 
 - bitcoin : {'macd': 0.5, 'pdhl': 0.691}
-- ethereum : {'trend_5m': 0.802, 'trend_15m': 0.802, 'trend_1h': 0.802, 'adx': 0.802, 'vwap': 0.67, 'rsi': 0.652, 'macd': 0.839, 'level': 0.5, 'pdhl': 0.509}
+- ethereum : {'trend_5m': 0.803, 'trend_15m': 0.803, 'trend_1h': 0.803, 'adx': 0.803, 'vwap': 0.671, 'rsi': 0.653, 'macd': 0.839, 'level': 0.5, 'pdhl': 0.509}
 - nasdaq : {'pdhl': 1.368}
 
 | Variante testée en fantôme | Trades | Gain net moyen | Statut |
 |---|---:|---:|---|
 | indices le matin européen | 167 | -0.49 R | en test |
-| horizon ~3 h | 362 | -0.20 R | en test |
+| horizon ~3 h | 363 | -0.20 R | en test |
 | confiance moyenne | 92 | -0.09 R | en test |
 | entrées dans l'heure avant l'ouverture américaine | 32 | +0.33 R | en test |
 | reprise juste après un stop | 33 | -0.06 R | en test |
@@ -231,7 +231,7 @@ Notes :
 - ethereum, pdhl : -0,52 R contre +0,15 R en global sur 40 trades éq. → poids ×0,50 sur cet actif
 - nasdaq, pdhl : +0,61 R contre +0,15 R en global sur 98 trades éq. → poids ×1,34 sur cet actif
 - variante « indices le matin européen » en test : 167 trades, -0,49 R net, pas meilleure que les signaux réels
-- variante « horizon ~3 h » en test : 362 trades, -0,20 R net, pas meilleure que les signaux réels
+- variante « horizon ~3 h » en test : 363 trades, -0,20 R net, pas meilleure que les signaux réels
 - variante « confiance moyenne » en test : 92 trades, -0,09 R net, encore 8 trades avant décision
 - variante « entrées dans l'heure avant l'ouverture américaine » en test : 32 trades, +0,33 R net, encore 68 trades avant décision
 - variante « reprise juste après un stop » en test : 33 trades, -0,06 R net, encore 67 trades avant décision
