@@ -1,102 +1,5 @@
 [
   {
-    "id": "1b49188514",
-    "asset": "nasdaq",
-    "asset_label": "Nasdaq 100 (NQ)",
-    "direction": "long",
-    "entry": 27728.75,
-    "take_profit": 28135.0,
-    "stop_loss": 27593.5,
-    "risk_reward": 3.0,
-    "confidence": "fort",
-    "score": 6.25,
-    "criteria": [
-      "adx",
-      "corr",
-      "macd",
-      "trend_15m",
-      "trend_1h",
-      "trend_5m",
-      "vwap"
-    ],
-    "rationale": "Achat : tendance forte (ADX), marché meneur favorable, MACD en expansion, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 225.40 (0.81 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 3 h ≈ 89%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
-    "news_context": "actualité à surveiller (score 2) : Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
-    "created_at": "2026-12-03T16:21:23Z",
-    "expires_at": "2026-12-04T16:21:23Z",
-    "status": "open",
-    "closed_at": null,
-    "close_price": null,
-    "pnl_pct": null,
-    "pnl_gross_pct": null,
-    "duration_minutes": null,
-    "hourly_range": 225.4,
-    "source": "shadow",
-    "horizon": "24h",
-    "horizon_minutes": 1440,
-    "meta": {
-      "tick": 0.25,
-      "details": {
-        "trend_5m": "EMA20 27401.60 / EMA50 27375.04 (15 min)",
-        "trend_15m": "EMA20 27402.77 / EMA50 27381.32",
-        "trend_1h": "prix vs EMA20 1 h 27361.88",
-        "adx": "ADX15 21.3 (+DI 31.6 / -DI 18.7)",
-        "vwap": "VWAP jour 27411.86",
-        "rsi": "RSI14 5 min 74.4",
-        "macd": "histogramme MACD 58.7764",
-        "level": "support 27273.50 / résistance -",
-        "volume": "z-score volume 0.85",
-        "orb": "range d'ouverture 27295.25 – 27527.00",
-        "pdhl": "veille : haut 27553.00 / bas 27193.00",
-        "corr": "VIX -3.6 % sur 15 min"
-      },
-      "support": 27273.5,
-      "resistance": null,
-      "atr_5m": 102.95027913374669,
-      "atr_ratio": 1.594003302932173,
-      "hourly_range_pct": 0.8129,
-      "adx_15m": 21.335916108918976,
-      "sigma_5m": 0.0021163772267482396,
-      "p_resolution": 0.886,
-      "p_tp_neutral": 0.36966666666666664,
-      "activity_ratio": null,
-      "base_minutes": 15,
-      "ctx": {
-        "adx": 21.34,
-        "rsi_dir": 74.4,
-        "vwap_ext": 1.4059,
-        "ema_ext": 1.4514,
-        "atr_ratio": 1.594,
-        "range_pct": 0.8129,
-        "cost_r": 0.0307,
-        "us_open_min": 111.4,
-        "weekday": 3
-      },
-      "exit_override": {
-        "stop_x": 1.5,
-        "target_x": 3.0,
-        "minutes": 1440,
-        "source": "essai 29"
-      },
-      "price_time": "2026-12-03T16:15:00Z",
-      "variant": "horizon_3h",
-      "exc": {
-        "mfe": 0.4732,
-        "mae": 0.9094,
-        "armed": {
-          "0.5": false,
-          "0.8": false,
-          "1.0": false
-        },
-        "be": {
-          "0.5": false,
-          "0.8": false,
-          "1.0": false
-        },
-        "last_ts": 1796322660
-      }
-    }
-  },
-  {
     "id": "7162b51326",
     "asset": "nasdaq",
     "asset_label": "Nasdaq 100 (NQ)",
@@ -176,7 +79,7 @@
       "variant": "horizon_3h",
       "exc": {
         "mfe": 0.8075,
-        "mae": 0.5258,
+        "mae": 0.6578,
         "armed": {
           "0.5": true,
           "0.8": true,
@@ -187,7 +90,7 @@
           "0.8": true,
           "1.0": false
         },
-        "last_ts": 1796322660
+        "last_ts": 1796322960
       }
     }
   },
@@ -264,7 +167,7 @@
       "price_time": "2026-12-03T18:00:00Z",
       "variant": "horizon_3h_gold",
       "exc": {
-        "mfe": 0.223,
+        "mfe": 0.2635,
         "mae": 0.6959,
         "armed": {
           "0.5": false,
@@ -276,7 +179,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796322660
+        "last_ts": 1796322960
       }
     }
   },
@@ -353,6 +256,109 @@
         "weekday": 3
       },
       "price_time": "2026-12-03T18:35:00Z",
+      "ctx_avoid": [
+        "force de tendance (ADX 15 min) : bas (< 27)",
+        "volatilité du moment / moyenne 24 h : bas (< 1,07)",
+        "jour de la semaine : jeudi"
+      ],
+      "model_r": -0.043,
+      "filters": [
+        "filtre_contexte",
+        "modele_arbres",
+        "bot_en_ombre"
+      ],
+      "filters_checked": true,
+      "variant": "modele_arbres",
+      "exc": {
+        "mfe": 0.0,
+        "mae": 0.0947,
+        "armed": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "be": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "last_ts": null
+      }
+    }
+  },
+  {
+    "id": "4970b47314",
+    "asset": "gold",
+    "asset_label": "Or (XAU/USD)",
+    "direction": "long",
+    "entry": 3776.5,
+    "take_profit": 3790.8,
+    "stop_loss": 3767.0,
+    "risk_reward": 1.51,
+    "confidence": "fort",
+    "score": 5.75,
+    "criteria": [
+      "adx",
+      "macd",
+      "rsi",
+      "trend_15m",
+      "trend_1h",
+      "vwap"
+    ],
+    "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.78 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 66%.",
+    "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+    "created_at": "2026-12-03T18:46:18Z",
+    "expires_at": "2026-12-03T19:46:18Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 23.779175,
+    "source": "shadow",
+    "horizon": "1h",
+    "horizon_minutes": 60,
+    "meta": {
+      "tick": 0.1,
+      "details": {
+        "trend_5m": "EMA20 3772.56 / EMA50 3773.27 (5 min)",
+        "trend_15m": "EMA20 3771.91 / EMA50 3752.31",
+        "trend_1h": "prix vs EMA20 1 h 3736.96",
+        "adx": "ADX15 24.9 (+DI 21.0 / -DI 15.2)",
+        "vwap": "VWAP jour 3747.83",
+        "rsi": "RSI14 5 min 54.8",
+        "macd": "histogramme MACD 0.9028",
+        "level": "support 3762.20 / résistance 3797.70",
+        "volume": "z-score volume -1.99",
+        "pdhl": "veille : haut 3706.00 / bas 3594.80",
+        "activity": "activité de l'heure 0.72× la moyenne",
+        "corr": "DXY +0.00 % sur 1 h, taux 10 ans -0.2 % sur 1 h"
+      },
+      "support": 3762.199951171875,
+      "resistance": 3797.699951171875,
+      "atr_5m": 5.312349005485743,
+      "atr_ratio": 0.8584566932875356,
+      "hourly_range_pct": 0.6297,
+      "adx_15m": 24.927251926205944,
+      "sigma_5m": 0.00110094454144199,
+      "p_resolution": 0.6596666666666666,
+      "p_tp_neutral": 0.242,
+      "activity_ratio": 0.725,
+      "base_minutes": 5,
+      "ctx": {
+        "adx": 24.93,
+        "rsi_dir": 54.83,
+        "vwap_ext": 1.2055,
+        "ema_ext": 0.1656,
+        "atr_ratio": 0.858,
+        "activity": 0.725,
+        "range_pct": 0.6297,
+        "cost_r": 0.0795,
+        "us_open_min": 256.3,
+        "weekday": 3
+      },
+      "price_time": "2026-12-03T18:40:00Z",
       "ctx_avoid": [
         "force de tendance (ADX 15 min) : bas (< 27)",
         "volatilité du moment / moyenne 24 h : bas (< 1,07)",
