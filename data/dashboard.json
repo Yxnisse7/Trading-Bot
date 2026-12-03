@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:16:41.226620+01:00",
+  "updated_at": "2026-12-03T17:21:34.737256+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2167,8 +2167,8 @@
       "pnl_pct": -85.849,
       "avg_pnl_pct": -0.0392
     },
-    "open": 0,
-    "open_shadow": 0
+    "open": 1,
+    "open_shadow": 3
   },
   "by_source": {
     "bot": {
@@ -2282,7 +2282,7 @@
         "pnl_pct": -27.3665,
         "avg_pnl_pct": -0.0349
       },
-      "open": 0,
+      "open": 1,
       "session_utc": [
         13,
         20
@@ -5600,7 +5600,146 @@
       ]
     }
   ],
-  "open_signals": [],
+  "open_signals": [
+    {
+      "id": "bbcedc78a8",
+      "asset": "nasdaq",
+      "asset_label": "Nasdaq 100 (NQ)",
+      "direction": "long",
+      "horizon": "24h",
+      "entry": 27728.75,
+      "take_profit": 27997.5,
+      "stop_loss": 27639.0,
+      "risk_reward": 2.99,
+      "confidence": "fort",
+      "score": 6.25,
+      "criteria": [
+        "adx",
+        "corr",
+        "macd",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "bot",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-03T16:21:23Z",
+      "closed_at": null,
+      "created_local": "03/12 17:21",
+      "expires_at": "2026-12-04T16:21:23Z",
+      "rationale": "Achat : tendance forte (ADX), marché meneur favorable, MACD en expansion, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 149.57 (0.54 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 88%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+      "news_context": "actualité à surveiller (score 2) : Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
+      "manual_exit": null
+    },
+    {
+      "id": "1b49188514",
+      "asset": "nasdaq",
+      "asset_label": "Nasdaq 100 (NQ)",
+      "direction": "long",
+      "horizon": "24h",
+      "entry": 27728.75,
+      "take_profit": 28135.0,
+      "stop_loss": 27593.5,
+      "risk_reward": 3.0,
+      "confidence": "fort",
+      "score": 6.25,
+      "criteria": [
+        "adx",
+        "corr",
+        "macd",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-03T16:21:23Z",
+      "closed_at": null,
+      "created_local": "03/12 17:21",
+      "expires_at": "2026-12-04T16:21:23Z",
+      "rationale": "Achat : tendance forte (ADX), marché meneur favorable, MACD en expansion, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 225.40 (0.81 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 3 h ≈ 89%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+      "news_context": "actualité à surveiller (score 2) : Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
+      "manual_exit": null
+    },
+    {
+      "id": "e5e568b71b",
+      "asset": "gold",
+      "asset_label": "Or (XAU/USD)",
+      "direction": "long",
+      "horizon": "1h",
+      "entry": 3787.3,
+      "take_profit": 3796.7,
+      "stop_loss": 3779.5,
+      "risk_reward": 1.21,
+      "confidence": "fort",
+      "score": 5.75,
+      "criteria": [
+        "adx",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-03T16:21:23Z",
+      "closed_at": null,
+      "created_local": "03/12 17:21",
+      "expires_at": "2026-12-03T17:21:23Z",
+      "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.60 (0.62 %), TP = 40 % du range, SL = 33 % du range, probabilité de résolution sous 1 h ≈ 98%.",
+      "news_context": "actualité à surveiller (score 2) : Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
+      "manual_exit": null
+    },
+    {
+      "id": "193b8c0505",
+      "asset": "gold",
+      "asset_label": "Or (XAU/USD)",
+      "direction": "long",
+      "horizon": "3h",
+      "entry": 3787.3,
+      "take_profit": 3802.0,
+      "stop_loss": 3775.1,
+      "risk_reward": 1.2,
+      "confidence": "fort",
+      "score": 5.75,
+      "criteria": [
+        "adx",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-03T16:21:23Z",
+      "closed_at": null,
+      "created_local": "03/12 17:21",
+      "expires_at": "2026-12-03T19:21:23Z",
+      "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 37.11 (0.98 %), TP = 40 % du range, SL = 33 % du range, probabilité de résolution sous 3 h ≈ 96%.",
+      "news_context": "actualité à surveiller (score 2) : Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
+      "manual_exit": null
+    }
+  ],
   "recent_trades": [
     {
       "id": "359945f67a",
@@ -8162,8 +8301,8 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-03T16:16:25Z",
-    "last_scan_note": "0 signal(aux)",
+    "last_scan": "2026-12-03T16:21:23Z",
+    "last_scan_note": "1 signal(aux)",
     "last_summary": "2026-12-02T17:23:07Z",
     "last_track": "2026-12-03T14:21:20Z",
     "last_summary_day": "2026-12-02",
@@ -8191,7 +8330,7 @@
     "avg_win": 177.66,
     "avg_loss": -111.99,
     "open_positions": 5,
-    "skipped": 45,
+    "skipped": 46,
     "risky": 195
   },
   "stress": {
@@ -26294,7 +26433,7 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-12-03T16:00:00Z",
+      "checked_hour": "2026-12-03T16:15:00Z",
       "n": 17,
       "mean_r": -0.4226,
       "levels": {
