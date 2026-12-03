@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 03/12/2026 à 12:21 (Europe/Paris)._
+_Mis à jour le 03/12/2026 à 12:25 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 03/12/2026 à 12:21 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **36%** — hasard attendu 37%, avantage **-2%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-10.13 %** (brut -5.74 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2181** clôturés, 2 ouverts, taux de réussite 33% (hasard attendu 36%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2182** clôturés, 1 ouverts, taux de réussite 33% (hasard attendu 36%)
 
 ## Statistiques
 
@@ -114,18 +114,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2181 | 600 | 1194 | 387 | 33% | -0.040 % |
+| adx | 2182 | 601 | 1194 | 387 | 33% | -0.040 % |
 | corr | 228 | 64 | 130 | 34 | 33% | +0.002 % |
 | level | 207 | 59 | 99 | 49 | 37% | -0.051 % |
 | macd | 565 | 141 | 319 | 105 | 31% | -0.025 % |
 | orb | 147 | 44 | 69 | 34 | 39% | +0.029 % |
 | pdhl | 249 | 78 | 123 | 48 | 39% | +0.058 % |
 | rsi | 1689 | 479 | 928 | 282 | 34% | -0.034 % |
-| trend_15m | 2181 | 600 | 1194 | 387 | 33% | -0.040 % |
-| trend_1h | 2155 | 592 | 1182 | 381 | 33% | -0.040 % |
-| trend_5m | 1983 | 555 | 1095 | 333 | 34% | -0.037 % |
+| trend_15m | 2182 | 601 | 1194 | 387 | 33% | -0.040 % |
+| trend_1h | 2156 | 593 | 1182 | 381 | 33% | -0.039 % |
+| trend_5m | 1984 | 556 | 1095 | 333 | 34% | -0.037 % |
 | volume | 56 | 12 | 38 | 6 | 24% | -0.129 % |
-| vwap | 2130 | 588 | 1169 | 373 | 33% | -0.039 % |
+| vwap | 2131 | 589 | 1169 | 373 | 34% | -0.039 % |
 
 ### Fantômes par actif
 
@@ -134,7 +134,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | bitcoin | 138 | 34 | 73 | 31 | 32% | -0.114 % |
 | ethereum | 112 | 27 | 69 | 16 | 28% | -0.208 % |
 | euro | 86 | 33 | 46 | 7 | 42% | -0.012 % |
-| gold | 728 | 225 | 325 | 178 | 41% | -0.014 % |
+| gold | 729 | 226 | 325 | 178 | 41% | -0.014 % |
 | nasdaq | 784 | 180 | 502 | 102 | 26% | -0.035 % |
 | oil | 178 | 54 | 90 | 34 | 38% | -0.039 % |
 | sp500 | 155 | 47 | 89 | 19 | 35% | -0.014 % |
@@ -196,7 +196,7 @@ Tranches horaires évitées (UTC) : [9, 10, 12, 19]
 Corrections par actif :
 
 - bitcoin : {'macd': 0.527, 'pdhl': 0.714}
-- ethereum : {'trend_5m': 0.874, 'trend_15m': 0.874, 'trend_1h': 0.874, 'adx': 0.874, 'vwap': 0.737, 'rsi': 0.751, 'macd': 0.879, 'level': 0.5, 'pdhl': 0.5}
+- ethereum : {'trend_5m': 0.872, 'trend_15m': 0.872, 'trend_1h': 0.872, 'adx': 0.872, 'vwap': 0.736, 'rsi': 0.751, 'macd': 0.879, 'level': 0.5, 'pdhl': 0.5}
 - nasdaq : {'pdhl': 1.378}
 - sp500 : {'pdhl': 0.989}
 
@@ -204,7 +204,7 @@ Corrections par actif :
 |---|---:|---:|---|
 | indices le matin européen | 175 | -0.52 R | en test |
 | horizon ~3 h | 391 | -0.26 R | en test |
-| confiance moyenne | 95 | -0.10 R | en test |
+| confiance moyenne | 96 | -0.08 R | en test |
 | entrées dans l'heure avant l'ouverture américaine | 34 | +0.25 R | en test |
 | reprise juste après un stop | 33 | -0.06 R | en test |
 | nouvel actif : S&P 500 (ES) | 81 | -0.00 R | en test |
@@ -233,7 +233,7 @@ Notes :
 - sp500, pdhl : -0,24 R contre +0,13 R en global sur 33 trades éq. → poids ×0,99 sur cet actif
 - variante « indices le matin européen » en test : 175 trades, -0,52 R net, pas meilleure que les signaux réels
 - variante « horizon ~3 h » en test : 391 trades, -0,26 R net, pas meilleure que les signaux réels
-- variante « confiance moyenne » en test : 95 trades, -0,10 R net, encore 5 trades avant décision
+- variante « confiance moyenne » en test : 96 trades, -0,08 R net, encore 4 trades avant décision
 - variante « entrées dans l'heure avant l'ouverture américaine » en test : 34 trades, +0,25 R net, encore 66 trades avant décision
 - variante « reprise juste après un stop » en test : 33 trades, -0,06 R net, encore 67 trades avant décision
 
