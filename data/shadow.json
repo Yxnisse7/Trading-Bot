@@ -73,7 +73,7 @@
       "price_time": "2026-12-04T21:05:00Z",
       "variant": "essai_bitcoin",
       "exc": {
-        "mfe": 0.5019,
+        "mfe": 0.5804,
         "mae": 0.2346,
         "armed": {
           "0.5": true,
@@ -81,12 +81,88 @@
           "1.0": false
         },
         "be": {
-          "0.5": false,
+          "0.5": true,
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796418660
+        "last_ts": 1796418960
       }
+    }
+  },
+  {
+    "id": "a0c524c308",
+    "asset": "ethereum",
+    "asset_label": "Ethereum (ETH/USD)",
+    "direction": "short",
+    "entry": 1519.7,
+    "take_profit": 1504.3,
+    "stop_loss": 1530.0,
+    "risk_reward": 1.5,
+    "confidence": "fort",
+    "score": 5.77,
+    "criteria": [
+      "adx",
+      "macd",
+      "rsi",
+      "trend_15m",
+      "trend_1h",
+      "trend_5m",
+      "vwap"
+    ],
+    "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 25.72 (1.69 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
+    "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité à surveiller (score 3) : Treasury yields are falling Friday, but don’t blame the ugly jobs report | Dollar drops after jobs report but set for weekly gain",
+    "created_at": "2026-12-04T21:16:21Z",
+    "expires_at": "2026-12-04T22:16:21Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 25.716957,
+    "source": "shadow",
+    "horizon": "1h",
+    "horizon_minutes": 60,
+    "meta": {
+      "tick": 0.1,
+      "details": {
+        "trend_5m": "EMA20 1532.56 / EMA50 1541.49 (5 min)",
+        "trend_15m": "EMA20 1542.29 / EMA50 1554.36",
+        "trend_1h": "prix vs EMA20 1 h 1557.15",
+        "adx": "ADX15 27.1 (+DI 9.7 / -DI 22.5)",
+        "vwap": "VWAP jour 1558.22",
+        "rsi": "RSI14 5 min 39.5",
+        "macd": "histogramme MACD -0.5795",
+        "level": "support 1502.00 / résistance 1562.00",
+        "volume": "z-score volume -0.55",
+        "pdhl": "veille : haut 1668.84 / bas 1477.01",
+        "activity": "activité de l'heure 1.16× la moyenne"
+      },
+      "support": 1502.0,
+      "resistance": 1562.0,
+      "atr_5m": 10.9859087133464,
+      "atr_ratio": 1.369023768627347,
+      "hourly_range_pct": 1.6923,
+      "adx_15m": 27.086718510641933,
+      "sigma_5m": 0.004102916552704839,
+      "p_resolution": 0.859,
+      "p_tp_neutral": 0.348,
+      "activity_ratio": 1.157,
+      "base_minutes": 5,
+      "ctx": {
+        "adx": 27.09,
+        "rsi_dir": 60.52,
+        "vwap_ext": 1.4984,
+        "ema_ext": 0.5005,
+        "atr_ratio": 1.369,
+        "activity": 1.157,
+        "range_pct": 1.6923,
+        "cost_r": 0.118,
+        "us_open_min": 406.4,
+        "weekday": 4
+      },
+      "price_time": "2026-12-04T21:15:00Z",
+      "variant": "essai_ethereum"
     }
   }
 ]
