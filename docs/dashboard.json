@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:31:36.555693+01:00",
+  "updated_at": "2026-12-04T06:36:20.616960+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2193,18 +2193,18 @@
       "avg_pnl_pct": -0.0554
     },
     "shadow": {
-      "n": 2205,
-      "tp": 608,
+      "n": 2206,
+      "tp": 609,
       "sl": 1204,
       "expired": 393,
-      "win_rate": 0.3355408388520971,
-      "neutral_win_rate": 0.3615,
-      "edge": -0.026,
-      "pnl_pct": -88.1201,
-      "avg_pnl_pct": -0.04
+      "win_rate": 0.3359073359073359,
+      "neutral_win_rate": 0.3616,
+      "edge": -0.0257,
+      "pnl_pct": -87.4462,
+      "avg_pnl_pct": -0.0396
     },
     "open": 0,
-    "open_shadow": 1
+    "open_shadow": 0
   },
   "by_source": {
     "bot": {
@@ -2241,15 +2241,15 @@
       "avg_pnl_pct": 0.0
     },
     "shadow": {
-      "n": 2205,
-      "tp": 608,
+      "n": 2206,
+      "tp": 609,
       "sl": 1204,
       "expired": 393,
-      "win_rate": 0.3355408388520971,
-      "neutral_win_rate": 0.3615,
-      "edge": -0.026,
-      "pnl_pct": -88.1201,
-      "avg_pnl_pct": -0.04
+      "win_rate": 0.3359073359073359,
+      "neutral_win_rate": 0.3616,
+      "edge": -0.0257,
+      "pnl_pct": -87.4462,
+      "avg_pnl_pct": -0.0396
     }
   },
   "by_horizon": {
@@ -2428,15 +2428,15 @@
         "avg_pnl_pct": -0.1631
       },
       "shadow": {
-        "n": 114,
-        "tp": 28,
+        "n": 115,
+        "tp": 29,
         "sl": 70,
         "expired": 16,
-        "win_rate": 0.2857142857142857,
-        "neutral_win_rate": 0.4069,
-        "edge": -0.1212,
-        "pnl_pct": -23.015,
-        "avg_pnl_pct": -0.2019
+        "win_rate": 0.29292929292929293,
+        "neutral_win_rate": 0.4073,
+        "edge": -0.1144,
+        "pnl_pct": -22.3411,
+        "avg_pnl_pct": -0.1943
       },
       "open": 0,
       "session_utc": null,
@@ -2581,15 +2581,15 @@
       "label": "Tendance 5 min",
       "weight": 1.0,
       "stats": {
-        "n": 2191,
-        "tp": 616,
+        "n": 2192,
+        "tp": 617,
         "sl": 1203,
         "expired": 372,
-        "win_rate": 0.33864760857614074,
+        "win_rate": 0.33901098901098903,
         "neutral_win_rate": 0.3586,
-        "edge": -0.02,
-        "pnl_pct": -84.7396,
-        "avg_pnl_pct": -0.0387
+        "edge": -0.0196,
+        "pnl_pct": -84.0657,
+        "avg_pnl_pct": -0.0384
       },
       "by_source": {
         "bot": {
@@ -2626,18 +2626,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2003,
-          "tp": 562,
+          "n": 2004,
+          "tp": 563,
           "sl": 1105,
           "expired": 336,
-          "win_rate": 0.33713257348530296,
+          "win_rate": 0.33752997601918466,
           "neutral_win_rate": 0.358,
-          "edge": -0.0209,
-          "pnl_pct": -75.3038,
-          "avg_pnl_pct": -0.0376
+          "edge": -0.0205,
+          "pnl_pct": -74.6299,
+          "avg_pnl_pct": -0.0372
         }
       },
       "last_trades": [
+        {
+          "id": "151d451bf2",
+          "asset": "ethereum",
+          "asset_label": "Ethereum (ETH/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 1578.4,
+          "take_profit": 1566.5,
+          "stop_loss": 1588.3,
+          "risk_reward": 1.2,
+          "confidence": "fort",
+          "score": 5.57,
+          "criteria": [
+            "adx",
+            "corr",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "tp",
+          "pnl_pct": 0.6739,
+          "pnl_gross_pct": 0.7539,
+          "duration_minutes": 49,
+          "close_price": 1566.5,
+          "created_at": "2026-12-04T04:46:00Z",
+          "closed_at": "2026-12-04T05:35:00Z",
+          "created_local": "04/12 05:46",
+          "expires_at": "2026-12-04T05:46:00Z",
+          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 33.66 (2.13 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 75%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "5079c4b32c",
           "asset": "bitcoin",
@@ -2875,40 +2910,6 @@
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 234.02 (0.85 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 3 h ≈ 86%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
           "news_context": "actualité à surveiller (score 2) : Dollar rallies on Fed rate hike expectations, safe-haven appeal",
           "manual_exit": null
-        },
-        {
-          "id": "87611f8cff",
-          "asset": "nasdaq",
-          "asset_label": "Nasdaq 100 (NQ)",
-          "direction": "long",
-          "horizon": "24h",
-          "entry": 27727.0,
-          "take_profit": 27998.0,
-          "stop_loss": 27636.5,
-          "risk_reward": 2.99,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "bot",
-          "status": "sl",
-          "pnl_pct": -0.3364,
-          "pnl_gross_pct": -0.3264,
-          "duration_minutes": 77,
-          "close_price": 27636.5,
-          "created_at": "2026-12-03T17:01:53Z",
-          "closed_at": "2026-12-03T18:19:00Z",
-          "created_local": "03/12 18:01",
-          "expires_at": "2026-12-04T17:01:53Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 150.45 (0.54 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 89%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
-          "news_context": "actualité à surveiller (score 2) : Dollar rallies on Fed rate hike expectations, safe-haven appeal",
-          "manual_exit": null
         }
       ]
     },
@@ -2917,350 +2918,14 @@
       "label": "Tendance 15 min",
       "weight": 1.0,
       "stats": {
-        "n": 2411,
-        "tp": 666,
+        "n": 2412,
+        "tp": 667,
         "sl": 1313,
         "expired": 432,
-        "win_rate": 0.33653360282971195,
+        "win_rate": 0.3368686868686869,
         "neutral_win_rate": 0.3621,
-        "edge": -0.0256,
-        "pnl_pct": -99.4322,
-        "avg_pnl_pct": -0.0412
-      },
-      "by_source": {
-        "bot": {
-          "n": 206,
-          "tp": 58,
-          "sl": 109,
-          "expired": 39,
-          "win_rate": 0.3473053892215569,
-          "neutral_win_rate": 0.368,
-          "edge": -0.0207,
-          "pnl_pct": -11.3121,
-          "avg_pnl_pct": -0.0549
-        },
-        "manual": {
-          "n": 0,
-          "tp": 0,
-          "sl": 0,
-          "expired": 0,
-          "win_rate": null,
-          "neutral_win_rate": null,
-          "edge": null,
-          "pnl_pct": 0,
-          "avg_pnl_pct": 0.0
-        },
-        "request": {
-          "n": 0,
-          "tp": 0,
-          "sl": 0,
-          "expired": 0,
-          "win_rate": null,
-          "neutral_win_rate": null,
-          "edge": null,
-          "pnl_pct": 0,
-          "avg_pnl_pct": 0.0
-        },
-        "shadow": {
-          "n": 2205,
-          "tp": 608,
-          "sl": 1204,
-          "expired": 393,
-          "win_rate": 0.3355408388520971,
-          "neutral_win_rate": 0.3615,
-          "edge": -0.026,
-          "pnl_pct": -88.1201,
-          "avg_pnl_pct": -0.04
-        }
-      },
-      "last_trades": [
-        {
-          "id": "5079c4b32c",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 52924.0,
-          "take_profit": 52122.0,
-          "stop_loss": 53480.0,
-          "risk_reward": 1.44,
-          "confidence": "fort",
-          "score": 5.0,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -1.1106,
-          "pnl_gross_pct": -1.0506,
-          "duration_minutes": 2,
-          "close_price": 53480.0,
-          "created_at": "2026-12-04T00:26:24Z",
-          "closed_at": "2026-12-04T00:29:00Z",
-          "created_local": "04/12 01:26",
-          "expires_at": "2026-12-04T01:26:24Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min. Range moyen sur 1 h ≈ 1391.2 (2.63 %), TP = 58 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 80%.",
-          "news_context": "actualité à surveiller (score 1) : Trump says he received phone call from Warsh ahead of Fed meeting",
-          "manual_exit": null
-        },
-        {
-          "id": "a07ff7ae47",
-          "asset": "ethereum",
-          "asset_label": "Ethereum (ETH/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 1602.7,
-          "take_profit": 1620.9,
-          "stop_loss": 1590.6,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.4,
-          "criteria": [
-            "adx",
-            "level",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 1.0556,
-          "pnl_gross_pct": 1.1356,
-          "duration_minutes": 1,
-          "close_price": 1620.9,
-          "created_at": "2026-12-03T21:16:09Z",
-          "closed_at": "2026-12-03T21:18:00Z",
-          "created_local": "03/12 22:16",
-          "expires_at": "2026-12-03T22:16:09Z",
-          "rationale": "Achat : tendance forte (ADX), niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 30.37 (1.89 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 88%.",
-          "news_context": "actualité à surveiller (score 2) : Trump says he received phone call from Warsh ahead of Fed meeting | Dollar climbs on Fed rate hike expectations, safe-haven boost",
-          "manual_exit": null
-        },
-        {
-          "id": "060277fbcb",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 51962.0,
-          "take_profit": 51217.0,
-          "stop_loss": 52459.0,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -1.0165,
-          "pnl_gross_pct": -0.9565,
-          "duration_minutes": 5,
-          "close_price": 52459.0,
-          "created_at": "2026-12-03T21:11:22Z",
-          "closed_at": "2026-12-03T21:17:00Z",
-          "created_local": "03/12 22:11",
-          "expires_at": "2026-12-03T22:11:22Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1241.6 (2.39 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 90%.",
-          "news_context": "actualité à surveiller (score 1) : Dollar climbs on Fed rate hike expectations, safe-haven boost",
-          "manual_exit": null
-        },
-        {
-          "id": "b844ebc358",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 3777.5,
-          "take_profit": 3791.8,
-          "stop_loss": 3768.0,
-          "risk_reward": 1.51,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.2606,
-          "pnl_gross_pct": 0.2806,
-          "duration_minutes": 60,
-          "close_price": 3788.1,
-          "created_at": "2026-12-03T18:56:04Z",
-          "closed_at": "2026-12-03T19:56:06Z",
-          "created_local": "03/12 19:56",
-          "expires_at": "2026-12-03T19:56:04Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.86 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 57%.",
-          "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-          "manual_exit": null
-        },
-        {
-          "id": "0871fcf00e",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 84.98,
-          "take_profit": 84.7,
-          "stop_loss": 85.2,
-          "risk_reward": 1.27,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.2995,
-          "pnl_gross_pct": 0.3295,
-          "duration_minutes": 3,
-          "close_price": 84.7,
-          "created_at": "2026-12-03T18:51:15Z",
-          "closed_at": "2026-12-03T18:55:00Z",
-          "created_local": "03/12 19:51",
-          "expires_at": "2026-12-03T19:51:15Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.55 (0.65 %), TP = 50 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 92%.",
-          "news_context": "actualité à surveiller (score 2) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-          "manual_exit": null
-        },
-        {
-          "id": "b79bcb790a",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 3777.7,
-          "take_profit": 3792.0,
-          "stop_loss": 3768.2,
-          "risk_reward": 1.51,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "macd",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.1785,
-          "pnl_gross_pct": 0.1985,
-          "duration_minutes": 60,
-          "close_price": 3785.2,
-          "created_at": "2026-12-03T18:51:15Z",
-          "closed_at": "2026-12-03T19:51:28Z",
-          "created_local": "03/12 19:51",
-          "expires_at": "2026-12-03T19:51:15Z",
-          "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.83 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 56%.",
-          "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-          "manual_exit": null
-        },
-        {
-          "id": "4970b47314",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 3776.5,
-          "take_profit": 3790.8,
-          "stop_loss": 3767.0,
-          "risk_reward": 1.51,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "macd",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.078,
-          "pnl_gross_pct": 0.098,
-          "duration_minutes": 60,
-          "close_price": 3780.2,
-          "created_at": "2026-12-03T18:46:18Z",
-          "closed_at": "2026-12-03T19:46:28Z",
-          "created_local": "03/12 19:46",
-          "expires_at": "2026-12-03T19:46:18Z",
-          "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.78 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 66%.",
-          "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-          "manual_exit": null
-        },
-        {
-          "id": "eba6823e14",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 3775.8,
-          "take_profit": 3790.1,
-          "stop_loss": 3766.3,
-          "risk_reward": 1.51,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "macd",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.1151,
-          "pnl_gross_pct": 0.1351,
-          "duration_minutes": 60,
-          "close_price": 3780.9,
-          "created_at": "2026-12-03T18:41:19Z",
-          "closed_at": "2026-12-03T19:41:19Z",
-          "created_local": "03/12 19:41",
-          "expires_at": "2026-12-03T19:41:19Z",
-          "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.75 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 69%.",
-          "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-          "manual_exit": null
-        }
-      ]
-    },
-    {
-      "key": "trend_1h",
-      "label": "Tendance 1 h",
-      "weight": 1.0,
-      "stats": {
-        "n": 2385,
-        "tp": 658,
-        "sl": 1301,
-        "expired": 426,
-        "win_rate": 0.33588565594691167,
-        "neutral_win_rate": 0.3619,
-        "edge": -0.026,
-        "pnl_pct": -97.612,
+        "edge": -0.0252,
+        "pnl_pct": -98.7583,
         "avg_pnl_pct": -0.0409
       },
       "by_source": {
@@ -3298,18 +2963,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2179,
-          "tp": 600,
-          "sl": 1192,
-          "expired": 387,
-          "win_rate": 0.33482142857142855,
-          "neutral_win_rate": 0.3613,
-          "edge": -0.0265,
-          "pnl_pct": -86.2999,
+          "n": 2206,
+          "tp": 609,
+          "sl": 1204,
+          "expired": 393,
+          "win_rate": 0.3359073359073359,
+          "neutral_win_rate": 0.3616,
+          "edge": -0.0257,
+          "pnl_pct": -87.4462,
           "avg_pnl_pct": -0.0396
         }
       },
       "last_trades": [
+        {
+          "id": "151d451bf2",
+          "asset": "ethereum",
+          "asset_label": "Ethereum (ETH/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 1578.4,
+          "take_profit": 1566.5,
+          "stop_loss": 1588.3,
+          "risk_reward": 1.2,
+          "confidence": "fort",
+          "score": 5.57,
+          "criteria": [
+            "adx",
+            "corr",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "tp",
+          "pnl_pct": 0.6739,
+          "pnl_gross_pct": 0.7539,
+          "duration_minutes": 49,
+          "close_price": 1566.5,
+          "created_at": "2026-12-04T04:46:00Z",
+          "closed_at": "2026-12-04T05:35:00Z",
+          "created_local": "04/12 05:46",
+          "expires_at": "2026-12-04T05:46:00Z",
+          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 33.66 (2.13 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 75%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "5079c4b32c",
           "asset": "bitcoin",
@@ -3547,57 +3247,23 @@
           "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.78 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 66%.",
           "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
           "manual_exit": null
-        },
-        {
-          "id": "eba6823e14",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 3775.8,
-          "take_profit": 3790.1,
-          "stop_loss": 3766.3,
-          "risk_reward": 1.51,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "macd",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.1151,
-          "pnl_gross_pct": 0.1351,
-          "duration_minutes": 60,
-          "close_price": 3780.9,
-          "created_at": "2026-12-03T18:41:19Z",
-          "closed_at": "2026-12-03T19:41:19Z",
-          "created_local": "03/12 19:41",
-          "expires_at": "2026-12-03T19:41:19Z",
-          "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.75 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 69%.",
-          "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-          "manual_exit": null
         }
       ]
     },
     {
-      "key": "adx",
-      "label": "Force de tendance (ADX)",
+      "key": "trend_1h",
+      "label": "Tendance 1 h",
       "weight": 1.0,
       "stats": {
-        "n": 2411,
-        "tp": 666,
-        "sl": 1313,
-        "expired": 432,
-        "win_rate": 0.33653360282971195,
-        "neutral_win_rate": 0.3621,
-        "edge": -0.0256,
-        "pnl_pct": -99.4322,
-        "avg_pnl_pct": -0.0412
+        "n": 2386,
+        "tp": 659,
+        "sl": 1301,
+        "expired": 426,
+        "win_rate": 0.33622448979591835,
+        "neutral_win_rate": 0.3619,
+        "edge": -0.0257,
+        "pnl_pct": -96.9381,
+        "avg_pnl_pct": -0.0406
       },
       "by_source": {
         "bot": {
@@ -3634,18 +3300,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2205,
-          "tp": 608,
-          "sl": 1204,
-          "expired": 393,
-          "win_rate": 0.3355408388520971,
-          "neutral_win_rate": 0.3615,
-          "edge": -0.026,
-          "pnl_pct": -88.1201,
-          "avg_pnl_pct": -0.04
+          "n": 2180,
+          "tp": 601,
+          "sl": 1192,
+          "expired": 387,
+          "win_rate": 0.3351924149470162,
+          "neutral_win_rate": 0.3614,
+          "edge": -0.0262,
+          "pnl_pct": -85.626,
+          "avg_pnl_pct": -0.0393
         }
       },
       "last_trades": [
+        {
+          "id": "151d451bf2",
+          "asset": "ethereum",
+          "asset_label": "Ethereum (ETH/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 1578.4,
+          "take_profit": 1566.5,
+          "stop_loss": 1588.3,
+          "risk_reward": 1.2,
+          "confidence": "fort",
+          "score": 5.57,
+          "criteria": [
+            "adx",
+            "corr",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "tp",
+          "pnl_pct": 0.6739,
+          "pnl_gross_pct": 0.7539,
+          "duration_minutes": 49,
+          "close_price": 1566.5,
+          "created_at": "2026-12-04T04:46:00Z",
+          "closed_at": "2026-12-04T05:35:00Z",
+          "created_local": "04/12 05:46",
+          "expires_at": "2026-12-04T05:46:00Z",
+          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 33.66 (2.13 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 75%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "5079c4b32c",
           "asset": "bitcoin",
@@ -3883,16 +3584,285 @@
           "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.78 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 66%.",
           "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
           "manual_exit": null
+        }
+      ]
+    },
+    {
+      "key": "adx",
+      "label": "Force de tendance (ADX)",
+      "weight": 1.0,
+      "stats": {
+        "n": 2412,
+        "tp": 667,
+        "sl": 1313,
+        "expired": 432,
+        "win_rate": 0.3368686868686869,
+        "neutral_win_rate": 0.3621,
+        "edge": -0.0252,
+        "pnl_pct": -98.7583,
+        "avg_pnl_pct": -0.0409
+      },
+      "by_source": {
+        "bot": {
+          "n": 206,
+          "tp": 58,
+          "sl": 109,
+          "expired": 39,
+          "win_rate": 0.3473053892215569,
+          "neutral_win_rate": 0.368,
+          "edge": -0.0207,
+          "pnl_pct": -11.3121,
+          "avg_pnl_pct": -0.0549
+        },
+        "manual": {
+          "n": 0,
+          "tp": 0,
+          "sl": 0,
+          "expired": 0,
+          "win_rate": null,
+          "neutral_win_rate": null,
+          "edge": null,
+          "pnl_pct": 0,
+          "avg_pnl_pct": 0.0
+        },
+        "request": {
+          "n": 0,
+          "tp": 0,
+          "sl": 0,
+          "expired": 0,
+          "win_rate": null,
+          "neutral_win_rate": null,
+          "edge": null,
+          "pnl_pct": 0,
+          "avg_pnl_pct": 0.0
+        },
+        "shadow": {
+          "n": 2206,
+          "tp": 609,
+          "sl": 1204,
+          "expired": 393,
+          "win_rate": 0.3359073359073359,
+          "neutral_win_rate": 0.3616,
+          "edge": -0.0257,
+          "pnl_pct": -87.4462,
+          "avg_pnl_pct": -0.0396
+        }
+      },
+      "last_trades": [
+        {
+          "id": "151d451bf2",
+          "asset": "ethereum",
+          "asset_label": "Ethereum (ETH/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 1578.4,
+          "take_profit": 1566.5,
+          "stop_loss": 1588.3,
+          "risk_reward": 1.2,
+          "confidence": "fort",
+          "score": 5.57,
+          "criteria": [
+            "adx",
+            "corr",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "tp",
+          "pnl_pct": 0.6739,
+          "pnl_gross_pct": 0.7539,
+          "duration_minutes": 49,
+          "close_price": 1566.5,
+          "created_at": "2026-12-04T04:46:00Z",
+          "closed_at": "2026-12-04T05:35:00Z",
+          "created_local": "04/12 05:46",
+          "expires_at": "2026-12-04T05:46:00Z",
+          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 33.66 (2.13 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 75%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
         },
         {
-          "id": "eba6823e14",
+          "id": "5079c4b32c",
+          "asset": "bitcoin",
+          "asset_label": "Bitcoin (BTC/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 52924.0,
+          "take_profit": 52122.0,
+          "stop_loss": 53480.0,
+          "risk_reward": 1.44,
+          "confidence": "fort",
+          "score": 5.0,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -1.1106,
+          "pnl_gross_pct": -1.0506,
+          "duration_minutes": 2,
+          "close_price": 53480.0,
+          "created_at": "2026-12-04T00:26:24Z",
+          "closed_at": "2026-12-04T00:29:00Z",
+          "created_local": "04/12 01:26",
+          "expires_at": "2026-12-04T01:26:24Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min. Range moyen sur 1 h ≈ 1391.2 (2.63 %), TP = 58 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 80%.",
+          "news_context": "actualité à surveiller (score 1) : Trump says he received phone call from Warsh ahead of Fed meeting",
+          "manual_exit": null
+        },
+        {
+          "id": "a07ff7ae47",
+          "asset": "ethereum",
+          "asset_label": "Ethereum (ETH/USD)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 1602.7,
+          "take_profit": 1620.9,
+          "stop_loss": 1590.6,
+          "risk_reward": 1.5,
+          "confidence": "fort",
+          "score": 5.4,
+          "criteria": [
+            "adx",
+            "level",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "tp",
+          "pnl_pct": 1.0556,
+          "pnl_gross_pct": 1.1356,
+          "duration_minutes": 1,
+          "close_price": 1620.9,
+          "created_at": "2026-12-03T21:16:09Z",
+          "closed_at": "2026-12-03T21:18:00Z",
+          "created_local": "03/12 22:16",
+          "expires_at": "2026-12-03T22:16:09Z",
+          "rationale": "Achat : tendance forte (ADX), niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 30.37 (1.89 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 88%.",
+          "news_context": "actualité à surveiller (score 2) : Trump says he received phone call from Warsh ahead of Fed meeting | Dollar climbs on Fed rate hike expectations, safe-haven boost",
+          "manual_exit": null
+        },
+        {
+          "id": "060277fbcb",
+          "asset": "bitcoin",
+          "asset_label": "Bitcoin (BTC/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 51962.0,
+          "take_profit": 51217.0,
+          "stop_loss": 52459.0,
+          "risk_reward": 1.5,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -1.0165,
+          "pnl_gross_pct": -0.9565,
+          "duration_minutes": 5,
+          "close_price": 52459.0,
+          "created_at": "2026-12-03T21:11:22Z",
+          "closed_at": "2026-12-03T21:17:00Z",
+          "created_local": "03/12 22:11",
+          "expires_at": "2026-12-03T22:11:22Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1241.6 (2.39 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 90%.",
+          "news_context": "actualité à surveiller (score 1) : Dollar climbs on Fed rate hike expectations, safe-haven boost",
+          "manual_exit": null
+        },
+        {
+          "id": "b844ebc358",
           "asset": "gold",
           "asset_label": "Or (XAU/USD)",
           "direction": "long",
           "horizon": "1h",
-          "entry": 3775.8,
-          "take_profit": 3790.1,
-          "stop_loss": 3766.3,
+          "entry": 3777.5,
+          "take_profit": 3791.8,
+          "stop_loss": 3768.0,
+          "risk_reward": 1.51,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "expired",
+          "pnl_pct": 0.2606,
+          "pnl_gross_pct": 0.2806,
+          "duration_minutes": 60,
+          "close_price": 3788.1,
+          "created_at": "2026-12-03T18:56:04Z",
+          "closed_at": "2026-12-03T19:56:06Z",
+          "created_local": "03/12 19:56",
+          "expires_at": "2026-12-03T19:56:04Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.86 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 57%.",
+          "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+          "manual_exit": null
+        },
+        {
+          "id": "0871fcf00e",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 84.98,
+          "take_profit": 84.7,
+          "stop_loss": 85.2,
+          "risk_reward": 1.27,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "tp",
+          "pnl_pct": 0.2995,
+          "pnl_gross_pct": 0.3295,
+          "duration_minutes": 3,
+          "close_price": 84.7,
+          "created_at": "2026-12-03T18:51:15Z",
+          "closed_at": "2026-12-03T18:55:00Z",
+          "created_local": "03/12 19:51",
+          "expires_at": "2026-12-03T19:51:15Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.55 (0.65 %), TP = 50 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 92%.",
+          "news_context": "actualité à surveiller (score 2) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+          "manual_exit": null
+        },
+        {
+          "id": "b79bcb790a",
+          "asset": "gold",
+          "asset_label": "Or (XAU/USD)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 3777.7,
+          "take_profit": 3792.0,
+          "stop_loss": 3768.2,
           "risk_reward": 1.51,
           "confidence": "fort",
           "score": 5.75,
@@ -3906,15 +3876,49 @@
           ],
           "source": "shadow",
           "status": "expired",
-          "pnl_pct": 0.1151,
-          "pnl_gross_pct": 0.1351,
+          "pnl_pct": 0.1785,
+          "pnl_gross_pct": 0.1985,
           "duration_minutes": 60,
-          "close_price": 3780.9,
-          "created_at": "2026-12-03T18:41:19Z",
-          "closed_at": "2026-12-03T19:41:19Z",
-          "created_local": "03/12 19:41",
-          "expires_at": "2026-12-03T19:41:19Z",
-          "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.75 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 69%.",
+          "close_price": 3785.2,
+          "created_at": "2026-12-03T18:51:15Z",
+          "closed_at": "2026-12-03T19:51:28Z",
+          "created_local": "03/12 19:51",
+          "expires_at": "2026-12-03T19:51:15Z",
+          "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.83 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 56%.",
+          "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+          "manual_exit": null
+        },
+        {
+          "id": "4970b47314",
+          "asset": "gold",
+          "asset_label": "Or (XAU/USD)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 3776.5,
+          "take_profit": 3790.8,
+          "stop_loss": 3767.0,
+          "risk_reward": 1.51,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "macd",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "expired",
+          "pnl_pct": 0.078,
+          "pnl_gross_pct": 0.098,
+          "duration_minutes": 60,
+          "close_price": 3780.2,
+          "created_at": "2026-12-03T18:46:18Z",
+          "closed_at": "2026-12-03T19:46:28Z",
+          "created_local": "03/12 19:46",
+          "expires_at": "2026-12-03T19:46:18Z",
+          "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.78 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 66%.",
           "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
           "manual_exit": null
         }
@@ -3925,15 +3929,15 @@
       "label": "VWAP",
       "weight": 0.75,
       "stats": {
-        "n": 2357,
-        "tp": 654,
+        "n": 2358,
+        "tp": 655,
         "sl": 1285,
         "expired": 418,
-        "win_rate": 0.3372872614749871,
+        "win_rate": 0.33762886597938147,
         "neutral_win_rate": 0.361,
-        "edge": -0.0237,
-        "pnl_pct": -93.4725,
-        "avg_pnl_pct": -0.0397
+        "edge": -0.0234,
+        "pnl_pct": -92.7986,
+        "avg_pnl_pct": -0.0394
       },
       "by_source": {
         "bot": {
@@ -3970,18 +3974,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2153,
-          "tp": 596,
+          "n": 2154,
+          "tp": 597,
           "sl": 1178,
           "expired": 379,
-          "win_rate": 0.3359639233370913,
+          "win_rate": 0.3363380281690141,
           "neutral_win_rate": 0.3604,
-          "edge": -0.0244,
-          "pnl_pct": -82.7768,
-          "avg_pnl_pct": -0.0384
+          "edge": -0.0241,
+          "pnl_pct": -82.1029,
+          "avg_pnl_pct": -0.0381
         }
       },
       "last_trades": [
+        {
+          "id": "151d451bf2",
+          "asset": "ethereum",
+          "asset_label": "Ethereum (ETH/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 1578.4,
+          "take_profit": 1566.5,
+          "stop_loss": 1588.3,
+          "risk_reward": 1.2,
+          "confidence": "fort",
+          "score": 5.57,
+          "criteria": [
+            "adx",
+            "corr",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "tp",
+          "pnl_pct": 0.6739,
+          "pnl_gross_pct": 0.7539,
+          "duration_minutes": 49,
+          "close_price": 1566.5,
+          "created_at": "2026-12-04T04:46:00Z",
+          "closed_at": "2026-12-04T05:35:00Z",
+          "created_local": "04/12 05:46",
+          "expires_at": "2026-12-04T05:46:00Z",
+          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 33.66 (2.13 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 75%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "a07ff7ae47",
           "asset": "ethereum",
@@ -4220,40 +4259,6 @@
           "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.75 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 69%.",
           "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
           "manual_exit": null
-        },
-        {
-          "id": "56a70239fd",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "long",
-          "horizon": "3h",
-          "entry": 3774.1,
-          "take_profit": 3796.3,
-          "stop_loss": 3759.3,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": -0.1763,
-          "pnl_gross_pct": -0.1563,
-          "duration_minutes": 180,
-          "close_price": 3768.2,
-          "created_at": "2026-12-03T18:06:13Z",
-          "closed_at": "2026-12-03T21:06:15Z",
-          "created_local": "03/12 19:06",
-          "expires_at": "2026-12-03T21:06:13Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 37.01 (0.98 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 3 h ≈ 86%.",
-          "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-          "manual_exit": null
         }
       ]
     },
@@ -4262,15 +4267,15 @@
       "label": "RSI",
       "weight": 1.0,
       "stats": {
-        "n": 1887,
-        "tp": 539,
+        "n": 1888,
+        "tp": 540,
         "sl": 1025,
         "expired": 323,
-        "win_rate": 0.3446291560102302,
+        "win_rate": 0.3450479233226837,
         "neutral_win_rate": 0.3593,
-        "edge": -0.0147,
-        "pnl_pct": -64.6547,
-        "avg_pnl_pct": -0.0343
+        "edge": -0.0143,
+        "pnl_pct": -63.9808,
+        "avg_pnl_pct": -0.0339
       },
       "by_source": {
         "bot": {
@@ -4307,18 +4312,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 1709,
-          "tp": 486,
+          "n": 1710,
+          "tp": 487,
           "sl": 935,
           "expired": 288,
-          "win_rate": 0.34201266713581985,
-          "neutral_win_rate": 0.3584,
-          "edge": -0.0164,
-          "pnl_pct": -57.2992,
-          "avg_pnl_pct": -0.0335
+          "win_rate": 0.34247538677918427,
+          "neutral_win_rate": 0.3585,
+          "edge": -0.016,
+          "pnl_pct": -56.6253,
+          "avg_pnl_pct": -0.0331
         }
       },
       "last_trades": [
+        {
+          "id": "151d451bf2",
+          "asset": "ethereum",
+          "asset_label": "Ethereum (ETH/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 1578.4,
+          "take_profit": 1566.5,
+          "stop_loss": 1588.3,
+          "risk_reward": 1.2,
+          "confidence": "fort",
+          "score": 5.57,
+          "criteria": [
+            "adx",
+            "corr",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "tp",
+          "pnl_pct": 0.6739,
+          "pnl_gross_pct": 0.7539,
+          "duration_minutes": 49,
+          "close_price": 1566.5,
+          "created_at": "2026-12-04T04:46:00Z",
+          "closed_at": "2026-12-04T05:35:00Z",
+          "created_local": "04/12 05:46",
+          "expires_at": "2026-12-04T05:46:00Z",
+          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 33.66 (2.13 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 75%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "5079c4b32c",
           "asset": "bitcoin",
@@ -4554,40 +4594,6 @@
           "created_local": "03/12 19:46",
           "expires_at": "2026-12-03T19:46:18Z",
           "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.78 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 66%.",
-          "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-          "manual_exit": null
-        },
-        {
-          "id": "eba6823e14",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 3775.8,
-          "take_profit": 3790.1,
-          "stop_loss": 3766.3,
-          "risk_reward": 1.51,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "macd",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.1151,
-          "pnl_gross_pct": 0.1351,
-          "duration_minutes": 60,
-          "close_price": 3780.9,
-          "created_at": "2026-12-03T18:41:19Z",
-          "closed_at": "2026-12-03T19:41:19Z",
-          "created_local": "03/12 19:41",
-          "expires_at": "2026-12-03T19:41:19Z",
-          "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 23.75 (0.63 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 69%.",
           "news_context": "actualité à surveiller (score 3) : Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? | Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
           "manual_exit": null
         }
@@ -5630,43 +5636,7 @@
       ]
     }
   ],
-  "open_signals": [
-    {
-      "id": "151d451bf2",
-      "asset": "ethereum",
-      "asset_label": "Ethereum (ETH/USD)",
-      "direction": "short",
-      "horizon": "1h",
-      "entry": 1578.4,
-      "take_profit": 1566.5,
-      "stop_loss": 1588.3,
-      "risk_reward": 1.2,
-      "confidence": "fort",
-      "score": 5.57,
-      "criteria": [
-        "adx",
-        "corr",
-        "rsi",
-        "trend_15m",
-        "trend_1h",
-        "trend_5m",
-        "vwap"
-      ],
-      "source": "shadow",
-      "status": "open",
-      "pnl_pct": null,
-      "pnl_gross_pct": null,
-      "duration_minutes": null,
-      "close_price": null,
-      "created_at": "2026-12-04T04:46:00Z",
-      "closed_at": null,
-      "created_local": "04/12 05:46",
-      "expires_at": "2026-12-04T05:46:00Z",
-      "rationale": "Vente : tendance forte (ADX), marché meneur favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 33.66 (2.13 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 75%.",
-      "news_context": "actualité calme sur les 2 dernières heures",
-      "manual_exit": null
-    }
-  ],
+  "open_signals": [],
   "recent_trades": [
     {
       "id": "87611f8cff",
@@ -7282,9 +7252,8 @@
       "tranche 19h UTC : -0,28 R sur 95 trades éq. → évitée",
       "bitcoin, macd : -0,47 R contre -0,05 R en global sur 67 trades éq. → poids ×0,53 sur cet actif",
       "bitcoin, pdhl : -0,27 R contre +0,13 R en global sur 48 trades éq. → poids ×0,71 sur cet actif",
-      "ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,20 R contre -0,01 R en global sur 202 trades éq. → poids ×0,89 sur cet actif",
-      "ethereum, vwap : -0,20 R contre -0,00 R en global sur 122 trades éq. → poids ×1,00 sur cet actif",
-      "ethereum, rsi : -0,25 R contre +0,01 R en global sur 149 trades éq. → poids ×0,77 sur cet actif",
+      "ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,20 R contre -0,01 R en global sur 203 trades éq. → poids ×0,91 sur cet actif",
+      "ethereum, rsi : -0,24 R contre +0,01 R en global sur 150 trades éq. → poids ×0,79 sur cet actif",
       "ethereum, macd : -0,32 R contre -0,05 R en global sur 77 trades éq. → poids ×0,88 sur cet actif",
       "ethereum, level : -0,54 R contre -0,01 R en global sur 37 trades éq. → poids ×0,50 sur cet actif",
       "ethereum, pdhl : -0,52 R contre +0,13 R en global sur 40 trades éq. → poids ×0,50 sur cet actif",
@@ -7294,7 +7263,8 @@
       "variante « horizon ~3 h » en test : 393 trades, -0,26 R net, pas meilleure que les signaux réels",
       "variante « confiance moyenne » en test : 97 trades, -0,10 R net, encore 3 trades avant décision",
       "variante « entrées dans l'heure avant l'ouverture américaine » en test : 34 trades, +0,25 R net, encore 66 trades avant décision",
-      "variante « reprise juste après un stop » en test : 33 trades, -0,06 R net, encore 67 trades avant décision"
+      "variante « reprise juste après un stop » en test : 33 trades, -0,06 R net, encore 67 trades avant décision",
+      "variante « nouvel actif : S&P 500 (ES) » en test : 81 trades, -0,00 R net, encore 19 trades avant décision"
     ],
     "avoid_hours_utc": [
       9,
@@ -7302,10 +7272,10 @@
       12,
       19
     ],
-    "sample": 3410,
+    "sample": 3411,
     "sample_by_source": {
       "bot": 206,
-      "shadow": 2205,
+      "shadow": 2206,
       "manual": 1,
       "backtest": 998
     },
@@ -7340,12 +7310,12 @@
         "corr": 0.5
       },
       "ethereum": {
-        "trend_5m": 0.888,
-        "trend_15m": 0.888,
-        "trend_1h": 0.888,
-        "adx": 0.888,
+        "trend_5m": 0.906,
+        "trend_15m": 0.906,
+        "trend_1h": 0.906,
+        "adx": 0.906,
         "vwap": 0.75,
-        "rsi": 0.768,
+        "rsi": 0.793,
         "macd": 0.88,
         "level": 0.5,
         "volume": 0.75,
@@ -7432,9 +7402,9 @@
           "trend_1h",
           "adx"
         ],
-        "n": 3409,
-        "n_eff": 2977.9,
-        "mean_r": -0.0101,
+        "n": 3410,
+        "n_eff": 2978.9,
+        "mean_r": -0.0097,
         "margin_r": 0.0463,
         "multiplier": 1.0
       },
@@ -7442,9 +7412,9 @@
         "members": [
           "vwap"
         ],
-        "n": 3117,
-        "n_eff": 2768.3,
-        "mean_r": -0.0046,
+        "n": 3118,
+        "n_eff": 2769.3,
+        "mean_r": -0.0042,
         "margin_r": 0.0484,
         "multiplier": 1.0
       },
@@ -7452,9 +7422,9 @@
         "members": [
           "rsi"
         ],
-        "n": 2705,
-        "n_eff": 2347.5,
-        "mean_r": 0.0104,
+        "n": 2706,
+        "n_eff": 2348.5,
+        "mean_r": 0.0109,
         "margin_r": 0.053,
         "multiplier": 1.0
       },
@@ -7512,10 +7482,10 @@
         "members": [
           "corr"
         ],
-        "n": 254,
-        "n_eff": 245.7,
-        "mean_r": 0.0253,
-        "margin_r": 0.175,
+        "n": 255,
+        "n_eff": 246.7,
+        "mean_r": 0.0296,
+        "margin_r": 0.1745,
         "multiplier": 1.0
       }
     },
@@ -7526,8 +7496,8 @@
         "margin_r": 0.1729
       },
       "fantômes": {
-        "n": 2205,
-        "mean_r": -0.0036,
+        "n": 2206,
+        "mean_r": -0.0031,
         "margin_r": 0.055
       },
       "backtest": {
@@ -7595,9 +7565,9 @@
       },
       "essai_ethereum": {
         "label": "nouvel actif : Ethereum (ETH/USD)",
-        "n": 108,
-        "mean_net_r": -0.4131,
-        "lower_r": -0.7019,
+        "n": 109,
+        "mean_net_r": -0.3995,
+        "lower_r": -0.688,
         "promoted": false,
         "missing": 0
       },
@@ -7632,9 +7602,9 @@
     },
     "variants_z": 2.75,
     "promoted_variants": [],
-    "updated_at": "2026-12-04T02:25:57.822734+00:00",
+    "updated_at": "2026-12-04T05:36:12.420594+00:00",
     "context": {
-      "n": 3178,
+      "n": 3179,
       "features": {
         "adx": {
           "label": "force de tendance (ADX 15 min)",
@@ -7642,21 +7612,21 @@
             {
               "label": "bas (< 27)",
               "lo": -1000000000.0,
-              "hi": 27.3,
-              "n": 1059,
-              "n_eff": 920.7,
-              "mean_r": -0.1126,
-              "margin_r": 0.1023,
+              "hi": 27.28,
+              "n": 1058,
+              "n_eff": 920.0,
+              "mean_r": -0.1142,
+              "margin_r": 0.1021,
               "avoid": true
             },
             {
               "label": "milieu (27 à 37)",
-              "lo": 27.3,
+              "lo": 27.28,
               "hi": 36.85,
-              "n": 1059,
-              "n_eff": 935.5,
-              "mean_r": -0.0156,
-              "margin_r": 0.1057,
+              "n": 1061,
+              "n_eff": 937.2,
+              "mean_r": -0.0128,
+              "margin_r": 0.1058,
               "avoid": false
             },
             {
@@ -7688,10 +7658,10 @@
               "label": "milieu (59 à 66)",
               "lo": 58.91,
               "hi": 66.12,
-              "n": 1059,
-              "n_eff": 926.1,
-              "mean_r": 0.0242,
-              "margin_r": 0.1149,
+              "n": 1060,
+              "n_eff": 927.1,
+              "mean_r": 0.0255,
+              "margin_r": 0.1148,
               "avoid": false
             },
             {
@@ -7712,21 +7682,21 @@
             {
               "label": "bas (< 0,85)",
               "lo": -1000000000.0,
-              "hi": 0.853,
+              "hi": 0.8528,
               "n": 987,
               "n_eff": 891.5,
-              "mean_r": -0.1086,
+              "mean_r": -0.1082,
               "margin_r": 0.101,
               "avoid": true
             },
             {
               "label": "milieu (0,85 à 1,48)",
-              "lo": 0.853,
+              "lo": 0.8528,
               "hi": 1.4814,
-              "n": 987,
-              "n_eff": 872.1,
-              "mean_r": -0.0716,
-              "margin_r": 0.1092,
+              "n": 988,
+              "n_eff": 873.1,
+              "mean_r": -0.0706,
+              "margin_r": 0.1091,
               "avoid": false
             },
             {
@@ -7758,9 +7728,9 @@
               "label": "milieu (0,24 à 0,53)",
               "lo": 0.2359,
               "hi": 0.5331,
-              "n": 1059,
-              "n_eff": 931.4,
-              "mean_r": -0.0423,
+              "n": 1060,
+              "n_eff": 932.4,
+              "mean_r": -0.0409,
               "margin_r": 0.108,
               "avoid": false
             },
@@ -7783,9 +7753,9 @@
               "label": "bas (< 1,07)",
               "lo": -1000000000.0,
               "hi": 1.071,
-              "n": 1057,
-              "n_eff": 953.1,
-              "mean_r": -0.1371,
+              "n": 1058,
+              "n_eff": 954.1,
+              "mean_r": -0.1356,
               "margin_r": 0.0881,
               "avoid": true
             },
@@ -7817,21 +7787,21 @@
             {
               "label": "bas (< 0,98)",
               "lo": -1000000000.0,
-              "hi": 0.979,
-              "n": 909,
-              "n_eff": 821.1,
-              "mean_r": -0.0737,
-              "margin_r": 0.1038,
+              "hi": 0.978,
+              "n": 908,
+              "n_eff": 820.1,
+              "mean_r": -0.0749,
+              "margin_r": 0.1036,
               "avoid": false
             },
             {
               "label": "milieu (0,98 à 1,29)",
-              "lo": 0.979,
+              "lo": 0.978,
               "hi": 1.295,
-              "n": 909,
-              "n_eff": 775.5,
-              "mean_r": -0.0554,
-              "margin_r": 0.1109,
+              "n": 911,
+              "n_eff": 777.5,
+              "mean_r": -0.0525,
+              "margin_r": 0.1111,
               "avoid": false
             },
             {
@@ -7862,20 +7832,20 @@
             {
               "label": "milieu (0,44 à 0,79)",
               "lo": 0.4378,
-              "hi": 0.7901,
-              "n": 1059,
-              "n_eff": 953.9,
-              "mean_r": 0.0653,
-              "margin_r": 0.1039,
+              "hi": 0.7904,
+              "n": 1060,
+              "n_eff": 954.5,
+              "mean_r": 0.0655,
+              "margin_r": 0.1038,
               "avoid": false
             },
             {
               "label": "haut (≥ 0,79)",
-              "lo": 0.7901,
+              "lo": 0.7904,
               "hi": 1000000000.0,
               "n": 1060,
-              "n_eff": 922.9,
-              "mean_r": -0.1692,
+              "n_eff": 923.2,
+              "mean_r": -0.1679,
               "margin_r": 0.1003,
               "avoid": true
             }
@@ -7908,9 +7878,9 @@
               "label": "haut (≥ 0,12)",
               "lo": 0.1215,
               "hi": 1000000000.0,
-              "n": 1060,
-              "n_eff": 903.4,
-              "mean_r": -0.0443,
+              "n": 1061,
+              "n_eff": 904.4,
+              "mean_r": -0.0427,
               "margin_r": 0.0956,
               "avoid": false
             }
@@ -7923,10 +7893,10 @@
               "label": "plus de 30 min avant l'ouverture US",
               "lo": -1000000000.0,
               "hi": -30.0,
-              "n": 1222,
-              "n_eff": 1090.6,
-              "mean_r": -0.1395,
-              "margin_r": 0.0857,
+              "n": 1223,
+              "n_eff": 1091.5,
+              "mean_r": -0.1381,
+              "margin_r": 0.0856,
               "avoid": true
             },
             {
@@ -7998,10 +7968,10 @@
               "label": "vendredi",
               "lo": 4,
               "hi": 5,
-              "n": 581,
-              "n_eff": 500.8,
-              "mean_r": 0.2648,
-              "margin_r": 0.1528,
+              "n": 582,
+              "n_eff": 501.8,
+              "mean_r": 0.2668,
+              "margin_r": 0.1526,
               "avoid": false
             },
             {
@@ -8031,17 +8001,17 @@
         {
           "feature": "adx",
           "lo": -1000000000.0,
-          "hi": 27.3,
+          "hi": 27.28,
           "label": "force de tendance (ADX 15 min) : bas (< 27)",
-          "mean_r": -0.1126,
-          "n": 1059
+          "mean_r": -0.1142,
+          "n": 1058
         },
         {
           "feature": "vwap_ext",
           "lo": -1000000000.0,
-          "hi": 0.853,
+          "hi": 0.8528,
           "label": "écart au VWAP dans le sens du trade (en range) : bas (< 0,85)",
-          "mean_r": -0.1086,
+          "mean_r": -0.1082,
           "n": 987
         },
         {
@@ -8049,15 +8019,15 @@
           "lo": -1000000000.0,
           "hi": 1.071,
           "label": "volatilité du moment / moyenne 24 h : bas (< 1,07)",
-          "mean_r": -0.1371,
-          "n": 1057
+          "mean_r": -0.1356,
+          "n": 1058
         },
         {
           "feature": "range_pct",
-          "lo": 0.7901,
+          "lo": 0.7904,
           "hi": 1000000000.0,
           "label": "taille du range (%) : haut (≥ 0,79)",
-          "mean_r": -0.1692,
+          "mean_r": -0.1679,
           "n": 1060
         },
         {
@@ -8065,8 +8035,8 @@
           "lo": -1000000000.0,
           "hi": -30.0,
           "label": "minutes depuis l'ouverture américaine : plus de 30 min avant l'ouverture US",
-          "mean_r": -0.1395,
-          "n": 1222
+          "mean_r": -0.1381,
+          "n": 1223
         },
         {
           "feature": "weekday",
@@ -8088,9 +8058,9 @@
     },
     "exits": {
       "réels et en ombre": {
-        "n": 2181,
-        "current_net_r": -0.0974,
-        "mfe_median": 0.847,
+        "n": 2182,
+        "current_net_r": -0.0968,
+        "mfe_median": 0.848,
         "sl_reached": {
           "0.5": 484,
           "0.8": 287,
@@ -8100,20 +8070,20 @@
         "rules": {
           "0.5": {
             "net_r": -0.0735,
-            "diff_r": 0.0239,
+            "diff_r": 0.0233,
             "margin_r": 0.0343,
             "better": false
           },
           "0.8": {
-            "net_r": -0.0955,
+            "net_r": -0.0949,
             "diff_r": 0.0019,
             "margin_r": 0.0278,
             "better": false
           },
           "1.0": {
-            "net_r": -0.0987,
+            "net_r": -0.0982,
             "diff_r": -0.0014,
-            "margin_r": 0.0241,
+            "margin_r": 0.024,
             "better": false
           }
         }
@@ -8228,10 +8198,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-04T05:31:27Z",
+    "last_scan": "2026-12-04T05:36:10Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-03T21:28:42Z",
-    "last_track": "2026-12-04T05:31:27Z",
+    "last_track": "2026-12-04T05:36:10Z",
     "last_summary_day": "2026-12-03",
     "pc_down": 1794622543
   },
@@ -26409,16 +26379,16 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-12-04T05:15:00Z",
+      "checked_hour": "2026-12-04T05:30:00Z",
       "n": 17,
       "mean_r": -0.4226,
       "levels": {
         "kind": "level",
         "from": 1796342400,
         "to": 1796428800,
-        "level": 57199.9023,
-        "stop": 52799.0391,
-        "range": 8801.7266
+        "level": 57206.9707,
+        "stop": 52805.9297,
+        "range": 8802.082
       }
     },
     "double7:nasdaq": {
