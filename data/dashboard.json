@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:31:50.411234+01:00",
+  "updated_at": "2026-12-04T22:36:18.960464+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2204,7 +2204,7 @@
       "avg_pnl_pct": -0.0411
     },
     "open": 0,
-    "open_shadow": 0
+    "open_shadow": 1
   },
   "by_source": {
     "bot": {
@@ -5659,7 +5659,42 @@
       ]
     }
   ],
-  "open_signals": [],
+  "open_signals": [
+    {
+      "id": "8267baf4ed",
+      "asset": "bitcoin",
+      "asset_label": "Bitcoin (BTC/USD)",
+      "direction": "short",
+      "horizon": "1h",
+      "entry": 48303.0,
+      "take_profit": 47665.0,
+      "stop_loss": 48728.0,
+      "risk_reward": 1.5,
+      "confidence": "fort",
+      "score": 5.75,
+      "criteria": [
+        "adx",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-04T21:36:11Z",
+      "closed_at": null,
+      "created_local": "04/12 22:36",
+      "expires_at": "2026-12-04T22:36:11Z",
+      "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1062.7 (2.20 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 87%.",
+      "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité à surveiller (score 2) : Treasury yields are falling Friday, but don’t blame the ugly jobs report | Dollar drops after jobs report but set for weekly gain",
+      "manual_exit": null
+    }
+  ],
   "recent_trades": [
     {
       "id": "87611f8cff",
@@ -8221,7 +8256,7 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-04T21:31:42Z",
+    "last_scan": "2026-12-04T21:36:11Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-04T11:00:11Z",
     "last_track": "2026-12-04T21:31:42Z",
@@ -26541,16 +26576,16 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-12-04T21:15:00Z",
+      "checked_hour": "2026-12-04T21:30:00Z",
       "n": 17,
       "mean_r": -0.4226,
       "levels": {
         "kind": "level",
         "from": 1796342400,
         "to": 1796428800,
-        "level": 57206.9707,
-        "stop": 52805.9297,
-        "range": 8802.082
+        "level": 57199.9023,
+        "stop": 52799.0391,
+        "range": 8801.7266
       }
     },
     "double7:nasdaq": {
