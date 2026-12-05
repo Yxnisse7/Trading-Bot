@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:11:28.745277+01:00",
+  "updated_at": "2026-12-05T14:16:28.736091+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2193,18 +2193,18 @@
       "avg_pnl_pct": -0.0554
     },
     "shadow": {
-      "n": 2243,
+      "n": 2244,
       "tp": 622,
-      "sl": 1226,
+      "sl": 1227,
       "expired": 395,
-      "win_rate": 0.3365800865800866,
-      "neutral_win_rate": 0.3622,
-      "edge": -0.0256,
-      "pnl_pct": -92.4216,
-      "avg_pnl_pct": -0.0412
+      "win_rate": 0.3363980530016225,
+      "neutral_win_rate": 0.3623,
+      "edge": -0.0259,
+      "pnl_pct": -93.9771,
+      "avg_pnl_pct": -0.0419
     },
     "open": 0,
-    "open_shadow": 1
+    "open_shadow": 0
   },
   "by_source": {
     "bot": {
@@ -2241,15 +2241,15 @@
       "avg_pnl_pct": 0.0
     },
     "shadow": {
-      "n": 2243,
+      "n": 2244,
       "tp": 622,
-      "sl": 1226,
+      "sl": 1227,
       "expired": 395,
-      "win_rate": 0.3365800865800866,
-      "neutral_win_rate": 0.3622,
-      "edge": -0.0256,
-      "pnl_pct": -92.4216,
-      "avg_pnl_pct": -0.0412
+      "win_rate": 0.3363980530016225,
+      "neutral_win_rate": 0.3623,
+      "edge": -0.0259,
+      "pnl_pct": -93.9771,
+      "avg_pnl_pct": -0.0419
     }
   },
   "by_horizon": {
@@ -2390,15 +2390,15 @@
         "avg_pnl_pct": -0.0503
       },
       "shadow": {
-        "n": 159,
+        "n": 160,
         "tp": 42,
-        "sl": 85,
+        "sl": 86,
         "expired": 32,
-        "win_rate": 0.33070866141732286,
-        "neutral_win_rate": 0.4118,
-        "edge": -0.0811,
-        "pnl_pct": -18.3591,
-        "avg_pnl_pct": -0.1155
+        "win_rate": 0.328125,
+        "neutral_win_rate": 0.4117,
+        "edge": -0.0836,
+        "pnl_pct": -19.9146,
+        "avg_pnl_pct": -0.1245
       },
       "open": 0,
       "session_utc": null,
@@ -2581,15 +2581,15 @@
       "label": "Tendance 5 min",
       "weight": 1.0,
       "stats": {
-        "n": 2225,
+        "n": 2226,
         "tp": 629,
-        "sl": 1222,
+        "sl": 1223,
         "expired": 374,
-        "win_rate": 0.33981631550513236,
+        "win_rate": 0.3396328293736501,
         "neutral_win_rate": 0.3592,
-        "edge": -0.0194,
-        "pnl_pct": -85.7508,
-        "avg_pnl_pct": -0.0385
+        "edge": -0.0196,
+        "pnl_pct": -87.3063,
+        "avg_pnl_pct": -0.0392
       },
       "by_source": {
         "bot": {
@@ -2626,18 +2626,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2037,
+          "n": 2038,
           "tp": 575,
-          "sl": 1124,
+          "sl": 1125,
           "expired": 338,
-          "win_rate": 0.33843437316068276,
+          "win_rate": 0.3382352941176471,
           "neutral_win_rate": 0.3587,
-          "edge": -0.0203,
-          "pnl_pct": -76.315,
-          "avg_pnl_pct": -0.0375
+          "edge": -0.0205,
+          "pnl_pct": -77.8705,
+          "avg_pnl_pct": -0.0382
         }
       },
       "last_trades": [
+        {
+          "id": "3b28ae2596",
+          "asset": "bitcoin",
+          "asset_label": "Bitcoin (BTC/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 41257.0,
+          "take_profit": 40331.0,
+          "stop_loss": 41874.0,
+          "risk_reward": 1.5,
+          "confidence": "fort",
+          "score": 6.06,
+          "criteria": [
+            "adx",
+            "macd",
+            "pdhl",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -1.5555,
+          "pnl_gross_pct": -1.4955,
+          "duration_minutes": 12,
+          "close_price": 41874.0,
+          "created_at": "2026-12-05T13:01:29Z",
+          "closed_at": "2026-12-05T13:14:00Z",
+          "created_local": "05/12 14:01",
+          "expires_at": "2026-12-05T14:01:29Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1542.5 (3.74 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 91%.",
+          "news_context": "prudence post-USD Non-Farm Employment Change (prévu 92K, précédent 165K) : critères renforcés · actualité à surveiller (score 1) : Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+          "manual_exit": null
+        },
         {
           "id": "2e01e17901",
           "asset": "bitcoin",
@@ -2879,40 +2914,6 @@
           "rationale": "Vente : tendance forte (ADX), marché meneur favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 38.23 (2.74 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 98%.",
           "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité calme sur les 2 dernières heures",
           "manual_exit": null
-        },
-        {
-          "id": "6d74db1cf2",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 44484.0,
-          "take_profit": 43655.0,
-          "stop_loss": 45036.0,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 1.8036,
-          "pnl_gross_pct": 1.8636,
-          "duration_minutes": 30,
-          "close_price": 43655.0,
-          "created_at": "2026-12-05T01:11:22Z",
-          "closed_at": "2026-12-05T01:42:00Z",
-          "created_local": "05/12 02:11",
-          "expires_at": "2026-12-05T02:11:22Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1381.0 (3.10 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 98%.",
-          "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -2921,15 +2922,15 @@
       "label": "Tendance 15 min",
       "weight": 1.0,
       "stats": {
-        "n": 2449,
+        "n": 2450,
         "tp": 680,
-        "sl": 1335,
+        "sl": 1336,
         "expired": 434,
-        "win_rate": 0.337468982630273,
+        "win_rate": 0.3373015873015873,
         "neutral_win_rate": 0.3627,
-        "edge": -0.0252,
-        "pnl_pct": -103.7337,
-        "avg_pnl_pct": -0.0424
+        "edge": -0.0254,
+        "pnl_pct": -105.2892,
+        "avg_pnl_pct": -0.043
       },
       "by_source": {
         "bot": {
@@ -2966,18 +2967,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2243,
+          "n": 2244,
           "tp": 622,
-          "sl": 1226,
+          "sl": 1227,
           "expired": 395,
-          "win_rate": 0.3365800865800866,
-          "neutral_win_rate": 0.3622,
-          "edge": -0.0256,
-          "pnl_pct": -92.4216,
-          "avg_pnl_pct": -0.0412
+          "win_rate": 0.3363980530016225,
+          "neutral_win_rate": 0.3623,
+          "edge": -0.0259,
+          "pnl_pct": -93.9771,
+          "avg_pnl_pct": -0.0419
         }
       },
       "last_trades": [
+        {
+          "id": "3b28ae2596",
+          "asset": "bitcoin",
+          "asset_label": "Bitcoin (BTC/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 41257.0,
+          "take_profit": 40331.0,
+          "stop_loss": 41874.0,
+          "risk_reward": 1.5,
+          "confidence": "fort",
+          "score": 6.06,
+          "criteria": [
+            "adx",
+            "macd",
+            "pdhl",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -1.5555,
+          "pnl_gross_pct": -1.4955,
+          "duration_minutes": 12,
+          "close_price": 41874.0,
+          "created_at": "2026-12-05T13:01:29Z",
+          "closed_at": "2026-12-05T13:14:00Z",
+          "created_local": "05/12 14:01",
+          "expires_at": "2026-12-05T14:01:29Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1542.5 (3.74 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 91%.",
+          "news_context": "prudence post-USD Non-Farm Employment Change (prévu 92K, précédent 165K) : critères renforcés · actualité à surveiller (score 1) : Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+          "manual_exit": null
+        },
         {
           "id": "2e01e17901",
           "asset": "bitcoin",
@@ -3215,40 +3251,6 @@
           "created_local": "05/12 03:26",
           "expires_at": "2026-12-05T03:26:11Z",
           "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1415.6 (3.21 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 98%.",
-          "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité calme sur les 2 dernières heures",
-          "manual_exit": null
-        },
-        {
-          "id": "7c873c3182",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 43673.0,
-          "take_profit": 42844.0,
-          "stop_loss": 44226.0,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -1.3262,
-          "pnl_gross_pct": -1.2662,
-          "duration_minutes": 23,
-          "close_price": 44226.0,
-          "created_at": "2026-12-05T01:46:20Z",
-          "closed_at": "2026-12-05T02:10:00Z",
-          "created_local": "05/12 02:46",
-          "expires_at": "2026-12-05T02:46:20Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1382.4 (3.17 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 98%.",
           "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité calme sur les 2 dernières heures",
           "manual_exit": null
         }
@@ -3259,15 +3261,15 @@
       "label": "Tendance 1 h",
       "weight": 1.0,
       "stats": {
-        "n": 2423,
+        "n": 2424,
         "tp": 672,
-        "sl": 1323,
+        "sl": 1324,
         "expired": 428,
-        "win_rate": 0.3368421052631579,
-        "neutral_win_rate": 0.3625,
-        "edge": -0.0257,
-        "pnl_pct": -101.9135,
-        "avg_pnl_pct": -0.0421
+        "win_rate": 0.3366733466933868,
+        "neutral_win_rate": 0.3626,
+        "edge": -0.0259,
+        "pnl_pct": -103.469,
+        "avg_pnl_pct": -0.0427
       },
       "by_source": {
         "bot": {
@@ -3304,18 +3306,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2217,
+          "n": 2218,
           "tp": 614,
-          "sl": 1214,
+          "sl": 1215,
           "expired": 389,
-          "win_rate": 0.3358862144420131,
-          "neutral_win_rate": 0.362,
-          "edge": -0.0261,
-          "pnl_pct": -90.6014,
-          "avg_pnl_pct": -0.0409
+          "win_rate": 0.33570256971022416,
+          "neutral_win_rate": 0.3621,
+          "edge": -0.0264,
+          "pnl_pct": -92.1569,
+          "avg_pnl_pct": -0.0415
         }
       },
       "last_trades": [
+        {
+          "id": "3b28ae2596",
+          "asset": "bitcoin",
+          "asset_label": "Bitcoin (BTC/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 41257.0,
+          "take_profit": 40331.0,
+          "stop_loss": 41874.0,
+          "risk_reward": 1.5,
+          "confidence": "fort",
+          "score": 6.06,
+          "criteria": [
+            "adx",
+            "macd",
+            "pdhl",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -1.5555,
+          "pnl_gross_pct": -1.4955,
+          "duration_minutes": 12,
+          "close_price": 41874.0,
+          "created_at": "2026-12-05T13:01:29Z",
+          "closed_at": "2026-12-05T13:14:00Z",
+          "created_local": "05/12 14:01",
+          "expires_at": "2026-12-05T14:01:29Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1542.5 (3.74 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 91%.",
+          "news_context": "prudence post-USD Non-Farm Employment Change (prévu 92K, précédent 165K) : critères renforcés · actualité à surveiller (score 1) : Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+          "manual_exit": null
+        },
         {
           "id": "2e01e17901",
           "asset": "bitcoin",
@@ -3553,40 +3590,6 @@
           "created_local": "05/12 03:26",
           "expires_at": "2026-12-05T03:26:11Z",
           "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1415.6 (3.21 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 98%.",
-          "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité calme sur les 2 dernières heures",
-          "manual_exit": null
-        },
-        {
-          "id": "7c873c3182",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 43673.0,
-          "take_profit": 42844.0,
-          "stop_loss": 44226.0,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -1.3262,
-          "pnl_gross_pct": -1.2662,
-          "duration_minutes": 23,
-          "close_price": 44226.0,
-          "created_at": "2026-12-05T01:46:20Z",
-          "closed_at": "2026-12-05T02:10:00Z",
-          "created_local": "05/12 02:46",
-          "expires_at": "2026-12-05T02:46:20Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1382.4 (3.17 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 98%.",
           "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité calme sur les 2 dernières heures",
           "manual_exit": null
         }
@@ -3597,15 +3600,15 @@
       "label": "Force de tendance (ADX)",
       "weight": 1.0,
       "stats": {
-        "n": 2449,
+        "n": 2450,
         "tp": 680,
-        "sl": 1335,
+        "sl": 1336,
         "expired": 434,
-        "win_rate": 0.337468982630273,
+        "win_rate": 0.3373015873015873,
         "neutral_win_rate": 0.3627,
-        "edge": -0.0252,
-        "pnl_pct": -103.7337,
-        "avg_pnl_pct": -0.0424
+        "edge": -0.0254,
+        "pnl_pct": -105.2892,
+        "avg_pnl_pct": -0.043
       },
       "by_source": {
         "bot": {
@@ -3642,18 +3645,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2243,
+          "n": 2244,
           "tp": 622,
-          "sl": 1226,
+          "sl": 1227,
           "expired": 395,
-          "win_rate": 0.3365800865800866,
-          "neutral_win_rate": 0.3622,
-          "edge": -0.0256,
-          "pnl_pct": -92.4216,
-          "avg_pnl_pct": -0.0412
+          "win_rate": 0.3363980530016225,
+          "neutral_win_rate": 0.3623,
+          "edge": -0.0259,
+          "pnl_pct": -93.9771,
+          "avg_pnl_pct": -0.0419
         }
       },
       "last_trades": [
+        {
+          "id": "3b28ae2596",
+          "asset": "bitcoin",
+          "asset_label": "Bitcoin (BTC/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 41257.0,
+          "take_profit": 40331.0,
+          "stop_loss": 41874.0,
+          "risk_reward": 1.5,
+          "confidence": "fort",
+          "score": 6.06,
+          "criteria": [
+            "adx",
+            "macd",
+            "pdhl",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -1.5555,
+          "pnl_gross_pct": -1.4955,
+          "duration_minutes": 12,
+          "close_price": 41874.0,
+          "created_at": "2026-12-05T13:01:29Z",
+          "closed_at": "2026-12-05T13:14:00Z",
+          "created_local": "05/12 14:01",
+          "expires_at": "2026-12-05T14:01:29Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1542.5 (3.74 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 91%.",
+          "news_context": "prudence post-USD Non-Farm Employment Change (prévu 92K, précédent 165K) : critères renforcés · actualité à surveiller (score 1) : Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+          "manual_exit": null
+        },
         {
           "id": "2e01e17901",
           "asset": "bitcoin",
@@ -3893,40 +3931,6 @@
           "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1415.6 (3.21 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 98%.",
           "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité calme sur les 2 dernières heures",
           "manual_exit": null
-        },
-        {
-          "id": "7c873c3182",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 43673.0,
-          "take_profit": 42844.0,
-          "stop_loss": 44226.0,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -1.3262,
-          "pnl_gross_pct": -1.2662,
-          "duration_minutes": 23,
-          "close_price": 44226.0,
-          "created_at": "2026-12-05T01:46:20Z",
-          "closed_at": "2026-12-05T02:10:00Z",
-          "created_local": "05/12 02:46",
-          "expires_at": "2026-12-05T02:46:20Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1382.4 (3.17 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 98%.",
-          "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -3935,15 +3939,15 @@
       "label": "VWAP",
       "weight": 0.75,
       "stats": {
-        "n": 2392,
+        "n": 2393,
         "tp": 668,
-        "sl": 1304,
+        "sl": 1305,
         "expired": 420,
-        "win_rate": 0.33874239350912777,
+        "win_rate": 0.3385707045108971,
         "neutral_win_rate": 0.3616,
-        "edge": -0.0229,
-        "pnl_pct": -94.2869,
-        "avg_pnl_pct": -0.0394
+        "edge": -0.023,
+        "pnl_pct": -95.8424,
+        "avg_pnl_pct": -0.0401
       },
       "by_source": {
         "bot": {
@@ -3980,18 +3984,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2188,
+          "n": 2189,
           "tp": 610,
-          "sl": 1197,
+          "sl": 1198,
           "expired": 381,
-          "win_rate": 0.33757609297177643,
+          "win_rate": 0.33738938053097345,
           "neutral_win_rate": 0.361,
-          "edge": -0.0234,
-          "pnl_pct": -83.5912,
-          "avg_pnl_pct": -0.0382
+          "edge": -0.0236,
+          "pnl_pct": -85.1467,
+          "avg_pnl_pct": -0.0389
         }
       },
       "last_trades": [
+        {
+          "id": "3b28ae2596",
+          "asset": "bitcoin",
+          "asset_label": "Bitcoin (BTC/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 41257.0,
+          "take_profit": 40331.0,
+          "stop_loss": 41874.0,
+          "risk_reward": 1.5,
+          "confidence": "fort",
+          "score": 6.06,
+          "criteria": [
+            "adx",
+            "macd",
+            "pdhl",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -1.5555,
+          "pnl_gross_pct": -1.4955,
+          "duration_minutes": 12,
+          "close_price": 41874.0,
+          "created_at": "2026-12-05T13:01:29Z",
+          "closed_at": "2026-12-05T13:14:00Z",
+          "created_local": "05/12 14:01",
+          "expires_at": "2026-12-05T14:01:29Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1542.5 (3.74 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 91%.",
+          "news_context": "prudence post-USD Non-Farm Employment Change (prévu 92K, précédent 165K) : critères renforcés · actualité à surveiller (score 1) : Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+          "manual_exit": null
+        },
         {
           "id": "2e01e17901",
           "asset": "bitcoin",
@@ -4231,40 +4270,6 @@
           "created_local": "05/12 02:11",
           "expires_at": "2026-12-05T02:11:22Z",
           "rationale": "Vente : tendance forte (ADX), marché meneur favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 38.23 (2.74 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 98%.",
-          "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité calme sur les 2 dernières heures",
-          "manual_exit": null
-        },
-        {
-          "id": "6d74db1cf2",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 44484.0,
-          "take_profit": 43655.0,
-          "stop_loss": 45036.0,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 1.8036,
-          "pnl_gross_pct": 1.8636,
-          "duration_minutes": 30,
-          "close_price": 43655.0,
-          "created_at": "2026-12-05T01:11:22Z",
-          "closed_at": "2026-12-05T01:42:00Z",
-          "created_local": "05/12 02:11",
-          "expires_at": "2026-12-05T02:11:22Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1381.0 (3.10 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 98%.",
           "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité calme sur les 2 dernières heures",
           "manual_exit": null
         }
@@ -4613,15 +4618,15 @@
       "label": "MACD",
       "weight": 1.0,
       "stats": {
-        "n": 647,
+        "n": 648,
         "tp": 161,
-        "sl": 364,
+        "sl": 365,
         "expired": 122,
-        "win_rate": 0.30666666666666664,
-        "neutral_win_rate": 0.3646,
-        "edge": -0.0579,
-        "pnl_pct": -20.8517,
-        "avg_pnl_pct": -0.0322
+        "win_rate": 0.3060836501901141,
+        "neutral_win_rate": 0.3647,
+        "edge": -0.0586,
+        "pnl_pct": -22.4072,
+        "avg_pnl_pct": -0.0346
       },
       "by_source": {
         "bot": {
@@ -4658,18 +4663,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 587,
+          "n": 588,
           "tp": 147,
-          "sl": 331,
+          "sl": 332,
           "expired": 109,
-          "win_rate": 0.3075313807531381,
+          "win_rate": 0.3068893528183716,
           "neutral_win_rate": 0.3639,
-          "edge": -0.0564,
-          "pnl_pct": -17.5212,
-          "avg_pnl_pct": -0.0298
+          "edge": -0.057,
+          "pnl_pct": -19.0767,
+          "avg_pnl_pct": -0.0324
         }
       },
       "last_trades": [
+        {
+          "id": "3b28ae2596",
+          "asset": "bitcoin",
+          "asset_label": "Bitcoin (BTC/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 41257.0,
+          "take_profit": 40331.0,
+          "stop_loss": 41874.0,
+          "risk_reward": 1.5,
+          "confidence": "fort",
+          "score": 6.06,
+          "criteria": [
+            "adx",
+            "macd",
+            "pdhl",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -1.5555,
+          "pnl_gross_pct": -1.4955,
+          "duration_minutes": 12,
+          "close_price": 41874.0,
+          "created_at": "2026-12-05T13:01:29Z",
+          "closed_at": "2026-12-05T13:14:00Z",
+          "created_local": "05/12 14:01",
+          "expires_at": "2026-12-05T14:01:29Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1542.5 (3.74 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 91%.",
+          "news_context": "prudence post-USD Non-Farm Employment Change (prévu 92K, précédent 165K) : critères renforcés · actualité à surveiller (score 1) : Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+          "manual_exit": null
+        },
         {
           "id": "701dc212c5",
           "asset": "bitcoin",
@@ -4913,41 +4953,6 @@
           "expires_at": "2026-12-04T23:26:17Z",
           "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 27.28 (1.82 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 82%.",
           "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité à surveiller (score 3) : Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead | Will Stocks Rally in December, or Is a Stock Market Crash Coming?  What History Says Is Most Likely.",
-          "manual_exit": null
-        },
-        {
-          "id": "a0c524c308",
-          "asset": "ethereum",
-          "asset_label": "Ethereum (ETH/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 1519.7,
-          "take_profit": 1504.3,
-          "stop_loss": 1530.0,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.77,
-          "criteria": [
-            "adx",
-            "macd",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.9334,
-          "pnl_gross_pct": 1.0134,
-          "duration_minutes": 12,
-          "close_price": 1504.3,
-          "created_at": "2026-12-04T21:16:21Z",
-          "closed_at": "2026-12-04T21:29:00Z",
-          "created_local": "04/12 22:16",
-          "expires_at": "2026-12-04T22:16:21Z",
-          "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 25.72 (1.69 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
-          "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité à surveiller (score 3) : Treasury yields are falling Friday, but don’t blame the ugly jobs report | Dollar drops after jobs report but set for weekly gain",
           "manual_exit": null
         }
       ]
@@ -5647,43 +5652,7 @@
       ]
     }
   ],
-  "open_signals": [
-    {
-      "id": "3b28ae2596",
-      "asset": "bitcoin",
-      "asset_label": "Bitcoin (BTC/USD)",
-      "direction": "short",
-      "horizon": "1h",
-      "entry": 41257.0,
-      "take_profit": 40331.0,
-      "stop_loss": 41874.0,
-      "risk_reward": 1.5,
-      "confidence": "fort",
-      "score": 6.06,
-      "criteria": [
-        "adx",
-        "macd",
-        "pdhl",
-        "trend_15m",
-        "trend_1h",
-        "trend_5m",
-        "vwap"
-      ],
-      "source": "shadow",
-      "status": "open",
-      "pnl_pct": null,
-      "pnl_gross_pct": null,
-      "duration_minutes": null,
-      "close_price": null,
-      "created_at": "2026-12-05T13:01:29Z",
-      "closed_at": null,
-      "created_local": "05/12 14:01",
-      "expires_at": "2026-12-05T14:01:29Z",
-      "rationale": "Vente : tendance forte (ADX), MACD en expansion, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 1542.5 (3.74 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 91%.",
-      "news_context": "prudence post-USD Non-Farm Employment Change (prévu 92K, précédent 165K) : critères renforcés · actualité à surveiller (score 1) : Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-      "manual_exit": null
-    }
-  ],
+  "open_signals": [],
   "recent_trades": [
     {
       "id": "87611f8cff",
@@ -7297,21 +7266,21 @@
       "tranche 10h UTC : -0,28 R sur 110 trades éq. → évitée",
       "tranche 12h UTC : -0,41 R sur 73 trades éq. → évitée",
       "tranche 19h UTC : -0,28 R sur 95 trades éq. → évitée",
-      "bitcoin, macd : -0,42 R contre -0,05 R en global sur 75 trades éq. → poids ×0,65 sur cet actif",
-      "bitcoin, pdhl : -0,30 R contre +0,12 R en global sur 50 trades éq. → poids ×0,66 sur cet actif",
+      "bitcoin, macd : -0,43 R contre -0,05 R en global sur 76 trades éq. → poids ×0,62 sur cet actif",
+      "bitcoin, pdhl : -0,31 R contre +0,11 R en global sur 51 trades éq. → poids ×0,63 sur cet actif",
       "ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,20 R contre -0,01 R en global sur 216 trades éq. → poids ×0,89 sur cet actif",
       "ethereum, rsi : -0,24 R contre +0,01 R en global sur 163 trades éq. → poids ×0,78 sur cet actif",
-      "ethereum, macd : -0,30 R contre -0,05 R en global sur 82 trades éq. → poids ×0,93 sur cet actif",
+      "ethereum, macd : -0,30 R contre -0,05 R en global sur 82 trades éq. → poids ×0,94 sur cet actif",
       "ethereum, level : -0,55 R contre -0,02 R en global sur 38 trades éq. → poids ×0,50 sur cet actif",
-      "ethereum, pdhl : -0,52 R contre +0,12 R en global sur 40 trades éq. → poids ×0,50 sur cet actif",
-      "nasdaq, pdhl : +0,59 R contre +0,12 R en global sur 100 trades éq. → poids ×1,39 sur cet actif",
+      "ethereum, pdhl : -0,52 R contre +0,11 R en global sur 40 trades éq. → poids ×0,50 sur cet actif",
+      "nasdaq, pdhl : +0,59 R contre +0,11 R en global sur 100 trades éq. → poids ×1,40 sur cet actif",
       "variante « indices le matin européen » en test : 176 trades, -0,52 R net, pas meilleure que les signaux réels",
       "variante « horizon ~3 h » en test : 393 trades, -0,26 R net, pas meilleure que les signaux réels",
       "variante « confiance moyenne » en test : 97 trades, -0,10 R net, encore 3 trades avant décision",
       "variante « entrées dans l'heure avant l'ouverture américaine » en test : 34 trades, +0,25 R net, encore 66 trades avant décision",
       "variante « reprise juste après un stop » en test : 33 trades, -0,06 R net, encore 67 trades avant décision",
       "variante « nouvel actif : S&P 500 (ES) » en test : 81 trades, -0,00 R net, encore 19 trades avant décision",
-      "variante « nouvel actif : Bitcoin (BTC/USD) » en test : 137 trades, -0,38 R net, pas meilleure que les signaux réels"
+      "variante « nouvel actif : Bitcoin (BTC/USD) » en test : 138 trades, -0,39 R net, pas meilleure que les signaux réels"
     ],
     "avoid_hours_utc": [
       9,
@@ -7319,10 +7288,10 @@
       12,
       19
     ],
-    "sample": 3448,
+    "sample": 3449,
     "sample_by_source": {
       "bot": 206,
-      "shadow": 2243,
+      "shadow": 2244,
       "manual": 1,
       "backtest": 998
     },
@@ -7349,21 +7318,21 @@
         "adx": 1.0,
         "vwap": 0.75,
         "rsi": 1.0,
-        "macd": 0.647,
+        "macd": 0.624,
         "level": 1.0,
         "volume": 0.75,
         "orb": 1.0,
-        "pdhl": 0.664,
+        "pdhl": 0.627,
         "corr": 0.5
       },
       "ethereum": {
-        "trend_5m": 0.893,
-        "trend_15m": 0.893,
-        "trend_1h": 0.893,
-        "adx": 0.893,
+        "trend_5m": 0.894,
+        "trend_15m": 0.894,
+        "trend_1h": 0.894,
+        "adx": 0.894,
         "vwap": 0.75,
         "rsi": 0.784,
-        "macd": 0.934,
+        "macd": 0.937,
         "level": 0.5,
         "volume": 0.75,
         "orb": 1.0,
@@ -7409,7 +7378,7 @@
         "level": 1.0,
         "volume": 0.75,
         "orb": 1.0,
-        "pdhl": 1.389,
+        "pdhl": 1.397,
         "corr": 0.5
       },
       "oil": {
@@ -7449,9 +7418,9 @@
           "trend_1h",
           "adx"
         ],
-        "n": 3447,
-        "n_eff": 3015.9,
-        "mean_r": -0.0109,
+        "n": 3448,
+        "n_eff": 3016.9,
+        "mean_r": -0.0113,
         "margin_r": 0.046,
         "multiplier": 1.0
       },
@@ -7459,9 +7428,9 @@
         "members": [
           "vwap"
         ],
-        "n": 3152,
-        "n_eff": 2803.3,
-        "mean_r": -0.0045,
+        "n": 3153,
+        "n_eff": 2804.3,
+        "mean_r": -0.0049,
         "margin_r": 0.0481,
         "multiplier": 1.0
       },
@@ -7479,10 +7448,10 @@
         "members": [
           "macd"
         ],
-        "n": 975,
-        "n_eff": 836.9,
-        "mean_r": -0.0508,
-        "margin_r": 0.086,
+        "n": 976,
+        "n_eff": 837.9,
+        "mean_r": -0.0519,
+        "margin_r": 0.0859,
         "multiplier": 1.0
       },
       "level": {
@@ -7519,10 +7488,10 @@
         "members": [
           "pdhl"
         ],
-        "n": 424,
-        "n_eff": 363.7,
-        "mean_r": 0.1157,
-        "margin_r": 0.1373,
+        "n": 425,
+        "n_eff": 364.7,
+        "mean_r": 0.1126,
+        "margin_r": 0.1371,
         "multiplier": 1.0
       },
       "corr": {
@@ -7543,8 +7512,8 @@
         "margin_r": 0.1729
       },
       "fantômes": {
-        "n": 2243,
-        "mean_r": -0.0048,
+        "n": 2244,
+        "mean_r": -0.0053,
         "margin_r": 0.0544
       },
       "backtest": {
@@ -7604,9 +7573,9 @@
       },
       "essai_bitcoin": {
         "label": "nouvel actif : Bitcoin (BTC/USD)",
-        "n": 137,
-        "mean_net_r": -0.3808,
-        "lower_r": -0.638,
+        "n": 138,
+        "mean_net_r": -0.3856,
+        "lower_r": -0.6413,
         "promoted": false,
         "missing": 0
       },
@@ -7649,9 +7618,9 @@
     },
     "variants_z": 2.75,
     "promoted_variants": [],
-    "updated_at": "2026-12-05T11:51:26.705514+00:00",
+    "updated_at": "2026-12-05T13:16:20.056621+00:00",
     "context": {
-      "n": 3216,
+      "n": 3217,
       "features": {
         "adx": {
           "label": "force de tendance (ADX 15 min)",
@@ -7680,9 +7649,9 @@
               "label": "haut (≥ 37)",
               "lo": 36.92,
               "hi": 1000000000.0,
-              "n": 1072,
-              "n_eff": 947.1,
-              "mean_r": 0.0861,
+              "n": 1073,
+              "n_eff": 948.1,
+              "mean_r": 0.0849,
               "margin_r": 0.1103,
               "avoid": false
             }
@@ -7715,10 +7684,10 @@
               "label": "haut (≥ 66)",
               "lo": 66.09,
               "hi": 1000000000.0,
-              "n": 1072,
-              "n_eff": 928.8,
-              "mean_r": -0.0112,
-              "margin_r": 0.1064,
+              "n": 1073,
+              "n_eff": 929.8,
+              "mean_r": -0.0123,
+              "margin_r": 0.1063,
               "avoid": false
             }
           ]
@@ -7750,10 +7719,10 @@
               "label": "haut (≥ 1,48)",
               "lo": 1.4832,
               "hi": 1000000000.0,
-              "n": 1000,
-              "n_eff": 892.7,
-              "mean_r": 0.1558,
-              "margin_r": 0.1178,
+              "n": 1001,
+              "n_eff": 893.7,
+              "mean_r": 0.1545,
+              "margin_r": 0.1177,
               "avoid": false
             }
           ]
@@ -7785,10 +7754,10 @@
               "label": "haut (≥ 0,53)",
               "lo": 0.5328,
               "hi": 1000000000.0,
-              "n": 1072,
-              "n_eff": 930.0,
-              "mean_r": 0.0252,
-              "margin_r": 0.1144,
+              "n": 1073,
+              "n_eff": 931.0,
+              "mean_r": 0.024,
+              "margin_r": 0.1143,
               "avoid": false
             }
           ]
@@ -7809,21 +7778,21 @@
             {
               "label": "milieu (1,07 à 1,43)",
               "lo": 1.069,
-              "hi": 1.433,
-              "n": 1073,
-              "n_eff": 934.8,
-              "mean_r": 0.0264,
-              "margin_r": 0.1061,
+              "hi": 1.432,
+              "n": 1071,
+              "n_eff": 932.8,
+              "mean_r": 0.0254,
+              "margin_r": 0.1063,
               "avoid": false
             },
             {
               "label": "haut (≥ 1,43)",
-              "lo": 1.433,
+              "lo": 1.432,
               "hi": 1000000000.0,
-              "n": 1072,
-              "n_eff": 925.7,
-              "mean_r": 0.0797,
-              "margin_r": 0.1218,
+              "n": 1075,
+              "n_eff": 928.7,
+              "mean_r": 0.0794,
+              "margin_r": 0.1215,
               "avoid": false
             }
           ]
@@ -7855,10 +7824,10 @@
               "label": "haut (≥ 1,29)",
               "lo": 1.291,
               "hi": 1000000000.0,
-              "n": 924,
-              "n_eff": 756.9,
-              "mean_r": 0.1844,
-              "margin_r": 0.1329,
+              "n": 925,
+              "n_eff": 757.9,
+              "mean_r": 0.1828,
+              "margin_r": 0.1328,
               "avoid": false
             }
           ]
@@ -7890,10 +7859,10 @@
               "label": "haut (≥ 0,80)",
               "lo": 0.7972,
               "hi": 1000000000.0,
-              "n": 1072,
-              "n_eff": 936.4,
-              "mean_r": -0.1535,
-              "margin_r": 0.1,
+              "n": 1073,
+              "n_eff": 937.4,
+              "mean_r": -0.1545,
+              "margin_r": 0.0999,
               "avoid": true
             }
           ]
@@ -7905,10 +7874,10 @@
               "label": "bas (< 0,07)",
               "lo": -1000000000.0,
               "hi": 0.0707,
-              "n": 1071,
-              "n_eff": 973.0,
-              "mean_r": -0.0994,
-              "margin_r": 0.1148,
+              "n": 1072,
+              "n_eff": 974.0,
+              "mean_r": -0.1003,
+              "margin_r": 0.1147,
               "avoid": false
             },
             {
@@ -7940,10 +7909,10 @@
               "label": "plus de 30 min avant l'ouverture US",
               "lo": -1000000000.0,
               "hi": -30.0,
-              "n": 1248,
-              "n_eff": 1116.3,
-              "mean_r": -0.1444,
-              "margin_r": 0.0846,
+              "n": 1249,
+              "n_eff": 1117.3,
+              "mean_r": -0.1452,
+              "margin_r": 0.0845,
               "avoid": true
             },
             {
@@ -8025,10 +7994,10 @@
               "label": "samedi",
               "lo": 5,
               "hi": 6,
-              "n": 84,
-              "n_eff": 76.1,
-              "mean_r": -0.1988,
-              "margin_r": 0.3202,
+              "n": 85,
+              "n_eff": 77.1,
+              "mean_r": -0.2102,
+              "margin_r": 0.317,
               "avoid": false
             },
             {
@@ -8074,16 +8043,16 @@
           "lo": 0.7972,
           "hi": 1000000000.0,
           "label": "taille du range (%) : haut (≥ 0,80)",
-          "mean_r": -0.1535,
-          "n": 1072
+          "mean_r": -0.1545,
+          "n": 1073
         },
         {
           "feature": "us_open_min",
           "lo": -1000000000.0,
           "hi": -30.0,
           "label": "minutes depuis l'ouverture américaine : plus de 30 min avant l'ouverture US",
-          "mean_r": -0.1444,
-          "n": 1248
+          "mean_r": -0.1452,
+          "n": 1249
         },
         {
           "feature": "weekday",
@@ -8105,30 +8074,30 @@
     },
     "exits": {
       "réels et en ombre": {
-        "n": 2219,
-        "current_net_r": -0.0984,
+        "n": 2220,
+        "current_net_r": -0.0988,
         "mfe_median": 0.847,
         "sl_reached": {
-          "0.5": 491,
+          "0.5": 492,
           "0.8": 293,
           "1.0": 204
         },
-        "n_sl": 1223,
+        "n_sl": 1224,
         "rules": {
           "0.5": {
             "net_r": -0.0771,
-            "diff_r": 0.0213,
+            "diff_r": 0.0218,
             "margin_r": 0.034,
             "better": false
           },
           "0.8": {
-            "net_r": -0.0947,
+            "net_r": -0.0951,
             "diff_r": 0.0037,
-            "margin_r": 0.0275,
+            "margin_r": 0.0274,
             "better": false
           },
           "1.0": {
-            "net_r": -0.0986,
+            "net_r": -0.099,
             "diff_r": -0.0002,
             "margin_r": 0.0237,
             "better": false
@@ -8245,10 +8214,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-05T13:11:19Z",
+    "last_scan": "2026-12-05T13:16:18Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-04T11:00:11Z",
-    "last_track": "2026-12-05T13:11:19Z",
+    "last_track": "2026-12-05T13:16:18Z",
     "last_summary_day": "2026-12-04",
     "pc_down": 1794622543
   },
@@ -26583,7 +26552,7 @@
       "since": "2026-10-26T12:00:00Z",
       "trades": [],
       "live": true,
-      "checked_hour": "2026-12-05T13:00:00Z",
+      "checked_hour": "2026-12-05T13:15:00Z",
       "n": 0,
       "mean_r": null
     },
