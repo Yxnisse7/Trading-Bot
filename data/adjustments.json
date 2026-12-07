@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T18:21:13.810734+00:00",
+  "updated_at": "2026-12-07T18:36:15.107039+00:00",
   "method": "v2 : recalcul complet, marge de sécurité, résultats en R, sources pondérées",
   "weights": {
     "trend_5m": 1.0,
@@ -36,7 +36,7 @@
       "trend_1h": 0.939,
       "adx": 0.939,
       "vwap": 0.749,
-      "rsi": 0.882,
+      "rsi": 0.883,
       "macd": 0.933,
       "level": 0.705,
       "volume": 0.75,
@@ -129,9 +129,9 @@
         "trend_1h",
         "adx"
       ],
-      "n": 3576,
-      "n_eff": 3121.0,
-      "mean_r": -0.0113,
+      "n": 3577,
+      "n_eff": 3122.0,
+      "mean_r": -0.0116,
       "margin_r": 0.045,
       "multiplier": 1.0
     },
@@ -139,9 +139,9 @@
       "members": [
         "vwap"
       ],
-      "n": 3241,
-      "n_eff": 2881.6,
-      "mean_r": -0.0063,
+      "n": 3242,
+      "n_eff": 2882.6,
+      "mean_r": -0.0066,
       "margin_r": 0.0472,
       "multiplier": 1.0
     },
@@ -149,10 +149,10 @@
       "members": [
         "rsi"
       ],
-      "n": 2835,
-      "n_eff": 2460.3,
-      "mean_r": 0.0073,
-      "margin_r": 0.0515,
+      "n": 2836,
+      "n_eff": 2461.3,
+      "mean_r": 0.0069,
+      "margin_r": 0.0514,
       "multiplier": 1.0
     },
     "macd": {
@@ -223,8 +223,8 @@
       "margin_r": 0.1729
     },
     "fantômes": {
-      "n": 2301,
-      "mean_r": -0.0051,
+      "n": 2302,
+      "mean_r": -0.0055,
       "margin_r": 0.0535
     },
     "backtest": {
@@ -276,11 +276,11 @@
     },
     "essai_sp500": {
       "label": "nouvel actif : S&P 500 (ES)",
-      "n": 81,
-      "mean_net_r": -0.0028,
-      "lower_r": -0.3928,
+      "n": 82,
+      "mean_net_r": -0.0159,
+      "lower_r": -0.4028,
       "promoted": false,
-      "missing": 19
+      "missing": 18
     },
     "essai_bitcoin": {
       "label": "nouvel actif : Bitcoin (BTC/USD)",
@@ -330,7 +330,7 @@
   "variants_z": 2.75,
   "promoted_variants": [],
   "context": {
-    "n": 3345,
+    "n": 3346,
     "features": {
       "adx": {
         "label": "force de tendance (ADX 15 min)",
@@ -359,10 +359,10 @@
             "label": "haut (≥ 37)",
             "lo": 36.99,
             "hi": 1000000000.0,
-            "n": 1115,
-            "n_eff": 982.1,
-            "mean_r": 0.0801,
-            "margin_r": 0.1079,
+            "n": 1116,
+            "n_eff": 983.1,
+            "mean_r": 0.0789,
+            "margin_r": 0.1078,
             "avoid": false
           }
         ]
@@ -374,30 +374,30 @@
             "label": "bas (< 59)",
             "lo": -1000000000.0,
             "hi": 58.86,
-            "n": 1114,
-            "n_eff": 995.3,
-            "mean_r": -0.0588,
-            "margin_r": 0.0945,
+            "n": 1115,
+            "n_eff": 996.3,
+            "mean_r": -0.0597,
+            "margin_r": 0.0944,
             "avoid": false
           },
           {
             "label": "milieu (59 à 66)",
             "lo": 58.86,
-            "hi": 66.15,
-            "n": 1116,
-            "n_eff": 976.1,
-            "mean_r": 0.0286,
+            "hi": 66.13,
+            "n": 1114,
+            "n_eff": 974.1,
+            "mean_r": 0.0249,
             "margin_r": 0.1115,
             "avoid": false
           },
           {
             "label": "haut (≥ 66)",
-            "lo": 66.15,
+            "lo": 66.13,
             "hi": 1000000000.0,
-            "n": 1115,
-            "n_eff": 963.2,
-            "mean_r": -0.0119,
-            "margin_r": 0.1038,
+            "n": 1117,
+            "n_eff": 965.2,
+            "mean_r": -0.0081,
+            "margin_r": 0.1039,
             "avoid": false
           }
         ]
@@ -408,21 +408,21 @@
           {
             "label": "bas (< 0,85)",
             "lo": -1000000000.0,
-            "hi": 0.8541,
-            "n": 1028,
-            "n_eff": 931.2,
-            "mean_r": -0.118,
-            "margin_r": 0.0979,
+            "hi": 0.8544,
+            "n": 1030,
+            "n_eff": 933.2,
+            "mean_r": -0.1131,
+            "margin_r": 0.0982,
             "avoid": true
           },
           {
             "label": "milieu (0,85 à 1,49)",
-            "lo": 0.8541,
+            "lo": 0.8544,
             "hi": 1.486,
-            "n": 1031,
-            "n_eff": 912.1,
-            "mean_r": -0.0601,
-            "margin_r": 0.1067,
+            "n": 1030,
+            "n_eff": 911.1,
+            "mean_r": -0.066,
+            "margin_r": 0.1065,
             "avoid": false
           },
           {
@@ -444,30 +444,30 @@
             "label": "bas (< 0,24)",
             "lo": -1000000000.0,
             "hi": 0.2382,
-            "n": 1114,
-            "n_eff": 991.4,
-            "mean_r": -0.0295,
-            "margin_r": 0.0936,
+            "n": 1115,
+            "n_eff": 992.4,
+            "mean_r": -0.0305,
+            "margin_r": 0.0935,
             "avoid": false
           },
           {
             "label": "milieu (0,24 à 0,53)",
             "lo": 0.2382,
-            "hi": 0.5328,
-            "n": 1116,
-            "n_eff": 979.9,
-            "mean_r": -0.0387,
-            "margin_r": 0.1047,
+            "hi": 0.5327,
+            "n": 1115,
+            "n_eff": 978.9,
+            "mean_r": -0.0388,
+            "margin_r": 0.1049,
             "avoid": false
           },
           {
             "label": "haut (≥ 0,53)",
-            "lo": 0.5328,
+            "lo": 0.5327,
             "hi": 1000000000.0,
-            "n": 1115,
-            "n_eff": 964.1,
+            "n": 1116,
+            "n_eff": 965.0,
             "mean_r": 0.027,
-            "margin_r": 0.1117,
+            "margin_r": 0.1116,
             "avoid": false
           }
         ]
@@ -489,10 +489,10 @@
             "label": "milieu (1,06 à 1,43)",
             "lo": 1.064,
             "hi": 1.431,
-            "n": 1114,
-            "n_eff": 970.4,
-            "mean_r": 0.0276,
-            "margin_r": 0.1036,
+            "n": 1115,
+            "n_eff": 971.4,
+            "mean_r": 0.0265,
+            "margin_r": 0.1035,
             "avoid": false
           },
           {
@@ -524,10 +524,10 @@
             "label": "milieu (0,97 à 1,29)",
             "lo": 0.974,
             "hi": 1.289,
-            "n": 965,
-            "n_eff": 826.8,
-            "mean_r": -0.0681,
-            "margin_r": 0.1069,
+            "n": 966,
+            "n_eff": 827.8,
+            "mean_r": -0.0694,
+            "margin_r": 0.1068,
             "avoid": false
           },
           {
@@ -548,30 +548,30 @@
           {
             "label": "bas (< 0,44)",
             "lo": -1000000000.0,
-            "hi": 0.4426,
+            "hi": 0.4422,
             "n": 1115,
             "n_eff": 968.4,
-            "mean_r": 0.056,
-            "margin_r": 0.1104,
+            "mean_r": 0.0527,
+            "margin_r": 0.1103,
             "avoid": false
           },
           {
             "label": "milieu (0,44 à 0,82)",
-            "lo": 0.4426,
-            "hi": 0.8194,
+            "lo": 0.4422,
+            "hi": 0.8192,
             "n": 1115,
-            "n_eff": 1000.5,
-            "mean_r": 0.0077,
-            "margin_r": 0.1002,
+            "n_eff": 1000.9,
+            "mean_r": 0.0102,
+            "margin_r": 0.1003,
             "avoid": false
           },
           {
             "label": "haut (≥ 0,82)",
-            "lo": 0.8194,
+            "lo": 0.8192,
             "hi": 1000000000.0,
-            "n": 1115,
-            "n_eff": 970.9,
-            "mean_r": -0.1159,
+            "n": 1116,
+            "n_eff": 971.6,
+            "mean_r": -0.1164,
             "margin_r": 0.0983,
             "avoid": true
           }
@@ -593,20 +593,20 @@
           {
             "label": "milieu (0,07 à 0,12)",
             "lo": 0.0715,
-            "hi": 0.1205,
+            "hi": 0.1204,
             "n": 1115,
             "n_eff": 984.9,
-            "mean_r": 0.1108,
+            "mean_r": 0.1082,
             "margin_r": 0.0993,
             "avoid": false
           },
           {
             "label": "haut (≥ 0,12)",
-            "lo": 0.1205,
+            "lo": 0.1204,
             "hi": 1000000000.0,
-            "n": 1115,
-            "n_eff": 948.7,
-            "mean_r": -0.0346,
+            "n": 1116,
+            "n_eff": 949.7,
+            "mean_r": -0.0329,
             "margin_r": 0.0934,
             "avoid": false
           }
@@ -639,10 +639,10 @@
             "label": "plus de 1 h 30 après l'ouverture US",
             "lo": 90.0,
             "hi": 1000000000.0,
-            "n": 1500,
-            "n_eff": 1307.3,
-            "mean_r": -0.0027,
-            "margin_r": 0.0931,
+            "n": 1501,
+            "n_eff": 1308.3,
+            "mean_r": -0.0035,
+            "margin_r": 0.093,
             "avoid": false
           }
         ]
@@ -654,10 +654,10 @@
             "label": "lundi",
             "lo": 0,
             "hi": 1,
-            "n": 529,
-            "n_eff": 462.8,
-            "mean_r": -0.0951,
-            "margin_r": 0.1499,
+            "n": 530,
+            "n_eff": 463.8,
+            "mean_r": -0.0971,
+            "margin_r": 0.1497,
             "avoid": false
           },
           {
@@ -735,10 +735,10 @@
       {
         "feature": "vwap_ext",
         "lo": -1000000000.0,
-        "hi": 0.8541,
+        "hi": 0.8544,
         "label": "écart au VWAP dans le sens du trade (en range) : bas (< 0,85)",
-        "mean_r": -0.118,
-        "n": 1028
+        "mean_r": -0.1131,
+        "n": 1030
       },
       {
         "feature": "atr_ratio",
@@ -750,11 +750,11 @@
       },
       {
         "feature": "range_pct",
-        "lo": 0.8194,
+        "lo": 0.8192,
         "hi": 1000000000.0,
         "label": "taille du range (%) : haut (≥ 0,82)",
-        "mean_r": -0.1159,
-        "n": 1115
+        "mean_r": -0.1164,
+        "n": 1116
       },
       {
         "feature": "us_open_min",
@@ -784,30 +784,30 @@
   },
   "exits": {
     "réels et en ombre": {
-      "n": 2277,
-      "current_net_r": -0.0987,
+      "n": 2278,
+      "current_net_r": -0.0992,
       "mfe_median": 0.842,
       "sl_reached": {
         "0.5": 501,
         "0.8": 296,
         "1.0": 207
       },
-      "n_sl": 1247,
+      "n_sl": 1248,
       "rules": {
         "0.5": {
-          "net_r": -0.0792,
+          "net_r": -0.0796,
           "diff_r": 0.0196,
           "margin_r": 0.0334,
           "better": false
         },
         "0.8": {
-          "net_r": -0.0959,
+          "net_r": -0.0963,
           "diff_r": 0.0028,
           "margin_r": 0.0269,
           "better": false
         },
         "1.0": {
-          "net_r": -0.0986,
+          "net_r": -0.0991,
           "diff_r": 0.0001,
           "margin_r": 0.0232,
           "better": false
@@ -944,10 +944,10 @@
     "variante « entrées dans l'heure avant l'ouverture américaine » en test : 34 trades, +0,25 R net, encore 66 trades avant décision",
     "variante « reprise juste après un stop » en test : 33 trades, -0,06 R net, encore 67 trades avant décision"
   ],
-  "sample": 3577,
+  "sample": 3578,
   "sample_by_source": {
     "bot": 206,
-    "shadow": 2301,
+    "shadow": 2302,
     "manual": 1,
     "backtest": 1069
   }
