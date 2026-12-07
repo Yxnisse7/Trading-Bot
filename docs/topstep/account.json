@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:46:32Z",
+  "updated_at": "2026-12-07T14:51:32Z",
   "rules": {
     "account": "50K",
     "start_balance": 50000.0,
@@ -89,18 +89,18 @@
       "file": "history/5.json"
     }
   ],
-  "balance": 50189.63,
-  "profit": 189.63,
+  "balance": 49970.54,
+  "profit": -29.46,
   "mll": 49165.48,
-  "room_to_mll": 1024.15,
+  "room_to_mll": 805.06,
   "peak_eod": 51165.48,
   "target_balance": 53631.56,
   "needed_profit": 3631.56,
   "best_day": 1815.78,
-  "consistency_ok": false,
+  "consistency_ok": true,
   "today": "2026-12-07",
-  "today_pnl": 0.0,
-  "room_today": 1000.0,
+  "today_pnl": -219.09,
+  "room_today": 780.91,
   "status": "en cours",
   "failed": null,
   "violations": [],
@@ -156,6 +156,10 @@
     {
       "day": "2026-12-04",
       "pnl": -219.69
+    },
+    {
+      "day": "2026-12-07",
+      "pnl": -219.09
     }
   ],
   "trades": [
@@ -982,9 +986,7 @@
       "past_flat_time": false,
       "note": "signal réel noise_area_v2:nasdaq",
       "balance_after": 50189.63
-    }
-  ],
-  "open": [
+    },
     {
       "id": "j12070830bit",
       "asset": "bitcoin",
@@ -992,20 +994,25 @@
       "symbol": "MBT",
       "direction": "long",
       "entry": 48520.98046875,
-      "take_profit": null,
-      "stop_loss": 46363.269531,
+      "exit": 46363.26953125,
       "contracts": 1,
-      "multiplier": 0.1,
-      "origin": "stratégie",
+      "status": "journal",
+      "origin": "journal",
       "opened_at": "2026-12-07T08:30:00Z",
-      "expires_at": "2026-12-08T08:30:00Z",
-      "risk": 215.77,
-      "notional": 4852.1,
-      "cost_pct": 0.0,
-      "fee_per_order": 1.66
+      "closed_at": "2026-12-07T14:30:00Z",
+      "day": "2026-12-07",
+      "pnl_gross": -215.77,
+      "fees": 2.82,
+      "slippage": 0.5,
+      "cost": 3.32,
+      "pnl": -219.09,
+      "past_flat_time": false,
+      "note": "signal réel cassure_williams:bitcoin",
+      "balance_after": 49970.54
     }
   ],
-  "journal_count": 65,
+  "open": [],
+  "journal_count": 66,
   "daily_target": 1200.0,
   "skipped": [],
   "day_closed": null,
