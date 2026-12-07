@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 07/12/2026 à 10:31 (Europe/Paris)._
+_Mis à jour le 07/12/2026 à 10:36 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 07/12/2026 à 10:31 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **35%** — hasard attendu 37%, avantage **-2%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-11.47 %** (brut -7.04 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2286** clôturés, 7 ouverts, taux de réussite 34% (hasard attendu 36%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2288** clôturés, 5 ouverts, taux de réussite 34% (hasard attendu 36%)
 
 ## Statistiques
 
@@ -114,18 +114,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2286 | 632 | 1242 | 412 | 34% | -0.044 % |
-| corr | 248 | 68 | 141 | 39 | 33% | -0.023 % |
+| adx | 2288 | 632 | 1242 | 414 | 34% | -0.044 % |
+| corr | 249 | 68 | 141 | 40 | 33% | -0.023 % |
 | level | 217 | 64 | 103 | 50 | 38% | -0.047 % |
-| macd | 600 | 151 | 336 | 113 | 31% | -0.031 % |
+| macd | 601 | 151 | 336 | 114 | 31% | -0.031 % |
 | orb | 147 | 44 | 69 | 34 | 39% | +0.029 % |
 | pdhl | 270 | 82 | 134 | 54 | 38% | +0.035 % |
 | rsi | 1779 | 508 | 969 | 302 | 34% | -0.037 % |
-| trend_15m | 2286 | 632 | 1242 | 412 | 34% | -0.044 % |
-| trend_1h | 2260 | 624 | 1230 | 406 | 34% | -0.043 % |
-| trend_5m | 2078 | 585 | 1140 | 353 | 34% | -0.041 % |
+| trend_15m | 2288 | 632 | 1242 | 414 | 34% | -0.044 % |
+| trend_1h | 2262 | 624 | 1230 | 408 | 34% | -0.043 % |
+| trend_5m | 2080 | 585 | 1140 | 355 | 34% | -0.041 % |
 | volume | 63 | 15 | 41 | 7 | 27% | -0.117 % |
-| vwap | 2231 | 620 | 1213 | 398 | 34% | -0.041 % |
+| vwap | 2233 | 620 | 1213 | 400 | 34% | -0.041 % |
 
 ### Fantômes par actif
 
@@ -134,7 +134,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | bitcoin | 178 | 47 | 90 | 41 | 34% | -0.106 % |
 | ethereum | 149 | 37 | 89 | 23 | 29% | -0.221 % |
 | euro | 89 | 34 | 48 | 7 | 41% | -0.012 % |
-| gold | 744 | 230 | 329 | 185 | 41% | -0.013 % |
+| gold | 746 | 230 | 329 | 187 | 41% | -0.013 % |
 | nasdaq | 787 | 180 | 505 | 102 | 26% | -0.036 % |
 | oil | 184 | 57 | 92 | 35 | 38% | -0.036 % |
 | sp500 | 155 | 47 | 89 | 19 | 35% | -0.014 % |
