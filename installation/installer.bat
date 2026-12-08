@@ -18,6 +18,7 @@ if not exist "%DEST%" (
   goto fin
 )
 echo Dossier : %DEST%
+echo (Evitez les espaces dans le chemin : C:\TradingBot est le plus sur.)
 echo.
 
 rem ---- 2. Python 3.11 --------------------------------------------------
@@ -69,6 +70,9 @@ if errorlevel 1 (
   goto fin
 )
 if not exist "%DEST%\journal" mkdir "%DEST%\journal"
+if not exist "%DEST%\agent" mkdir "%DEST%\agent"
+if not exist "%DEST%\agent\mes-regles.md" copy "%DEST%\bot\agent_ia\mes-regles.exemple.md" "%DEST%\agent\mes-regles.md" >nul
+set "JDEST=%DEST:\=\\%"
 
 rem ---- 5. Reglages du pont (sans aucun identifiant) --------------------
 if exist "%DEST%\config.json" (
@@ -88,7 +92,8 @@ echo Creation de config.json...
 >>"%DEST%\config.json" echo   "hugo": false,
 >>"%DEST%\config.json" echo   "ask": false,
 >>"%DEST%\config.json" echo   "agent": {"enabled": false},
->>"%DEST%\config.json" echo   "avis": {"decide": false, "decide_copy": false}
+>>"%DEST%\config.json" echo   "avis": {"command": "%JDEST%\\venv\\Scripts\\python.exe %JDEST%\\bot\\agent_ia\\avis.py",
+>>"%DEST%\config.json" echo            "dir": "%JDEST%\\agent", "timeout": 130, "decide": false, "decide_copy": false}
 >>"%DEST%\config.json" echo }
 
 :lanceurs

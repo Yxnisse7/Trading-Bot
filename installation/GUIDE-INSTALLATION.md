@@ -33,7 +33,10 @@ bouton **« Download raw file »** (flèche vers le bas, en haut à droite du fi
 - Une **interface** locale (dans votre navigateur) montre le tableau de bord.
 - En option, une copie du bot peut aussi tourner **sur GitHub** (partie 8), même PC éteint.
 
-Ce qui **n'est pas** inclus : l'agent IA « second avis » de l'auteur (privé), la copie de canaux
+- En option, une **IA** (Claude, avec votre propre abonnement) commente chaque trade sur Telegram
+  (partie 12). Elle donne un avis, elle ne passe aucun ordre.
+
+Ce qui **n'est pas** inclus : l'agent IA privé de l'auteur (et ses règles), la copie de canaux
 Telegram de signaleurs, et le compte Topstep. Le bot fonctionne très bien sans.
 
 ---
@@ -149,6 +152,7 @@ C:\TradingBot\
 ├── bot\                (le code public du bot)
 ├── venv\               (Python et ses modules)
 ├── journal\            (journaux des trades du démo)
+├── agent\              (vos règles pour l'IA : mes-regles.md, et l'historique de ses avis)
 ├── config.json         (réglages du pont)
 ├── lancer.bat          (démarre le pont)
 ├── interface.bat       (ouvre l'interface)
@@ -169,7 +173,8 @@ Vous pouvez l'ouvrir avec le Bloc-notes. Réglages créés par l'installateur :
 | `local_bot` | `true` | Calcule aussi le bot classique sur votre PC. |
 | `controle` | `true` | Petit contrôle du soir sur Telegram (signaux annoncés contre trades pris). |
 | `hunt`, `hugo`, `ask` | `false` | Fonctions qui demandent l'agent IA privé de l'auteur : coupées. |
-| `agent`, `avis` | coupés | Idem. |
+| `agent` | coupé | Idem. |
+| `avis` | branché sur `agent_ia/avis.py` | L'IA « avis et commentaire » (partie 12). Elle ne fait rien tant que Claude Code n'est pas installé. `decide: false` : elle ne bloque jamais un trade. |
 
 Taille des trades : le bot risque environ **2 % du solde** par trade copié (avec un minimum imposé par
 le courtier). C'est volontairement **gros pour un démo**, afin de voir vite les résultats. En argent
@@ -308,3 +313,73 @@ GitHub les annoncera aussi, car elle ne sait pas que votre PC est allumé. Deux 
   supprimez-le dans Developer settings.
 - Restez sur le **démo**. Le code refuse un compte réel, et c'est voulu : un bot qui gagne sur le démo
   pendant quelques semaines ne garantit toujours rien en réel.
+
+---
+
+## 12. (Option) L'IA qui commente chaque trade
+
+Après chaque entrée annoncée sur Telegram, le pont peut demander son **avis** à Claude. La réponse
+arrive **sous le message d'entrée**, par exemple :
+
+```
+🤖 Avis de l'IA (commentaire, aucun ordre)
+Avis : favorable
+Confiance : 3
+Pourquoi : tendance 1 h haussière, prix au-dessus de la moyenne, pas de résistance proche.
+Conseil : garder tel quel, surveiller le plus haut de la veille.
+```
+
+C'est **un commentaire, pas un filtre** : l'IA ne passe aucun ordre, ne change ni le stop ni l'objectif,
+et le trade part même si elle n'est pas d'accord. (L'auteur a testé son propre agent à l'aveugle sur
+200 trades passés : son avis ne prédisait pas le résultat. Ne lui faites pas confiance les yeux fermés.)
+
+Il faut un **abonnement Claude** (Pro ou Max) et Telegram configuré (étapes 4 et 5).
+
+1. **Installer Claude Code** : suivez la page officielle <https://code.claude.com/docs/en/setup>
+   (sous Windows, une commande à coller dans PowerShell ; Git pour Windows est conseillé).
+2. **Créer votre jeton** : dans une invite de commandes, tapez `claude setup-token`, connectez-vous
+   avec votre compte Claude dans la page qui s'ouvre, puis copiez le jeton affiché
+   (exemple factice : `sk-ant-oat01-XXXXXXXX`). Il est à **vous seul**.
+3. **Le ranger dans Windows** (jamais dans un fichier) :
+   ```
+   setx CLAUDE_CODE_OAUTH_TOKEN "votre_jeton"
+   ```
+4. **Fermez la fenêtre du pont et relancez-le.** C'est tout : l'installateur a déjà branché l'IA dans
+   `config.json`.
+
+Si vous aviez installé le bot **avant** cette partie du guide, ajoutez ceci dans `config.json`
+(à la place de l'ancienne ligne `"avis"`), en gardant une virgule entre chaque réglage :
+
+```json
+"avis": {"command": "C:\\TradingBot\\venv\\Scripts\\python.exe C:\\TradingBot\\bot\\agent_ia\\avis.py",
+         "dir": "C:\\TradingBot\\agent", "timeout": 130, "decide": false, "decide_copy": false}
+```
+
+et créez le dossier `C:\TradingBot\agent`. Les avis sont gardés dans
+`C:\TradingBot\agent\historique.jsonl`. Si rien n'arrive : regardez le fichier `.log` du trade dans
+`C:\TradingBot\journal\avis`.
+
+Chaque avis utilise un peu de votre quota Claude (quelques trades par jour : c'est léger).
+
+---
+
+## 13. Rendre l'IA plus « à vous » (simplement)
+
+On n'« entraîne » pas vraiment Claude comme un robot qui apprend tout seul. Mais on peut lui **donner
+votre méthode**, et il s'en sert à chaque avis. Tout se passe dans un seul fichier :
+`C:\TradingBot\agent\mes-regles.md` (ouvrez-le avec le Bloc-notes, un exemple est déjà dedans).
+
+1. **Écrivez vos règles avec vos mots** : ce que vous aimez, ce que vous évitez, vos horaires, vos
+   marchés. Des phrases simples suffisent : « Je n'achète pas sous le plus haut du jour. »
+2. **Ajoutez vos leçons** chaque semaine : « 3 ventes perdues sur l'or alors que la tendance jour
+   montait. » L'IA les relit à chaque trade.
+3. **Faites le bilan** de temps en temps : donnez à votre Claude le fichier `historique.jsonl` (ses avis)
+   et vos résultats MT5, et demandez-lui : « Quand tu disais favorable, est-ce que ça gagnait plus
+   souvent ? Quelles règles faut-il ajouter ou retirer dans mes-regles.md ? » Puis mettez le fichier à
+   jour.
+4. **Restez honnête avec les chiffres** : jugez l'IA sur au moins 50 trades avant de croire qu'elle
+   aide. Sur peu de trades, la chance fait tout.
+
+Ce fichier reste sur votre PC. N'y mettez pas le contenu d'une formation payante que vous n'avez pas le
+droit de partager, et ne le publiez pas sur GitHub.
+

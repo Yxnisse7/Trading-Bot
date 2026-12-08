@@ -711,7 +711,8 @@ renvoyer). La commande `/resume` répond toujours.
 **Installer le bot chez soi sur un PC Windows, avec MetaTrader 5 en démo et son propre bot Telegram,
 sans aucun identifiant de l'auteur :** suivez le guide pas à pas
 [`installation/GUIDE-INSTALLATION.md`](installation/GUIDE-INSTALLATION.md) et son installateur
-`installation/installer.bat`.
+`installation/installer.bat`. En option, `agent_ia/avis.py` fait commenter chaque trade par Claude
+(abonnement de l'utilisateur, simple avis sur Telegram, aucun ordre).
 
 ```bash
 pip install -r requirements.txt        # uniquement `requests`
