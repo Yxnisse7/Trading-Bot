@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:01:54Z",
+  "updated_at": "2026-12-08T19:06:23Z",
   "rules": {
     "account": "50K",
     "start_balance": 50000.0,
@@ -89,18 +89,18 @@
       "file": "history/5.json"
     }
   ],
-  "balance": 49970.54,
-  "profit": -29.46,
+  "balance": 49852.11,
+  "profit": -147.89,
   "mll": 49165.48,
-  "room_to_mll": 805.06,
+  "room_to_mll": 686.63,
   "peak_eod": 51165.48,
   "target_balance": 53631.56,
   "needed_profit": 3631.56,
   "best_day": 1815.78,
   "consistency_ok": true,
   "today": "2026-12-08",
-  "today_pnl": 0.0,
-  "room_today": 1000.0,
+  "today_pnl": -118.43,
+  "room_today": 881.57,
   "status": "en cours",
   "failed": null,
   "violations": [],
@@ -160,6 +160,10 @@
     {
       "day": "2026-12-07",
       "pnl": -219.09
+    },
+    {
+      "day": "2026-12-08",
+      "pnl": -118.43
     }
   ],
   "trades": [
@@ -1009,9 +1013,7 @@
       "past_flat_time": false,
       "note": "signal réel cassure_williams:bitcoin",
       "balance_after": 49970.54
-    }
-  ],
-  "open": [
+    },
     {
       "id": "j12081600bit",
       "asset": "bitcoin",
@@ -1019,20 +1021,25 @@
       "symbol": "MBT",
       "direction": "short",
       "entry": 46353.62890625,
-      "take_profit": null,
-      "stop_loss": 47504.683312,
+      "exit": 47504.683311960565,
       "contracts": 1,
-      "multiplier": 0.1,
-      "origin": "stratégie",
+      "status": "journal",
+      "origin": "journal",
       "opened_at": "2026-12-08T16:00:00Z",
-      "expires_at": null,
-      "risk": 115.11,
-      "notional": 4635.36,
-      "cost_pct": 0.0,
-      "fee_per_order": 1.66
+      "closed_at": "2026-12-08T19:00:00Z",
+      "day": "2026-12-08",
+      "pnl_gross": -115.11,
+      "fees": 2.82,
+      "slippage": 0.5,
+      "cost": 3.32,
+      "pnl": -118.43,
+      "past_flat_time": false,
+      "note": "signal réel donchian_1h:bitcoin",
+      "balance_after": 49852.11
     }
   ],
-  "journal_count": 66,
+  "open": [],
+  "journal_count": 67,
   "daily_target": 1200.0,
   "skipped": [],
   "day_closed": null,
