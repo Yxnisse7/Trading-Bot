@@ -708,6 +708,11 @@ renvoyer). La commande `/resume` répond toujours.
 
 ## Installation locale
 
+**Installer le bot chez soi sur un PC Windows, avec MetaTrader 5 en démo et son propre bot Telegram,
+sans aucun identifiant de l'auteur :** suivez le guide pas à pas
+[`installation/GUIDE-INSTALLATION.md`](installation/GUIDE-INSTALLATION.md) et son installateur
+`installation/installer.bat`.
+
 ```bash
 pip install -r requirements.txt        # uniquement `requests`
 cp config.example.json config.json     # optionnel : ajustez les seuils

@@ -1,3 +1,6 @@
 # Fins de ligne LF partout, même sous Windows : les empreintes des fichiers du site
 # (scripts/version_assets.py) doivent être identiques sur GitHub et sur un PC.
 * text=auto eol=lf
+
+# L’installateur Windows garde ses fins de ligne CRLF (cmd.exe gère mal les .bat en LF)
+installation/*.bat -text
