@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 08/12/2026 à 14:56 (Europe/Paris)._
+_Mis à jour le 08/12/2026 à 15:01 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 08/12/2026 à 14:56 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **35%** — hasard attendu 37%, avantage **-2%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-11.47 %** (brut -7.04 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2315** clôturés, 1 ouverts, taux de réussite 34% (hasard attendu 36%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2316** clôturés, 0 ouverts, taux de réussite 34% (hasard attendu 36%)
 
 ## Statistiques
 
@@ -114,18 +114,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2315 | 638 | 1261 | 416 | 34% | -0.045 % |
+| adx | 2316 | 638 | 1262 | 416 | 34% | -0.046 % |
 | corr | 254 | 68 | 145 | 41 | 32% | -0.030 % |
 | level | 223 | 65 | 108 | 50 | 38% | -0.049 % |
-| macd | 608 | 154 | 339 | 115 | 31% | -0.031 % |
+| macd | 609 | 154 | 340 | 115 | 31% | -0.032 % |
 | orb | 147 | 44 | 69 | 34 | 39% | +0.029 % |
 | pdhl | 270 | 82 | 134 | 54 | 38% | +0.035 % |
-| rsi | 1800 | 513 | 985 | 302 | 34% | -0.039 % |
-| trend_15m | 2315 | 638 | 1261 | 416 | 34% | -0.045 % |
-| trend_1h | 2289 | 630 | 1249 | 410 | 34% | -0.045 % |
-| trend_5m | 2107 | 591 | 1159 | 357 | 34% | -0.043 % |
+| rsi | 1801 | 513 | 986 | 302 | 34% | -0.039 % |
+| trend_15m | 2316 | 638 | 1262 | 416 | 34% | -0.046 % |
+| trend_1h | 2290 | 630 | 1250 | 410 | 34% | -0.045 % |
+| trend_5m | 2108 | 591 | 1160 | 357 | 34% | -0.043 % |
 | volume | 66 | 15 | 44 | 7 | 25% | -0.139 % |
-| vwap | 2260 | 626 | 1232 | 402 | 34% | -0.043 % |
+| vwap | 2261 | 626 | 1233 | 402 | 34% | -0.043 % |
 
 ### Fantômes par actif
 
@@ -136,7 +136,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | euro | 89 | 34 | 48 | 7 | 41% | -0.012 % |
 | gold | 750 | 230 | 332 | 188 | 41% | -0.014 % |
 | nasdaq | 791 | 180 | 509 | 102 | 26% | -0.038 % |
-| oil | 190 | 59 | 95 | 36 | 38% | -0.036 % |
+| oil | 191 | 59 | 96 | 36 | 38% | -0.037 % |
 | sp500 | 156 | 47 | 90 | 19 | 34% | -0.015 % |
 
 ## Derniers trades
@@ -195,8 +195,8 @@ Tranches horaires évitées (UTC) : [9, 10, 12, 19]
 
 Corrections par actif :
 
-- bitcoin : {'macd': 0.854, 'level': 1.334, 'pdhl': 0.837}
-- ethereum : {'trend_5m': 0.916, 'trend_15m': 0.916, 'trend_1h': 0.916, 'adx': 0.916, 'vwap': 0.722, 'rsi': 0.864, 'macd': 0.932, 'level': 0.736, 'pdhl': 0.5}
+- bitcoin : {'macd': 0.856, 'level': 1.334, 'pdhl': 0.837}
+- ethereum : {'trend_5m': 0.916, 'trend_15m': 0.916, 'trend_1h': 0.916, 'adx': 0.916, 'vwap': 0.723, 'rsi': 0.865, 'macd': 0.935, 'level': 0.736, 'pdhl': 0.5}
 - nasdaq : {'pdhl': 1.366}
 
 | Variante testée en fantôme | Trades | Gain net moyen | Statut |
@@ -210,7 +210,7 @@ Corrections par actif :
 | nouvel actif : Bitcoin (BTC/USD) | 165 | -0.31 R | en test |
 | nouvel actif : Ethereum (ETH/USD) | 146 | -0.38 R | en test |
 | horizon ~3 h sur Or (XAU/USD) | 89 | +0.00 R | en test |
-| nouvel actif : Pétrole WTI (CL) | 190 | -0.10 R | en test |
+| nouvel actif : Pétrole WTI (CL) | 191 | -0.10 R | en test |
 | nouvel actif : Euro / dollar (6E) | 89 | -0.20 R | en test |
 
 Notes :
@@ -220,7 +220,7 @@ Notes :
 - tranche 10h UTC : -0,26 R sur 112 trades éq. → évitée
 - tranche 12h UTC : -0,38 R sur 78 trades éq. → évitée
 - tranche 19h UTC : -0,27 R sur 100 trades éq. → évitée
-- bitcoin, macd : -0,32 R contre -0,05 R en global sur 91 trades éq. → poids ×0,85 sur cet actif
+- bitcoin, macd : -0,32 R contre -0,05 R en global sur 91 trades éq. → poids ×0,86 sur cet actif
 - bitcoin, level : +0,48 R contre -0,02 R en global sur 31 trades éq. → poids ×1,33 sur cet actif
 - bitcoin, pdhl : -0,22 R contre +0,12 R en global sur 58 trades éq. → poids ×0,84 sur cet actif
 - ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,18 R contre -0,01 R en global sur 255 trades éq. → poids ×0,92 sur cet actif
