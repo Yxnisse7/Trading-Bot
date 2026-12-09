@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:26:23.240526+01:00",
+  "updated_at": "2026-12-09T09:31:44.183522+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2204,7 +2204,7 @@
       "avg_pnl_pct": -0.0454
     },
     "open": 0,
-    "open_shadow": 0
+    "open_shadow": 2
   },
   "by_source": {
     "bot": {
@@ -5670,7 +5670,77 @@
       ]
     }
   ],
-  "open_signals": [],
+  "open_signals": [
+    {
+      "id": "7b70db3f6d",
+      "asset": "nasdaq",
+      "asset_label": "Nasdaq 100 (NQ)",
+      "direction": "short",
+      "horizon": "24h",
+      "entry": 26473.0,
+      "take_profit": 26268.25,
+      "stop_loss": 26541.25,
+      "risk_reward": 3.0,
+      "confidence": "fort",
+      "score": 5.25,
+      "criteria": [
+        "adx",
+        "corr",
+        "macd",
+        "trend_15m",
+        "trend_1h",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-09T08:31:25Z",
+      "closed_at": null,
+      "created_local": "09/12 09:31",
+      "expires_at": "2026-12-10T08:31:25Z",
+      "rationale": "Vente : tendance forte (ADX), marché meneur favorable, MACD en expansion, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 113.50 (0.43 %), TP = 49 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 60%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+      "news_context": "actualité calme sur les 2 dernières heures",
+      "manual_exit": null
+    },
+    {
+      "id": "ba29583975",
+      "asset": "oil",
+      "asset_label": "Pétrole WTI (CL)",
+      "direction": "long",
+      "horizon": "1h",
+      "entry": 82.85,
+      "take_profit": 83.21,
+      "stop_loss": 82.57,
+      "risk_reward": 1.29,
+      "confidence": "fort",
+      "score": 6.75,
+      "criteria": [
+        "adx",
+        "pdhl",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-09T08:31:25Z",
+      "closed_at": null,
+      "created_local": "09/12 09:31",
+      "expires_at": "2026-12-09T09:31:25Z",
+      "rationale": "Achat : tendance forte (ADX), cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.69 (0.83 %), TP = 52 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 42%.",
+      "news_context": "actualité calme sur les 2 dernières heures",
+      "manual_exit": null
+    }
+  ],
   "recent_trades": [
     {
       "id": "87611f8cff",
@@ -8240,7 +8310,7 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-09T08:26:07Z",
+    "last_scan": "2026-12-09T08:31:25Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-08T23:06:23Z",
     "last_track": "2026-12-08T16:06:16Z",
@@ -26811,7 +26881,7 @@
       "since": "2026-10-26T12:00:00Z",
       "trades": [],
       "live": true,
-      "checked_hour": "2026-12-09T08:15:00Z",
+      "checked_hour": "2026-12-09T08:30:00Z",
       "n": 0,
       "mean_r": null
     },
