@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 11/12/2026 à 20:36 (Europe/Paris)._
+_Mis à jour le 11/12/2026 à 20:41 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 11/12/2026 à 20:36 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **35%** — hasard attendu 37%, avantage **-2%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-11.47 %** (brut -7.04 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2362** clôturés, 3 ouverts, taux de réussite 34% (hasard attendu 36%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2363** clôturés, 2 ouverts, taux de réussite 34% (hasard attendu 36%)
 
 ## Statistiques
 
@@ -114,18 +114,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2362 | 647 | 1278 | 437 | 34% | -0.045 % |
+| adx | 2363 | 647 | 1278 | 438 | 34% | -0.045 % |
 | corr | 259 | 69 | 147 | 43 | 32% | -0.033 % |
 | level | 242 | 67 | 113 | 62 | 37% | -0.044 % |
 | macd | 621 | 156 | 347 | 118 | 31% | -0.033 % |
 | orb | 147 | 44 | 69 | 34 | 39% | +0.029 % |
 | pdhl | 274 | 83 | 137 | 54 | 38% | +0.031 % |
-| rsi | 1842 | 521 | 998 | 323 | 34% | -0.038 % |
-| trend_15m | 2362 | 647 | 1278 | 437 | 34% | -0.045 % |
-| trend_1h | 2336 | 639 | 1266 | 431 | 34% | -0.045 % |
-| trend_5m | 2144 | 600 | 1172 | 372 | 34% | -0.042 % |
+| rsi | 1843 | 521 | 998 | 324 | 34% | -0.038 % |
+| trend_15m | 2363 | 647 | 1278 | 438 | 34% | -0.045 % |
+| trend_1h | 2337 | 639 | 1266 | 432 | 34% | -0.045 % |
+| trend_5m | 2145 | 600 | 1172 | 373 | 34% | -0.042 % |
 | volume | 70 | 16 | 47 | 7 | 25% | -0.145 % |
-| vwap | 2306 | 634 | 1249 | 423 | 34% | -0.042 % |
+| vwap | 2307 | 634 | 1249 | 424 | 34% | -0.042 % |
 
 ### Fantômes par actif
 
@@ -134,7 +134,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | bitcoin | 195 | 56 | 97 | 42 | 37% | -0.092 % |
 | ethereum | 157 | 38 | 94 | 25 | 29% | -0.229 % |
 | euro | 90 | 34 | 49 | 7 | 41% | -0.013 % |
-| gold | 775 | 232 | 337 | 206 | 41% | -0.013 % |
+| gold | 776 | 232 | 337 | 207 | 41% | -0.013 % |
 | nasdaq | 794 | 180 | 512 | 102 | 26% | -0.039 % |
 | oil | 195 | 60 | 99 | 36 | 38% | -0.040 % |
 | sp500 | 156 | 47 | 90 | 19 | 34% | -0.015 % |
