@@ -97,97 +97,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1796987100
-      }
-    }
-  },
-  {
-    "id": "8b57c77a73",
-    "asset": "oil",
-    "asset_label": "Pétrole WTI (CL)",
-    "direction": "short",
-    "entry": 77.07,
-    "take_profit": 76.73,
-    "stop_loss": 77.3,
-    "risk_reward": 1.48,
-    "confidence": "fort",
-    "score": 5.75,
-    "criteria": [
-      "adx",
-      "macd",
-      "trend_15m",
-      "trend_1h",
-      "trend_5m",
-      "vwap"
-    ],
-    "rationale": "Vente : tendance forte (ADX), MACD en expansion, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.57 (0.74 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 82%.",
-    "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 3) : Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans | Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-    "created_at": "2026-12-11T11:01:55Z",
-    "expires_at": "2026-12-11T12:01:55Z",
-    "status": "open",
-    "closed_at": null,
-    "close_price": null,
-    "pnl_pct": null,
-    "pnl_gross_pct": null,
-    "duration_minutes": null,
-    "hourly_range": 0.567501,
-    "source": "shadow",
-    "horizon": "1h",
-    "horizon_minutes": 60,
-    "meta": {
-      "tick": 0.01,
-      "details": {
-        "trend_5m": "EMA20 77.74 / EMA50 78.18 (5 min)",
-        "trend_15m": "EMA20 78.25 / EMA50 79.32",
-        "trend_1h": "prix vs EMA20 1 h 79.90",
-        "adx": "ADX15 49.6 (+DI 11.0 / -DI 40.5)",
-        "vwap": "VWAP jour 78.74",
-        "rsi": "RSI14 5 min 22.8",
-        "macd": "histogramme MACD -0.0765",
-        "level": "support - / résistance -",
-        "volume": "z-score volume 0.88",
-        "pdhl": "veille : haut 83.11 / bas 81.04",
-        "activity": "activité de l'heure 1.28× la moyenne"
-      },
-      "support": null,
-      "resistance": null,
-      "atr_5m": 0.22873060884071122,
-      "atr_ratio": 1.4353368305590692,
-      "hourly_range_pct": 0.7363,
-      "adx_15m": 49.595493290516785,
-      "sigma_5m": 0.0016893475504345984,
-      "p_resolution": 0.819,
-      "p_tp_neutral": 0.33,
-      "activity_ratio": 1.276,
-      "base_minutes": 5,
-      "ctx": {
-        "adx": 49.6,
-        "rsi_dir": 77.22,
-        "vwap_ext": 2.9377,
-        "ema_ext": 1.1804,
-        "atr_ratio": 1.435,
-        "activity": 1.276,
-        "range_pct": 0.7363,
-        "cost_r": 0.1005,
-        "us_open_min": -208.1,
-        "weekday": 4
-      },
-      "price_time": "2026-12-11T10:55:00Z",
-      "variant": "essai_oil",
-      "exc": {
-        "mfe": 0.3478,
-        "mae": 0.8261,
-        "armed": {
-          "0.5": false,
-          "0.8": false,
-          "1.0": false
-        },
-        "be": {
-          "0.5": false,
-          "0.8": false,
-          "1.0": false
-        },
-        "last_ts": 1796987160
+        "last_ts": 1796987460
       }
     }
   },
@@ -277,10 +187,10 @@
       "filters_checked": true,
       "variant": "modele_arbres",
       "exc": {
-        "mfe": 0.3814,
+        "mfe": 0.567,
         "mae": 0.0,
         "armed": {
-          "0.5": false,
+          "0.5": true,
           "0.8": false,
           "1.0": false
         },
@@ -289,7 +199,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": null
+        "last_ts": 1796987460
       }
     }
   },
@@ -366,6 +276,108 @@
         "weekday": 4
       },
       "price_time": "2026-12-11T11:10:00Z",
+      "ctx_avoid": [
+        "volatilité du moment / moyenne 24 h : bas (< 1,06)",
+        "minutes depuis l'ouverture américaine : plus de 30 min avant l'ouverture US"
+      ],
+      "model_r": -0.0616,
+      "filters": [
+        "filtre_contexte",
+        "modele_arbres",
+        "bot_en_ombre"
+      ],
+      "filters_checked": true,
+      "variant": "modele_arbres",
+      "exc": {
+        "mfe": 0.0,
+        "mae": 0.0816,
+        "armed": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "be": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "last_ts": null
+      }
+    }
+  },
+  {
+    "id": "ac522eed41",
+    "asset": "gold",
+    "asset_label": "Or (XAU/USD)",
+    "direction": "long",
+    "entry": 3756.4,
+    "take_profit": 3771.1,
+    "stop_loss": 3746.6,
+    "risk_reward": 1.5,
+    "confidence": "fort",
+    "score": 5.75,
+    "criteria": [
+      "adx",
+      "rsi",
+      "trend_15m",
+      "trend_1h",
+      "trend_5m",
+      "vwap"
+    ],
+    "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 24.46 (0.65 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 49%.",
+    "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 3) : Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in | Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+    "created_at": "2026-12-11T11:21:06Z",
+    "expires_at": "2026-12-11T12:21:06Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 24.460884,
+    "source": "shadow",
+    "horizon": "1h",
+    "horizon_minutes": 60,
+    "meta": {
+      "tick": 0.1,
+      "details": {
+        "trend_5m": "EMA20 3749.75 / EMA50 3735.06 (5 min)",
+        "trend_15m": "EMA20 3730.87 / EMA50 3718.40",
+        "trend_1h": "prix vs EMA20 1 h 3728.66",
+        "adx": "ADX15 46.9 (+DI 37.3 / -DI 11.5)",
+        "vwap": "VWAP jour 3706.71",
+        "rsi": "RSI14 5 min 66.1",
+        "macd": "histogramme MACD -0.5755",
+        "level": "support 3740.00 / résistance 3788.40",
+        "volume": "z-score volume -2.06",
+        "pdhl": "veille : haut 3858.00 / bas 3685.40",
+        "activity": "activité de l'heure 0.62× la moyenne",
+        "corr": "DXY +0.08 % sur 1 h"
+      },
+      "support": 3740.0,
+      "resistance": 3788.39990234375,
+      "atr_5m": 4.515351652611889,
+      "atr_ratio": 0.6594642273469746,
+      "hourly_range_pct": 0.6512,
+      "adx_15m": 46.942646937446646,
+      "sigma_5m": 0.0009187983723891132,
+      "p_resolution": 0.49433333333333335,
+      "p_tp_neutral": 0.16033333333333333,
+      "activity_ratio": 0.624,
+      "base_minutes": 5,
+      "ctx": {
+        "adx": 46.94,
+        "rsi_dir": 66.15,
+        "vwap_ext": 2.0312,
+        "ema_ext": 0.2718,
+        "atr_ratio": 0.659,
+        "activity": 0.624,
+        "range_pct": 0.6512,
+        "cost_r": 0.0767,
+        "us_open_min": -188.9,
+        "weekday": 4
+      },
+      "price_time": "2026-12-11T11:15:00Z",
       "ctx_avoid": [
         "volatilité du moment / moyenne 24 h : bas (< 1,06)",
         "minutes depuis l'ouverture américaine : plus de 30 min avant l'ouverture US"
