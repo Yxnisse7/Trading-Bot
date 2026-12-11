@@ -87,19 +87,19 @@
       "filters_checked": true,
       "variant": "modele_arbres",
       "exc": {
-        "mfe": 0.9891,
+        "mfe": 1.0109,
         "mae": 0.4783,
         "armed": {
           "0.5": true,
           "0.8": true,
-          "1.0": false
+          "1.0": true
         },
         "be": {
           "0.5": false,
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797008460
+        "last_ts": 1797008760
       }
     }
   },
@@ -190,7 +190,7 @@
       "filters_checked": true,
       "variant": "modele_arbres",
       "exc": {
-        "mfe": 1.2065,
+        "mfe": 1.2283,
         "mae": 0.2609,
         "armed": {
           "0.5": true,
@@ -202,7 +202,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797008460
+        "last_ts": 1797008760
       }
     }
   },
@@ -296,7 +296,7 @@
       "filters_checked": true,
       "variant": "vix_bond",
       "exc": {
-        "mfe": 0.5168,
+        "mfe": 0.7523,
         "mae": 0.159,
         "armed": {
           "0.5": true,
@@ -308,7 +308,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": null
+        "last_ts": 1797008760
       }
     }
   },
@@ -399,19 +399,19 @@
       "filters_checked": true,
       "variant": "modele_arbres",
       "exc": {
-        "mfe": 0.5435,
+        "mfe": 1.3152,
         "mae": 0.0,
         "armed": {
           "0.5": true,
-          "0.8": false,
-          "1.0": false
+          "0.8": true,
+          "1.0": true
         },
         "be": {
           "0.5": false,
           "0.8": false,
           "1.0": false
         },
-        "last_ts": null
+        "last_ts": 1797008760
       }
     }
   },
@@ -502,7 +502,7 @@
       "filters_checked": true,
       "variant": "modele_arbres",
       "exc": {
-        "mfe": 0.0978,
+        "mfe": 0.2174,
         "mae": 0.0,
         "armed": {
           "0.5": false,
@@ -605,7 +605,22 @@
         "vix_bond"
       ],
       "filters_checked": true,
-      "variant": "vix_bond"
+      "variant": "vix_bond",
+      "exc": {
+        "mfe": 0.0847,
+        "mae": 0.0,
+        "armed": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "be": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "last_ts": null
+      }
     }
   },
   {
@@ -689,6 +704,108 @@
       "filters": [
         "filtre_contexte",
         "sans_etirement_or",
+        "modele_arbres",
+        "bot_en_ombre"
+      ],
+      "filters_checked": true,
+      "variant": "modele_arbres",
+      "exc": {
+        "mfe": 0.0,
+        "mae": 0.3187,
+        "armed": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "be": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "last_ts": null
+      }
+    }
+  },
+  {
+    "id": "885e34dc04",
+    "asset": "gold",
+    "asset_label": "Or (XAU/USD)",
+    "direction": "long",
+    "entry": 3738.7,
+    "take_profit": 3752.3,
+    "stop_loss": 3729.6,
+    "risk_reward": 1.49,
+    "confidence": "fort",
+    "score": 5.75,
+    "criteria": [
+      "adx",
+      "level",
+      "rsi",
+      "trend_15m",
+      "trend_1h",
+      "vwap"
+    ],
+    "rationale": "Achat : tendance forte (ADX), niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 22.64 (0.61 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 82%.",
+    "news_context": "actualité à surveiller (score 3) : Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes | Chicago Fed’s Goolsbee backs rate hikes, warns inflation is overheating",
+    "created_at": "2026-12-11T17:16:17Z",
+    "expires_at": "2026-12-11T18:16:17Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 22.639128,
+    "source": "shadow",
+    "horizon": "1h",
+    "horizon_minutes": 60,
+    "meta": {
+      "tick": 0.1,
+      "details": {
+        "trend_5m": "EMA20 3732.36 / EMA50 3733.09 (5 min)",
+        "trend_15m": "EMA20 3733.46 / EMA50 3729.34",
+        "trend_1h": "prix vs EMA20 1 h 3730.17",
+        "adx": "ADX15 21.3 (+DI 25.7 / -DI 20.4)",
+        "vwap": "VWAP jour 3720.35",
+        "rsi": "RSI14 5 min 56.1",
+        "macd": "histogramme MACD 2.0596",
+        "level": "support 3736.70 / résistance 3756.40",
+        "volume": "z-score volume -1.50",
+        "pdhl": "veille : haut 3858.00 / bas 3685.40",
+        "activity": "activité de l'heure 0.79× la moyenne",
+        "corr": "DXY +0.01 % sur 1 h, taux 10 ans +0.2 % sur 1 h"
+      },
+      "support": 3736.699951171875,
+      "resistance": 3756.39990234375,
+      "atr_5m": 7.559124024168379,
+      "atr_ratio": 1.213303136182284,
+      "hourly_range_pct": 0.6055,
+      "adx_15m": 21.294579972568446,
+      "sigma_5m": 0.0013722747948124237,
+      "p_resolution": 0.8233333333333334,
+      "p_tp_neutral": 0.33366666666666667,
+      "activity_ratio": 0.786,
+      "base_minutes": 5,
+      "ctx": {
+        "adx": 21.29,
+        "rsi_dir": 56.09,
+        "vwap_ext": 0.8105,
+        "ema_ext": 0.2799,
+        "atr_ratio": 1.213,
+        "activity": 0.786,
+        "range_pct": 0.6055,
+        "cost_r": 0.0822,
+        "us_open_min": 166.3,
+        "weekday": 4
+      },
+      "price_time": "2026-12-11T17:10:00Z",
+      "ctx_avoid": [
+        "force de tendance (ADX 15 min) : bas (< 27)",
+        "écart au VWAP dans le sens du trade (en range) : bas (< 0,85)"
+      ],
+      "model_r": -0.0303,
+      "filters": [
+        "filtre_contexte",
         "modele_arbres",
         "bot_en_ombre"
       ],
