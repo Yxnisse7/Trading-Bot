@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:06:35.306552+01:00",
+  "updated_at": "2026-12-11T15:11:39.220424+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2193,18 +2193,18 @@
       "avg_pnl_pct": -0.0554
     },
     "shadow": {
-      "n": 2341,
+      "n": 2342,
       "tp": 645,
-      "sl": 1271,
+      "sl": 1272,
       "expired": 425,
-      "win_rate": 0.3366388308977035,
+      "win_rate": 0.3364632237871675,
       "neutral_win_rate": 0.3641,
-      "edge": -0.0275,
-      "pnl_pct": -105.9186,
-      "avg_pnl_pct": -0.0452
+      "edge": -0.0276,
+      "pnl_pct": -106.3356,
+      "avg_pnl_pct": -0.0454
     },
     "open": 0,
-    "open_shadow": 1
+    "open_shadow": 0
   },
   "by_source": {
     "bot": {
@@ -2241,15 +2241,15 @@
       "avg_pnl_pct": 0.0
     },
     "shadow": {
-      "n": 2341,
+      "n": 2342,
       "tp": 645,
-      "sl": 1271,
+      "sl": 1272,
       "expired": 425,
-      "win_rate": 0.3366388308977035,
+      "win_rate": 0.3364632237871675,
       "neutral_win_rate": 0.3641,
-      "edge": -0.0275,
-      "pnl_pct": -105.9186,
-      "avg_pnl_pct": -0.0452
+      "edge": -0.0276,
+      "pnl_pct": -106.3356,
+      "avg_pnl_pct": -0.0454
     }
   },
   "by_horizon": {
@@ -2507,15 +2507,15 @@
         "avg_pnl_pct": 0.0
       },
       "shadow": {
-        "n": 194,
+        "n": 195,
         "tp": 60,
-        "sl": 98,
+        "sl": 99,
         "expired": 36,
-        "win_rate": 0.379746835443038,
-        "neutral_win_rate": 0.4192,
-        "edge": -0.0395,
-        "pnl_pct": -7.3416,
-        "avg_pnl_pct": -0.0378
+        "win_rate": 0.37735849056603776,
+        "neutral_win_rate": 0.4191,
+        "edge": -0.0417,
+        "pnl_pct": -7.7586,
+        "avg_pnl_pct": -0.0398
       },
       "open": 0,
       "session_utc": [
@@ -2581,15 +2581,15 @@
       "label": "Tendance 5 min",
       "weight": 1.0,
       "stats": {
-        "n": 2320,
+        "n": 2321,
         "tp": 652,
-        "sl": 1266,
+        "sl": 1267,
         "expired": 402,
-        "win_rate": 0.33993743482794575,
-        "neutral_win_rate": 0.3612,
-        "edge": -0.0213,
-        "pnl_pct": -99.625,
-        "avg_pnl_pct": -0.0429
+        "win_rate": 0.3397602918186555,
+        "neutral_win_rate": 0.3613,
+        "edge": -0.0215,
+        "pnl_pct": -100.042,
+        "avg_pnl_pct": -0.0431
       },
       "by_source": {
         "bot": {
@@ -2626,18 +2626,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2132,
+          "n": 2133,
           "tp": 598,
-          "sl": 1168,
+          "sl": 1169,
           "expired": 366,
-          "win_rate": 0.33861834654586637,
+          "win_rate": 0.33842671194114315,
           "neutral_win_rate": 0.3609,
-          "edge": -0.0223,
-          "pnl_pct": -90.1892,
-          "avg_pnl_pct": -0.0423
+          "edge": -0.0225,
+          "pnl_pct": -90.6062,
+          "avg_pnl_pct": -0.0425
         }
       },
       "last_trades": [
+        {
+          "id": "ec5865a277",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 77.51,
+          "take_profit": 77.07,
+          "stop_loss": 77.81,
+          "risk_reward": 1.47,
+          "confidence": "fort",
+          "score": 6.75,
+          "criteria": [
+            "adx",
+            "macd",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.417,
+          "pnl_gross_pct": -0.387,
+          "duration_minutes": 11,
+          "close_price": 77.81,
+          "created_at": "2026-12-11T13:46:16Z",
+          "closed_at": "2026-12-11T13:58:00Z",
+          "created_local": "11/12 14:46",
+          "expires_at": "2026-12-11T14:46:16Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.74 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 79%.",
+          "news_context": "actualité à surveiller (score 3) : Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage) | Planet Labs Stock Plunges. It’s the Latest Victim of the Risk-Off Market.",
+          "manual_exit": null
+        },
         {
           "id": "0fdfb09f34",
           "asset": "gold",
@@ -2874,40 +2909,6 @@
           "expires_at": "2026-12-11T12:01:55Z",
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 24.34 (0.65 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 50%.",
           "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 1) : Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
-          "manual_exit": null
-        },
-        {
-          "id": "15fe5c3e2b",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 78.89,
-          "take_profit": 78.5,
-          "stop_loss": 79.15,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.4644,
-          "pnl_gross_pct": 0.4944,
-          "duration_minutes": 8,
-          "close_price": 78.5,
-          "created_at": "2026-12-11T07:46:05Z",
-          "closed_at": "2026-12-11T07:55:00Z",
-          "created_local": "11/12 08:46",
-          "expires_at": "2026-12-11T08:46:05Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.65 (0.83 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 36%.",
-          "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 2) : If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even | Asian chip stocks tumble as fresh AI fears deepen technology selloff",
           "manual_exit": null
         }
       ]
@@ -2917,15 +2918,15 @@
       "label": "Tendance 15 min",
       "weight": 1.0,
       "stats": {
-        "n": 2547,
+        "n": 2548,
         "tp": 703,
-        "sl": 1380,
+        "sl": 1381,
         "expired": 464,
-        "win_rate": 0.3374939990398464,
+        "win_rate": 0.3373320537428023,
         "neutral_win_rate": 0.3644,
-        "edge": -0.0269,
-        "pnl_pct": -117.2307,
-        "avg_pnl_pct": -0.046
+        "edge": -0.0271,
+        "pnl_pct": -117.6477,
+        "avg_pnl_pct": -0.0462
       },
       "by_source": {
         "bot": {
@@ -2962,18 +2963,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2341,
+          "n": 2342,
           "tp": 645,
-          "sl": 1271,
+          "sl": 1272,
           "expired": 425,
-          "win_rate": 0.3366388308977035,
+          "win_rate": 0.3364632237871675,
           "neutral_win_rate": 0.3641,
-          "edge": -0.0275,
-          "pnl_pct": -105.9186,
-          "avg_pnl_pct": -0.0452
+          "edge": -0.0276,
+          "pnl_pct": -106.3356,
+          "avg_pnl_pct": -0.0454
         }
       },
       "last_trades": [
+        {
+          "id": "ec5865a277",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 77.51,
+          "take_profit": 77.07,
+          "stop_loss": 77.81,
+          "risk_reward": 1.47,
+          "confidence": "fort",
+          "score": 6.75,
+          "criteria": [
+            "adx",
+            "macd",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.417,
+          "pnl_gross_pct": -0.387,
+          "duration_minutes": 11,
+          "close_price": 77.81,
+          "created_at": "2026-12-11T13:46:16Z",
+          "closed_at": "2026-12-11T13:58:00Z",
+          "created_local": "11/12 14:46",
+          "expires_at": "2026-12-11T14:46:16Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.74 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 79%.",
+          "news_context": "actualité à surveiller (score 3) : Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage) | Planet Labs Stock Plunges. It’s the Latest Victim of the Risk-Off Market.",
+          "manual_exit": null
+        },
         {
           "id": "0fdfb09f34",
           "asset": "gold",
@@ -3210,40 +3246,6 @@
           "expires_at": "2026-12-11T12:01:55Z",
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 24.34 (0.65 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 50%.",
           "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 1) : Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
-          "manual_exit": null
-        },
-        {
-          "id": "15fe5c3e2b",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 78.89,
-          "take_profit": 78.5,
-          "stop_loss": 79.15,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.4644,
-          "pnl_gross_pct": 0.4944,
-          "duration_minutes": 8,
-          "close_price": 78.5,
-          "created_at": "2026-12-11T07:46:05Z",
-          "closed_at": "2026-12-11T07:55:00Z",
-          "created_local": "11/12 08:46",
-          "expires_at": "2026-12-11T08:46:05Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.65 (0.83 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 36%.",
-          "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 2) : If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even | Asian chip stocks tumble as fresh AI fears deepen technology selloff",
           "manual_exit": null
         }
       ]
@@ -3253,15 +3255,15 @@
       "label": "Tendance 1 h",
       "weight": 1.0,
       "stats": {
-        "n": 2521,
+        "n": 2522,
         "tp": 695,
-        "sl": 1368,
+        "sl": 1369,
         "expired": 458,
-        "win_rate": 0.33688802714493454,
+        "win_rate": 0.3367248062015504,
         "neutral_win_rate": 0.3643,
-        "edge": -0.0274,
-        "pnl_pct": -115.4105,
-        "avg_pnl_pct": -0.0458
+        "edge": -0.0276,
+        "pnl_pct": -115.8275,
+        "avg_pnl_pct": -0.0459
       },
       "by_source": {
         "bot": {
@@ -3298,18 +3300,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2315,
+          "n": 2316,
           "tp": 637,
-          "sl": 1259,
+          "sl": 1260,
           "expired": 419,
-          "win_rate": 0.3359704641350211,
-          "neutral_win_rate": 0.3639,
-          "edge": -0.0279,
-          "pnl_pct": -104.0984,
-          "avg_pnl_pct": -0.045
+          "win_rate": 0.33579335793357934,
+          "neutral_win_rate": 0.364,
+          "edge": -0.0282,
+          "pnl_pct": -104.5154,
+          "avg_pnl_pct": -0.0451
         }
       },
       "last_trades": [
+        {
+          "id": "ec5865a277",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 77.51,
+          "take_profit": 77.07,
+          "stop_loss": 77.81,
+          "risk_reward": 1.47,
+          "confidence": "fort",
+          "score": 6.75,
+          "criteria": [
+            "adx",
+            "macd",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.417,
+          "pnl_gross_pct": -0.387,
+          "duration_minutes": 11,
+          "close_price": 77.81,
+          "created_at": "2026-12-11T13:46:16Z",
+          "closed_at": "2026-12-11T13:58:00Z",
+          "created_local": "11/12 14:46",
+          "expires_at": "2026-12-11T14:46:16Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.74 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 79%.",
+          "news_context": "actualité à surveiller (score 3) : Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage) | Planet Labs Stock Plunges. It’s the Latest Victim of the Risk-Off Market.",
+          "manual_exit": null
+        },
         {
           "id": "0fdfb09f34",
           "asset": "gold",
@@ -3546,40 +3583,6 @@
           "expires_at": "2026-12-11T12:01:55Z",
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 24.34 (0.65 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 50%.",
           "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 1) : Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
-          "manual_exit": null
-        },
-        {
-          "id": "15fe5c3e2b",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 78.89,
-          "take_profit": 78.5,
-          "stop_loss": 79.15,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.4644,
-          "pnl_gross_pct": 0.4944,
-          "duration_minutes": 8,
-          "close_price": 78.5,
-          "created_at": "2026-12-11T07:46:05Z",
-          "closed_at": "2026-12-11T07:55:00Z",
-          "created_local": "11/12 08:46",
-          "expires_at": "2026-12-11T08:46:05Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.65 (0.83 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 36%.",
-          "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 2) : If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even | Asian chip stocks tumble as fresh AI fears deepen technology selloff",
           "manual_exit": null
         }
       ]
@@ -3589,15 +3592,15 @@
       "label": "Force de tendance (ADX)",
       "weight": 1.0,
       "stats": {
-        "n": 2547,
+        "n": 2548,
         "tp": 703,
-        "sl": 1380,
+        "sl": 1381,
         "expired": 464,
-        "win_rate": 0.3374939990398464,
+        "win_rate": 0.3373320537428023,
         "neutral_win_rate": 0.3644,
-        "edge": -0.0269,
-        "pnl_pct": -117.2307,
-        "avg_pnl_pct": -0.046
+        "edge": -0.0271,
+        "pnl_pct": -117.6477,
+        "avg_pnl_pct": -0.0462
       },
       "by_source": {
         "bot": {
@@ -3634,18 +3637,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2341,
+          "n": 2342,
           "tp": 645,
-          "sl": 1271,
+          "sl": 1272,
           "expired": 425,
-          "win_rate": 0.3366388308977035,
+          "win_rate": 0.3364632237871675,
           "neutral_win_rate": 0.3641,
-          "edge": -0.0275,
-          "pnl_pct": -105.9186,
-          "avg_pnl_pct": -0.0452
+          "edge": -0.0276,
+          "pnl_pct": -106.3356,
+          "avg_pnl_pct": -0.0454
         }
       },
       "last_trades": [
+        {
+          "id": "ec5865a277",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 77.51,
+          "take_profit": 77.07,
+          "stop_loss": 77.81,
+          "risk_reward": 1.47,
+          "confidence": "fort",
+          "score": 6.75,
+          "criteria": [
+            "adx",
+            "macd",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.417,
+          "pnl_gross_pct": -0.387,
+          "duration_minutes": 11,
+          "close_price": 77.81,
+          "created_at": "2026-12-11T13:46:16Z",
+          "closed_at": "2026-12-11T13:58:00Z",
+          "created_local": "11/12 14:46",
+          "expires_at": "2026-12-11T14:46:16Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.74 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 79%.",
+          "news_context": "actualité à surveiller (score 3) : Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage) | Planet Labs Stock Plunges. It’s the Latest Victim of the Risk-Off Market.",
+          "manual_exit": null
+        },
         {
           "id": "0fdfb09f34",
           "asset": "gold",
@@ -3883,40 +3921,6 @@
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 24.34 (0.65 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 50%.",
           "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 1) : Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
           "manual_exit": null
-        },
-        {
-          "id": "15fe5c3e2b",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 78.89,
-          "take_profit": 78.5,
-          "stop_loss": 79.15,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.4644,
-          "pnl_gross_pct": 0.4944,
-          "duration_minutes": 8,
-          "close_price": 78.5,
-          "created_at": "2026-12-11T07:46:05Z",
-          "closed_at": "2026-12-11T07:55:00Z",
-          "created_local": "11/12 08:46",
-          "expires_at": "2026-12-11T08:46:05Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.65 (0.83 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 36%.",
-          "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 2) : If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even | Asian chip stocks tumble as fresh AI fears deepen technology selloff",
-          "manual_exit": null
         }
       ]
     },
@@ -3925,15 +3929,15 @@
       "label": "VWAP",
       "weight": 0.75,
       "stats": {
-        "n": 2489,
+        "n": 2490,
         "tp": 690,
-        "sl": 1349,
+        "sl": 1350,
         "expired": 450,
-        "win_rate": 0.33840117704757233,
-        "neutral_win_rate": 0.3633,
-        "edge": -0.0249,
-        "pnl_pct": -108.2845,
-        "avg_pnl_pct": -0.0435
+        "win_rate": 0.3382352941176471,
+        "neutral_win_rate": 0.3634,
+        "edge": -0.0252,
+        "pnl_pct": -108.7015,
+        "avg_pnl_pct": -0.0437
       },
       "by_source": {
         "bot": {
@@ -3970,18 +3974,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2285,
+          "n": 2286,
           "tp": 632,
-          "sl": 1242,
+          "sl": 1243,
           "expired": 411,
-          "win_rate": 0.33724653148345785,
+          "win_rate": 0.3370666666666667,
           "neutral_win_rate": 0.363,
-          "edge": -0.0258,
-          "pnl_pct": -97.5888,
-          "avg_pnl_pct": -0.0427
+          "edge": -0.0259,
+          "pnl_pct": -98.0058,
+          "avg_pnl_pct": -0.0429
         }
       },
       "last_trades": [
+        {
+          "id": "ec5865a277",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 77.51,
+          "take_profit": 77.07,
+          "stop_loss": 77.81,
+          "risk_reward": 1.47,
+          "confidence": "fort",
+          "score": 6.75,
+          "criteria": [
+            "adx",
+            "macd",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.417,
+          "pnl_gross_pct": -0.387,
+          "duration_minutes": 11,
+          "close_price": 77.81,
+          "created_at": "2026-12-11T13:46:16Z",
+          "closed_at": "2026-12-11T13:58:00Z",
+          "created_local": "11/12 14:46",
+          "expires_at": "2026-12-11T14:46:16Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.74 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 79%.",
+          "news_context": "actualité à surveiller (score 3) : Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage) | Planet Labs Stock Plunges. It’s the Latest Victim of the Risk-Off Market.",
+          "manual_exit": null
+        },
         {
           "id": "0fdfb09f34",
           "asset": "gold",
@@ -4219,40 +4258,6 @@
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 24.34 (0.65 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 50%.",
           "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 1) : Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
           "manual_exit": null
-        },
-        {
-          "id": "15fe5c3e2b",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 78.89,
-          "take_profit": 78.5,
-          "stop_loss": 79.15,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.4644,
-          "pnl_gross_pct": 0.4944,
-          "duration_minutes": 8,
-          "close_price": 78.5,
-          "created_at": "2026-12-11T07:46:05Z",
-          "closed_at": "2026-12-11T07:55:00Z",
-          "created_local": "11/12 08:46",
-          "expires_at": "2026-12-11T08:46:05Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.65 (0.83 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 36%.",
-          "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 2) : If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even | Asian chip stocks tumble as fresh AI fears deepen technology selloff",
-          "manual_exit": null
         }
       ]
     },
@@ -4261,15 +4266,15 @@
       "label": "RSI",
       "weight": 1.0,
       "stats": {
-        "n": 2001,
+        "n": 2002,
         "tp": 572,
-        "sl": 1083,
+        "sl": 1084,
         "expired": 346,
-        "win_rate": 0.345619335347432,
+        "win_rate": 0.34541062801932365,
         "neutral_win_rate": 0.3619,
-        "edge": -0.0163,
-        "pnl_pct": -77.846,
-        "avg_pnl_pct": -0.0389
+        "edge": -0.0165,
+        "pnl_pct": -78.263,
+        "avg_pnl_pct": -0.0391
       },
       "by_source": {
         "bot": {
@@ -4306,18 +4311,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 1823,
+          "n": 1824,
           "tp": 519,
-          "sl": 993,
+          "sl": 994,
           "expired": 311,
-          "win_rate": 0.34325396825396826,
+          "win_rate": 0.34302709847984136,
           "neutral_win_rate": 0.3614,
-          "edge": -0.0181,
-          "pnl_pct": -70.4905,
-          "avg_pnl_pct": -0.0387
+          "edge": -0.0184,
+          "pnl_pct": -70.9075,
+          "avg_pnl_pct": -0.0389
         }
       },
       "last_trades": [
+        {
+          "id": "ec5865a277",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 77.51,
+          "take_profit": 77.07,
+          "stop_loss": 77.81,
+          "risk_reward": 1.47,
+          "confidence": "fort",
+          "score": 6.75,
+          "criteria": [
+            "adx",
+            "macd",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.417,
+          "pnl_gross_pct": -0.387,
+          "duration_minutes": 11,
+          "close_price": 77.81,
+          "created_at": "2026-12-11T13:46:16Z",
+          "closed_at": "2026-12-11T13:58:00Z",
+          "created_local": "11/12 14:46",
+          "expires_at": "2026-12-11T14:46:16Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.74 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 79%.",
+          "news_context": "actualité à surveiller (score 3) : Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage) | Planet Labs Stock Plunges. It’s the Latest Victim of the Risk-Off Market.",
+          "manual_exit": null
+        },
         {
           "id": "0fdfb09f34",
           "asset": "gold",
@@ -4555,41 +4595,6 @@
           "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.65 (0.83 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 36%.",
           "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 2) : If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even | Asian chip stocks tumble as fresh AI fears deepen technology selloff",
           "manual_exit": null
-        },
-        {
-          "id": "0239068184",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 47002.0,
-          "take_profit": 46822.0,
-          "stop_loss": 47152.0,
-          "risk_reward": 1.2,
-          "confidence": "fort",
-          "score": 6.5,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "volume",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -0.3791,
-          "pnl_gross_pct": -0.3191,
-          "duration_minutes": 0,
-          "close_price": 47152.0,
-          "created_at": "2026-12-11T02:26:12Z",
-          "closed_at": "2026-12-11T02:27:00Z",
-          "created_local": "11/12 03:26",
-          "expires_at": "2026-12-11T03:26:12Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 510.8 (1.09 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 1 h ≈ 93%.",
-          "news_context": "prudence post-CPI US (données nov. 2026) : critères renforcés · actualité à surveiller (score 1) : Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-          "manual_exit": null
         }
       ]
     },
@@ -4598,15 +4603,15 @@
       "label": "MACD",
       "weight": 1.0,
       "stats": {
-        "n": 673,
+        "n": 674,
         "tp": 170,
-        "sl": 375,
+        "sl": 376,
         "expired": 128,
-        "win_rate": 0.3119266055045872,
-        "neutral_win_rate": 0.3667,
-        "edge": -0.0548,
-        "pnl_pct": -22.2168,
-        "avg_pnl_pct": -0.033
+        "win_rate": 0.31135531135531136,
+        "neutral_win_rate": 0.3668,
+        "edge": -0.0554,
+        "pnl_pct": -22.6338,
+        "avg_pnl_pct": -0.0336
       },
       "by_source": {
         "bot": {
@@ -4643,18 +4648,53 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 613,
+          "n": 614,
           "tp": 156,
-          "sl": 342,
+          "sl": 343,
           "expired": 115,
-          "win_rate": 0.3132530120481928,
+          "win_rate": 0.312625250501002,
           "neutral_win_rate": 0.3662,
-          "edge": -0.0529,
-          "pnl_pct": -18.8863,
-          "avg_pnl_pct": -0.0308
+          "edge": -0.0536,
+          "pnl_pct": -19.3033,
+          "avg_pnl_pct": -0.0314
         }
       },
       "last_trades": [
+        {
+          "id": "ec5865a277",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 77.51,
+          "take_profit": 77.07,
+          "stop_loss": 77.81,
+          "risk_reward": 1.47,
+          "confidence": "fort",
+          "score": 6.75,
+          "criteria": [
+            "adx",
+            "macd",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.417,
+          "pnl_gross_pct": -0.387,
+          "duration_minutes": 11,
+          "close_price": 77.81,
+          "created_at": "2026-12-11T13:46:16Z",
+          "closed_at": "2026-12-11T13:58:00Z",
+          "created_local": "11/12 14:46",
+          "expires_at": "2026-12-11T14:46:16Z",
+          "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.74 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 79%.",
+          "news_context": "actualité à surveiller (score 3) : Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage) | Planet Labs Stock Plunges. It’s the Latest Victim of the Risk-Off Market.",
+          "manual_exit": null
+        },
         {
           "id": "8b57c77a73",
           "asset": "oil",
@@ -4894,41 +4934,6 @@
           "expires_at": "2026-12-08T12:11:21Z",
           "rationale": "Achat : tendance forte (ADX), MACD en expansion, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.62 (0.75 %), TP = 50 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 72%.",
           "news_context": "actualité à surveiller (score 1) : Stock market today: Dow, S&P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms",
-          "manual_exit": null
-        },
-        {
-          "id": "d9e4ee7bfd",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 46692.0,
-          "take_profit": 46395.0,
-          "stop_loss": 46939.0,
-          "risk_reward": 1.2,
-          "confidence": "fort",
-          "score": 6.58,
-          "criteria": [
-            "adx",
-            "macd",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -0.589,
-          "pnl_gross_pct": -0.529,
-          "duration_minutes": 4,
-          "close_price": 46939.0,
-          "created_at": "2026-12-08T03:16:02Z",
-          "closed_at": "2026-12-08T03:21:00Z",
-          "created_local": "08/12 04:16",
-          "expires_at": "2026-12-08T04:16:02Z",
-          "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 661.5 (1.42 %), TP = 45 % du range, SL = 37 % du range, probabilité de résolution sous 1 h ≈ 78%.",
-          "news_context": "actualité à surveiller (score 2) : U.S. State Department payment system hacked, shut down: NBC",
           "manual_exit": null
         }
       ]
@@ -5629,43 +5634,7 @@
       ]
     }
   ],
-  "open_signals": [
-    {
-      "id": "ec5865a277",
-      "asset": "oil",
-      "asset_label": "Pétrole WTI (CL)",
-      "direction": "short",
-      "horizon": "1h",
-      "entry": 77.51,
-      "take_profit": 77.07,
-      "stop_loss": 77.81,
-      "risk_reward": 1.47,
-      "confidence": "fort",
-      "score": 6.75,
-      "criteria": [
-        "adx",
-        "macd",
-        "rsi",
-        "trend_15m",
-        "trend_1h",
-        "trend_5m",
-        "vwap"
-      ],
-      "source": "shadow",
-      "status": "open",
-      "pnl_pct": null,
-      "pnl_gross_pct": null,
-      "duration_minutes": null,
-      "close_price": null,
-      "created_at": "2026-12-11T13:46:16Z",
-      "closed_at": null,
-      "created_local": "11/12 14:46",
-      "expires_at": "2026-12-11T14:46:16Z",
-      "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.74 (0.95 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 79%.",
-      "news_context": "actualité à surveiller (score 3) : Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage) | Planet Labs Stock Plunges. It’s the Latest Victim of the Risk-Off Market.",
-      "manual_exit": null
-    }
-  ],
+  "open_signals": [],
   "recent_trades": [
     {
       "id": "87611f8cff",
@@ -7282,10 +7251,10 @@
       "bitcoin, macd : -0,29 R contre -0,05 R en global sur 93 trades éq. → poids ×0,94 sur cet actif",
       "bitcoin, level : +0,48 R contre -0,03 R en global sur 31 trades éq. → poids ×1,36 sur cet actif",
       "bitcoin, pdhl : -0,22 R contre +0,11 R en global sur 58 trades éq. → poids ×0,85 sur cet actif",
-      "ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,18 R contre -0,01 R en global sur 260 trades éq. → poids ×0,90 sur cet actif",
+      "ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,18 R contre -0,01 R en global sur 260 trades éq. → poids ×0,91 sur cet actif",
       "ethereum, vwap : -0,20 R contre -0,01 R en global sur 163 trades éq. → poids ×0,95 sur cet actif",
       "ethereum, rsi : -0,21 R contre +0,00 R en global sur 202 trades éq. → poids ×0,85 sur cet actif",
-      "ethereum, macd : -0,29 R contre -0,05 R en global sur 92 trades éq. → poids ×0,93 sur cet actif",
+      "ethereum, macd : -0,29 R contre -0,05 R en global sur 92 trades éq. → poids ×0,94 sur cet actif",
       "ethereum, level : -0,44 R contre -0,03 R en global sur 44 trades éq. → poids ×0,69 sur cet actif",
       "ethereum, pdhl : -0,37 R contre +0,11 R en global sur 53 trades éq. → poids ×0,51 sur cet actif",
       "nasdaq, pdhl : +0,56 R contre +0,11 R en global sur 101 trades éq. → poids ×1,31 sur cet actif",
@@ -7301,10 +7270,10 @@
       12,
       19
     ],
-    "sample": 3617,
+    "sample": 3618,
     "sample_by_source": {
       "bot": 206,
-      "shadow": 2341,
+      "shadow": 2342,
       "manual": 1,
       "backtest": 1069
     },
@@ -7331,7 +7300,7 @@
         "adx": 1.0,
         "vwap": 0.75,
         "rsi": 1.0,
-        "macd": 0.942,
+        "macd": 0.945,
         "level": 1.361,
         "volume": 0.75,
         "orb": 1.0,
@@ -7339,13 +7308,13 @@
         "corr": 0.5
       },
       "ethereum": {
-        "trend_5m": 0.904,
-        "trend_15m": 0.904,
-        "trend_1h": 0.904,
-        "adx": 0.904,
+        "trend_5m": 0.905,
+        "trend_15m": 0.905,
+        "trend_1h": 0.905,
+        "adx": 0.905,
         "vwap": 0.71,
-        "rsi": 0.849,
-        "macd": 0.933,
+        "rsi": 0.85,
+        "macd": 0.936,
         "level": 0.688,
         "volume": 0.75,
         "orb": 1.0,
@@ -7431,9 +7400,9 @@
           "trend_1h",
           "adx"
         ],
-        "n": 3616,
-        "n_eff": 3161.0,
-        "mean_r": -0.0143,
+        "n": 3617,
+        "n_eff": 3162.0,
+        "mean_r": -0.0147,
         "margin_r": 0.0446,
         "multiplier": 1.0
       },
@@ -7441,19 +7410,19 @@
         "members": [
           "vwap"
         ],
-        "n": 3280,
-        "n_eff": 2920.6,
-        "mean_r": -0.01,
-        "margin_r": 0.0468,
+        "n": 3281,
+        "n_eff": 2921.6,
+        "mean_r": -0.0103,
+        "margin_r": 0.0467,
         "multiplier": 1.0
       },
       "rsi": {
         "members": [
           "rsi"
         ],
-        "n": 2870,
-        "n_eff": 2495.3,
-        "mean_r": 0.004,
+        "n": 2871,
+        "n_eff": 2496.3,
+        "mean_r": 0.0036,
         "margin_r": 0.0509,
         "multiplier": 1.0
       },
@@ -7461,10 +7430,10 @@
         "members": [
           "macd"
         ],
-        "n": 1042,
-        "n_eff": 890.4,
-        "mean_r": -0.0476,
-        "margin_r": 0.0829,
+        "n": 1043,
+        "n_eff": 891.4,
+        "mean_r": -0.0487,
+        "margin_r": 0.0828,
         "multiplier": 1.0
       },
       "level": {
@@ -7525,8 +7494,8 @@
         "margin_r": 0.1729
       },
       "fantômes": {
-        "n": 2341,
-        "mean_r": -0.0092,
+        "n": 2342,
+        "mean_r": -0.0097,
         "margin_r": 0.0528
       },
       "backtest": {
@@ -7610,9 +7579,9 @@
       },
       "essai_oil": {
         "label": "nouvel actif : Pétrole WTI (CL)",
-        "n": 194,
-        "mean_net_r": -0.1046,
-        "lower_r": -0.34,
+        "n": 195,
+        "mean_net_r": -0.1096,
+        "lower_r": -0.3441,
         "promoted": false,
         "missing": 0
       },
@@ -7631,9 +7600,9 @@
     },
     "variants_z": 2.75,
     "promoted_variants": [],
-    "updated_at": "2026-12-11T12:36:19.936909+00:00",
+    "updated_at": "2026-12-11T14:11:25.941260+00:00",
     "context": {
-      "n": 3385,
+      "n": 3386,
       "features": {
         "adx": {
           "label": "force de tendance (ADX 15 min)",
@@ -7652,10 +7621,10 @@
               "label": "milieu (27 à 37)",
               "lo": 27.3,
               "hi": 37.0,
-              "n": 1130,
-              "n_eff": 996.6,
-              "mean_r": -0.0148,
-              "margin_r": 0.1016,
+              "n": 1131,
+              "n_eff": 997.6,
+              "mean_r": -0.0158,
+              "margin_r": 0.1015,
               "avoid": false
             },
             {
@@ -7677,9 +7646,9 @@
               "label": "bas (< 59)",
               "lo": -1000000000.0,
               "hi": 58.86,
-              "n": 1127,
-              "n_eff": 1008.2,
-              "mean_r": -0.0655,
+              "n": 1128,
+              "n_eff": 1009.2,
+              "mean_r": -0.0665,
               "margin_r": 0.0936,
               "avoid": false
             },
@@ -7719,9 +7688,9 @@
               "avoid": true
             },
             {
-              "label": "milieu (0,85 à 1,49)",
+              "label": "milieu (0,85 à 1,48)",
               "lo": 0.8535,
-              "hi": 1.486,
+              "hi": 1.4849,
               "n": 1043,
               "n_eff": 923.8,
               "mean_r": -0.0621,
@@ -7729,13 +7698,13 @@
               "avoid": false
             },
             {
-              "label": "haut (≥ 1,49)",
-              "lo": 1.486,
+              "label": "haut (≥ 1,48)",
+              "lo": 1.4849,
               "hi": 1000000000.0,
-              "n": 1043,
-              "n_eff": 930.8,
-              "mean_r": 0.1399,
-              "margin_r": 0.114,
+              "n": 1044,
+              "n_eff": 931.8,
+              "mean_r": 0.1387,
+              "margin_r": 0.1139,
               "avoid": false
             }
           ]
@@ -7757,10 +7726,10 @@
               "label": "milieu (0,24 à 0,53)",
               "lo": 0.2374,
               "hi": 0.5307,
-              "n": 1128,
-              "n_eff": 992.2,
-              "mean_r": -0.0428,
-              "margin_r": 0.1034,
+              "n": 1129,
+              "n_eff": 993.2,
+              "mean_r": -0.0438,
+              "margin_r": 0.1033,
               "avoid": false
             },
             {
@@ -7792,10 +7761,10 @@
               "label": "milieu (1,06 à 1,43)",
               "lo": 1.061,
               "hi": 1.427,
-              "n": 1127,
-              "n_eff": 983.0,
-              "mean_r": 0.0318,
-              "margin_r": 0.1027,
+              "n": 1128,
+              "n_eff": 984.0,
+              "mean_r": 0.0307,
+              "margin_r": 0.1026,
               "avoid": false
             },
             {
@@ -7837,10 +7806,10 @@
               "label": "haut (≥ 1,29)",
               "lo": 1.287,
               "hi": 1000000000.0,
-              "n": 977,
-              "n_eff": 799.9,
-              "mean_r": 0.1707,
-              "margin_r": 0.1284,
+              "n": 978,
+              "n_eff": 800.9,
+              "mean_r": 0.1692,
+              "margin_r": 0.1283,
               "avoid": false
             }
           ]
@@ -7861,21 +7830,21 @@
             {
               "label": "milieu (0,44 à 0,82)",
               "lo": 0.4436,
-              "hi": 0.8211,
-              "n": 1128,
-              "n_eff": 1011.7,
-              "mean_r": 0.0074,
+              "hi": 0.8219,
+              "n": 1129,
+              "n_eff": 1012.3,
+              "mean_r": 0.008,
               "margin_r": 0.0994,
               "avoid": false
             },
             {
               "label": "haut (≥ 0,82)",
-              "lo": 0.8211,
+              "lo": 0.8219,
               "hi": 1000000000.0,
               "n": 1129,
-              "n_eff": 986.9,
-              "mean_r": -0.1125,
-              "margin_r": 0.0973,
+              "n_eff": 987.2,
+              "mean_r": -0.1142,
+              "margin_r": 0.0972,
               "avoid": true
             }
           ]
@@ -7897,10 +7866,10 @@
               "label": "milieu (0,07 à 0,12)",
               "lo": 0.0716,
               "hi": 0.1209,
-              "n": 1131,
-              "n_eff": 1000.9,
-              "mean_r": 0.1031,
-              "margin_r": 0.0982,
+              "n": 1132,
+              "n_eff": 1001.9,
+              "mean_r": 0.1019,
+              "margin_r": 0.0981,
               "avoid": false
             },
             {
@@ -7922,9 +7891,9 @@
               "label": "plus de 30 min avant l'ouverture US",
               "lo": -1000000000.0,
               "hi": -30.0,
-              "n": 1350,
-              "n_eff": 1206.8,
-              "mean_r": -0.1325,
+              "n": 1351,
+              "n_eff": 1207.8,
+              "mean_r": -0.1333,
               "margin_r": 0.081,
               "avoid": true
             },
@@ -7997,10 +7966,10 @@
               "label": "vendredi",
               "lo": 4,
               "hi": 5,
-              "n": 634,
-              "n_eff": 547.7,
-              "mean_r": 0.2382,
-              "margin_r": 0.1443,
+              "n": 635,
+              "n_eff": 548.7,
+              "mean_r": 0.2358,
+              "margin_r": 0.1442,
               "avoid": false
             },
             {
@@ -8053,10 +8022,10 @@
         },
         {
           "feature": "range_pct",
-          "lo": 0.8211,
+          "lo": 0.8219,
           "hi": 1000000000.0,
           "label": "taille du range (%) : haut (≥ 0,82)",
-          "mean_r": -0.1125,
+          "mean_r": -0.1142,
           "n": 1129
         },
         {
@@ -8072,8 +8041,8 @@
           "lo": -1000000000.0,
           "hi": -30.0,
           "label": "minutes depuis l'ouverture américaine : plus de 30 min avant l'ouverture US",
-          "mean_r": -0.1325,
-          "n": 1350
+          "mean_r": -0.1333,
+          "n": 1351
         },
         {
           "feature": "weekday",
@@ -8095,30 +8064,30 @@
     },
     "exits": {
       "réels et en ombre": {
-        "n": 2317,
-        "current_net_r": -0.1033,
+        "n": 2318,
+        "current_net_r": -0.1037,
         "mfe_median": 0.84,
         "sl_reached": {
           "0.5": 509,
           "0.8": 299,
           "1.0": 209
         },
-        "n_sl": 1268,
+        "n_sl": 1269,
         "rules": {
           "0.5": {
-            "net_r": -0.0813,
-            "diff_r": 0.022,
-            "margin_r": 0.033,
+            "net_r": -0.0817,
+            "diff_r": 0.0219,
+            "margin_r": 0.0329,
             "better": false
           },
           "0.8": {
-            "net_r": -0.0997,
+            "net_r": -0.1002,
             "diff_r": 0.0035,
             "margin_r": 0.0265,
             "better": false
           },
           "1.0": {
-            "net_r": -0.1023,
+            "net_r": -0.1027,
             "diff_r": 0.001,
             "margin_r": 0.0228,
             "better": false
@@ -8235,10 +8204,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-11T14:06:28Z",
+    "last_scan": "2026-12-11T14:11:24Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-11T11:32:03Z",
-    "last_track": "2026-12-11T14:06:28Z",
+    "last_track": "2026-12-11T14:11:24Z",
     "last_summary_day": "2026-12-11",
     "pc_down": 1794622543
   },
@@ -22522,7 +22491,7 @@
           "r_bot": -1.0143
         }
       ],
-      "checked_hour": "2026-12-11T13:00:00Z",
+      "checked_hour": "2026-12-11T14:00:00Z",
       "n": 43,
       "mean_r": 0.2079,
       "live": false
@@ -23423,7 +23392,7 @@
         }
       ],
       "live": false,
-      "checked_hour": "2026-12-11T13:00:00Z",
+      "checked_hour": "2026-12-11T14:00:00Z",
       "n": 59,
       "mean_r": -0.1769
     },
@@ -24076,7 +24045,7 @@
         }
       ],
       "live": false,
-      "checked_hour": "2026-12-11T13:00:00Z",
+      "checked_hour": "2026-12-11T14:00:00Z",
       "n": 42,
       "mean_r": 0.1908,
       "levels": {
@@ -24087,393 +24056,393 @@
         "points": [
           [
             1796913300,
-            26989.9034,
-            26484.7518
+            26990.4948,
+            26484.167
           ],
           [
             1796913600,
-            27018.5602,
-            26456.4121
+            27019.0903,
+            26455.888
           ],
           [
             1796913900,
-            27015.4699,
-            26459.4683
+            27015.691,
+            26459.2497
           ],
           [
             1796914200,
-            27035.297,
-            26439.8606
+            27035.5011,
+            26439.6587
           ],
           [
             1796914500,
-            27013.0723,
-            26461.8394
+            27012.8735,
+            26462.0359
           ],
           [
             1796914800,
-            27005.8055,
-            26469.0257
+            27005.6328,
+            26469.1965
           ],
           [
             1796915100,
-            26996.4235,
-            26478.3039
+            26996.654,
+            26478.076
           ],
           [
             1796915400,
-            26998.553,
-            26476.1979
+            26998.6245,
+            26476.1272
           ],
           [
             1796915700,
-            26984.4609,
-            26490.1341
+            26984.3088,
+            26490.2846
           ],
           [
             1796916000,
-            27022.1905,
-            26452.822
+            27022.0222,
+            26452.9885
           ],
           [
             1796916300,
-            27043.4023,
-            26431.8449
+            27043.4724,
+            26431.7757
           ],
           [
             1796916600,
-            27046.9952,
-            26428.2918
+            27046.9428,
+            26428.3436
           ],
           [
             1796916900,
-            27045.9645,
-            26429.3111
+            27046.073,
+            26429.2038
           ],
           [
             1796917200,
-            27055.5124,
-            26419.8689
+            27055.528,
+            26419.8534
           ],
           [
             1796917500,
-            27069.7756,
-            26405.7635
+            27069.7643,
+            26405.7746
           ],
           [
             1796917800,
-            27070.6155,
-            26404.9329
+            27070.799,
+            26404.7514
           ],
           [
             1796918100,
-            27070.6161,
-            26404.9323
+            27070.4687,
+            26405.078
           ],
           [
             1796918400,
-            27073.5351,
-            26402.0456
+            27073.4497,
+            26402.13
           ],
           [
             1796918700,
-            27096.7172,
-            26379.12
+            27097.1237,
+            26378.718
           ],
           [
             1796919000,
-            27092.0521,
-            26383.7335
+            27092.077,
+            26383.7088
           ],
           [
             1796919300,
-            27083.3628,
-            26392.3267
+            27083.2064,
+            26392.4814
           ],
           [
             1796919600,
-            27090.8718,
-            26384.9008
+            27090.7003,
+            26385.0704
           ],
           [
             1796919900,
-            27078.3617,
-            26397.2724
+            27078.4563,
+            26397.1789
           ],
           [
             1796920200,
-            27075.6416,
-            26399.9624
+            27075.557,
+            26400.0461
           ],
           [
             1796920500,
-            27092.0598,
-            26383.7259
+            27092.1415,
+            26383.6451
           ],
           [
             1796920800,
-            27088.9192,
-            26386.8318
+            27088.4627,
+            26387.2832
           ],
           [
             1796921100,
-            27097.3921,
-            26378.4526
+            27097.6305,
+            26378.2168
           ],
           [
             1796921400,
-            27088.8801,
-            26386.8704
+            27088.9377,
+            26386.8135
           ],
           [
             1796921700,
-            27101.688,
-            26374.2042
+            27101.7131,
+            26374.1794
           ],
           [
             1796922000,
-            27082.3481,
-            26393.3301
+            27082.4631,
+            26393.2164
           ],
           [
             1796922300,
-            27108.1048,
-            26367.8584
+            27108.1658,
+            26367.7981
           ],
           [
             1796922600,
-            27094.333,
-            26381.4779
+            27094.3436,
+            26381.4673
           ],
           [
             1796922900,
-            27098.5543,
-            26377.3033
+            27098.3619,
+            26377.4935
           ],
           [
             1796923200,
-            27114.3316,
-            26361.7005
+            27114.3437,
+            26361.6885
           ],
           [
             1796923500,
-            27098.6421,
-            26377.2164
+            27098.6146,
+            26377.2436
           ],
           [
             1796923800,
-            27091.8763,
-            26383.9073
+            27093.1119,
+            26382.6854
           ],
           [
             1796924100,
-            27091.699,
-            26384.0826
+            27091.8228,
+            26383.9603
           ],
           [
             1796924400,
-            27121.4176,
-            26354.6929
+            27121.2846,
+            26354.8244
           ],
           [
             1796924700,
-            27141.2692,
-            26335.061
+            27141.0412,
+            26335.2865
           ],
           [
             1796925000,
-            27144.6979,
-            26331.6703
+            27144.5578,
+            26331.8088
           ],
           [
             1796925300,
-            27152.2149,
-            26324.2364
+            27152.1909,
+            26324.2602
           ],
           [
             1796925600,
-            27156.5075,
-            26319.9913
+            27156.7741,
+            26319.7276
           ],
           [
             1796925900,
-            27169.1381,
-            26307.5005
+            27168.9533,
+            26307.6832
           ],
           [
             1796926200,
-            27173.8473,
-            26302.8434
+            27173.9396,
+            26302.7521
           ],
           [
             1796926500,
-            27170.6205,
-            26306.0345
+            27170.5929,
+            26306.0618
           ],
           [
             1796926800,
-            27176.7097,
-            26300.0127
+            27176.3534,
+            26300.365
           ],
           [
             1796927100,
-            27164.4009,
-            26312.1853
+            27164.3534,
+            26312.2323
           ],
           [
             1796927400,
-            27165.2174,
-            26311.3778
+            27165.0497,
+            26311.5436
           ],
           [
             1796927700,
-            27145.2504,
-            26331.1239
+            27145.3563,
+            26331.0192
           ],
           [
             1796928000,
-            27153.0926,
-            26323.3684
+            27152.985,
+            26323.4748
           ],
           [
             1796928300,
-            27180.0386,
-            26296.7206
+            27180.1079,
+            26296.652
           ],
           [
             1796928600,
-            27192.3457,
-            26284.5497
+            27192.5641,
+            26284.3337
           ],
           [
             1796928900,
-            27187.1893,
-            26289.649
+            27187.0308,
+            26289.8058
           ],
           [
             1796929200,
-            27183.8423,
-            26292.959
+            27183.6694,
+            26293.13
           ],
           [
             1796929500,
-            27190.1784,
-            26286.693
+            27189.8585,
+            26287.0094
           ],
           [
             1796929800,
-            27190.2088,
-            26286.6629
+            27190.2998,
+            26286.5729
           ],
           [
             1796930100,
-            27182.0415,
-            26294.7398
+            27181.9763,
+            26294.8044
           ],
           [
             1796930400,
-            27183.34,
-            26293.4557
+            27183.4099,
+            26293.3866
           ],
           [
             1796930700,
-            27189.6217,
-            26287.2435
+            27189.7242,
+            26287.1422
           ],
           [
             1796931000,
-            27192.2075,
-            26284.6864
+            27192.0316,
+            26284.8603
           ],
           [
             1796931300,
-            27193.3029,
-            26283.6031
+            27193.2979,
+            26283.608
           ],
           [
             1796931600,
-            27209.8094,
-            26267.2792
+            27209.6897,
+            26267.3976
           ],
           [
             1796931900,
-            27197.8665,
-            26279.09
+            27197.856,
+            26279.1003
           ],
           [
             1796932200,
-            27204.1413,
-            26272.8846
+            27204.2112,
+            26272.8155
           ],
           [
             1796932500,
-            27220.3959,
-            26256.8099
+            27220.7114,
+            26256.4978
           ],
           [
             1796932800,
-            27225.5412,
-            26251.7216
+            27225.7212,
+            26251.5435
           ],
           [
             1796933100,
-            27249.3155,
-            26228.2103
+            27249.2863,
+            26228.2391
           ],
           [
             1796933400,
-            27243.8675,
-            26233.598
+            27243.7873,
+            26233.6774
           ],
           [
             1796933700,
-            27232.8359,
-            26244.5075
+            27232.8867,
+            26244.4573
           ],
           [
             1796934000,
-            27226.8446,
-            26250.4325
+            27226.8157,
+            26250.4611
           ],
           [
             1796934300,
-            27245.616,
-            26231.8688
+            27245.3227,
+            26232.1589
           ],
           [
             1796934600,
-            27245.8894,
-            26231.5985
+            27245.9399,
+            26231.5485
           ],
           [
             1796934900,
-            27250.6426,
-            26226.8979
+            27250.536,
+            26227.0033
           ],
           [
             1796935200,
-            27232.1443,
-            26245.1914
+            27232.1757,
+            26245.1605
           ],
           [
             1796935500,
-            27243.1577,
-            26234.2999
+            27243.0131,
+            26234.443
           ],
           [
             1796935800,
-            27215.8211,
-            26261.334
+            27215.7979,
+            26261.357
           ],
           [
             1796936100,
-            27240.7965,
-            26236.635
+            27241.0053,
+            26236.4285
           ],
           [
             1796936400,
-            27250.9184,
-            26226.6251
+            27250.7144,
+            26226.8269
           ]
         ]
       }
@@ -25365,7 +25334,7 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-12-11T13:30:00Z",
+      "checked_hour": "2026-12-11T14:00:00Z",
       "n": 45,
       "mean_r": 0.1995,
       "levels": {
@@ -26716,15 +26685,15 @@
         }
       ],
       "live": false,
-      "checked_hour": "2026-12-11T13:00:00Z",
+      "checked_hour": "2026-12-11T14:00:00Z",
       "n": 33,
       "mean_r": -0.3707,
       "levels": {
         "kind": "window",
         "from": 1796943600,
         "to": 1796976000,
-        "entry": 3704.699951171875,
-        "stop": 3667.653
+        "entry": 3704.89990234375,
+        "stop": 3667.8509
       }
     },
     "cassure_williams:bitcoin": {
