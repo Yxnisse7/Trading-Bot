@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 13/12/2026 à 18:56 (Europe/Paris)._
+_Mis à jour le 13/12/2026 à 19:01 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 13/12/2026 à 18:56 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **35%** — hasard attendu 37%, avantage **-2%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-11.47 %** (brut -7.04 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2369** clôturés, 1 ouverts, taux de réussite 34% (hasard attendu 36%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2370** clôturés, 0 ouverts, taux de réussite 34% (hasard attendu 36%)
 
 ## Statistiques
 
@@ -114,24 +114,24 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2369 | 650 | 1281 | 438 | 34% | -0.045 % |
+| adx | 2370 | 650 | 1282 | 438 | 34% | -0.045 % |
 | corr | 259 | 69 | 147 | 43 | 32% | -0.033 % |
-| level | 244 | 68 | 114 | 62 | 37% | -0.044 % |
+| level | 245 | 68 | 115 | 62 | 37% | -0.045 % |
 | macd | 622 | 156 | 348 | 118 | 31% | -0.034 % |
 | orb | 147 | 44 | 69 | 34 | 39% | +0.029 % |
 | pdhl | 274 | 83 | 137 | 54 | 38% | +0.031 % |
 | rsi | 1849 | 524 | 1001 | 324 | 34% | -0.038 % |
-| trend_15m | 2369 | 650 | 1281 | 438 | 34% | -0.045 % |
-| trend_1h | 2343 | 642 | 1269 | 432 | 34% | -0.044 % |
+| trend_15m | 2370 | 650 | 1282 | 438 | 34% | -0.045 % |
+| trend_1h | 2344 | 642 | 1270 | 432 | 34% | -0.045 % |
 | trend_5m | 2149 | 602 | 1174 | 373 | 34% | -0.042 % |
 | volume | 70 | 16 | 47 | 7 | 25% | -0.145 % |
-| vwap | 2313 | 637 | 1252 | 424 | 34% | -0.042 % |
+| vwap | 2314 | 637 | 1253 | 424 | 34% | -0.042 % |
 
 ### Fantômes par actif
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| bitcoin | 199 | 59 | 98 | 42 | 38% | -0.087 % |
+| bitcoin | 200 | 59 | 99 | 42 | 37% | -0.088 % |
 | ethereum | 157 | 38 | 94 | 25 | 29% | -0.229 % |
 | euro | 90 | 34 | 49 | 7 | 41% | -0.013 % |
 | gold | 776 | 232 | 337 | 207 | 41% | -0.013 % |
@@ -195,8 +195,8 @@ Tranches horaires évitées (UTC) : [9, 10, 12, 19]
 
 Corrections par actif :
 
-- bitcoin : {'macd': 0.905, 'level': 1.261, 'pdhl': 0.852}
-- ethereum : {'trend_5m': 0.9, 'trend_15m': 0.9, 'trend_1h': 0.9, 'adx': 0.9, 'vwap': 0.707, 'rsi': 0.842, 'macd': 0.944, 'level': 0.611, 'pdhl': 0.508}
+- bitcoin : {'macd': 0.905, 'level': 1.16, 'pdhl': 0.852}
+- ethereum : {'trend_5m': 0.901, 'trend_15m': 0.901, 'trend_1h': 0.901, 'adx': 0.901, 'vwap': 0.707, 'rsi': 0.842, 'macd': 0.944, 'level': 0.618, 'pdhl': 0.508}
 - nasdaq : {'pdhl': 1.315}
 
 | Variante testée en fantôme | Trades | Gain net moyen | Statut |
@@ -207,7 +207,7 @@ Corrections par actif :
 | entrées dans l'heure avant l'ouverture américaine | 34 | +0.25 R | en test |
 | reprise juste après un stop | 33 | -0.06 R | en test |
 | nouvel actif : S&P 500 (ES) | 82 | -0.02 R | en test |
-| nouvel actif : Bitcoin (BTC/USD) | 177 | -0.26 R | en test |
+| nouvel actif : Bitcoin (BTC/USD) | 178 | -0.26 R | en test |
 | nouvel actif : Ethereum (ETH/USD) | 151 | -0.39 R | en test |
 | horizon ~3 h sur Or (XAU/USD) | 90 | -0.01 R | en test |
 | nouvel actif : Pétrole WTI (CL) | 195 | -0.11 R | en test |
@@ -221,13 +221,13 @@ Notes :
 - tranche 12h UTC : -0,38 R sur 78 trades éq. → évitée
 - tranche 19h UTC : -0,27 R sur 100 trades éq. → évitée
 - bitcoin, macd : -0,30 R contre -0,05 R en global sur 95 trades éq. → poids ×0,91 sur cet actif
-- bitcoin, level : +0,46 R contre -0,00 R en global sur 33 trades éq. → poids ×1,26 sur cet actif
+- bitcoin, level : +0,42 R contre -0,01 R en global sur 34 trades éq. → poids ×1,16 sur cet actif
 - bitcoin, pdhl : -0,22 R contre +0,11 R en global sur 58 trades éq. → poids ×0,85 sur cet actif
 - ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,18 R contre -0,01 R en global sur 260 trades éq. → poids ×0,90 sur cet actif
 - ethereum, vwap : -0,20 R contre -0,01 R en global sur 163 trades éq. → poids ×0,94 sur cet actif
 - ethereum, rsi : -0,21 R contre +0,01 R en global sur 202 trades éq. → poids ×0,84 sur cet actif
 - ethereum, macd : -0,29 R contre -0,05 R en global sur 92 trades éq. → poids ×0,94 sur cet actif
-- ethereum, level : -0,44 R contre -0,00 R en global sur 44 trades éq. → poids ×0,61 sur cet actif
+- ethereum, level : -0,44 R contre -0,01 R en global sur 44 trades éq. → poids ×0,62 sur cet actif
 - ethereum, pdhl : -0,37 R contre +0,11 R en global sur 53 trades éq. → poids ×0,51 sur cet actif
 - nasdaq, pdhl : +0,56 R contre +0,11 R en global sur 101 trades éq. → poids ×1,31 sur cet actif
 - variante « indices le matin européen » en test : 181 trades, -0,53 R net, pas meilleure que les signaux réels
