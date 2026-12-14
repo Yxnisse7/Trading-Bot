@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:51:23.921902+01:00",
+  "updated_at": "2026-12-14T17:56:21.430924+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2204,7 +2204,7 @@
       "avg_pnl_pct": -0.0453
     },
     "open": 0,
-    "open_shadow": 7
+    "open_shadow": 8
   },
   "by_source": {
     "bot": {
@@ -5668,6 +5668,41 @@
   ],
   "open_signals": [
     {
+      "id": "c4e0bb915f",
+      "asset": "nasdaq",
+      "asset_label": "Nasdaq 100 (NQ)",
+      "direction": "long",
+      "horizon": "24h",
+      "entry": 26587.5,
+      "take_profit": 26990.25,
+      "stop_loss": 26453.25,
+      "risk_reward": 3.0,
+      "confidence": "fort",
+      "score": 7.05,
+      "criteria": [
+        "adx",
+        "pdhl",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-14T16:56:06Z",
+      "closed_at": null,
+      "created_local": "14/12 17:56",
+      "expires_at": "2026-12-15T16:56:06Z",
+      "rationale": "Achat : tendance forte (ADX), cassure des extrêmes de la veille, RSI en momentum, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 269.34 (1.01 %), TP = 40 % du range, SL = 33 % du range, probabilité de résolution sous 3 h ≈ 95%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+      "news_context": "actualité à surveiller (score 3) : Is a Stock Market Crash Coming in 2027? Here's What History Says. | Markets Await Wholesale Inflation Report",
+      "manual_exit": null
+    },
+    {
       "id": "be93f504c6",
       "asset": "gold",
       "asset_label": "Or (XAU/USD)",
@@ -8480,10 +8515,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-14T16:51:06Z",
+    "last_scan": "2026-12-14T16:56:06Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-13T23:06:12Z",
-    "last_track": "2026-12-14T16:51:06Z",
+    "last_track": "2026-12-14T16:56:06Z",
     "last_summary_day": "2026-12-13",
     "pc_down": 1794622543
   },
