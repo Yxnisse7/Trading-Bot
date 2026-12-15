@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 15/12/2026 à 09:36 (Europe/Paris)._
+_Mis à jour le 15/12/2026 à 09:41 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 15/12/2026 à 09:36 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **35%** — hasard attendu 37%, avantage **-2%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-11.47 %** (brut -7.04 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2433** clôturés, 1 ouverts, taux de réussite 34% (hasard attendu 37%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2434** clôturés, 0 ouverts, taux de réussite 34% (hasard attendu 37%)
 
 ## Statistiques
 
@@ -114,18 +114,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2433 | 673 | 1314 | 446 | 34% | -0.045 % |
+| adx | 2434 | 674 | 1314 | 446 | 34% | -0.045 % |
 | corr | 263 | 71 | 148 | 44 | 32% | -0.031 % |
 | level | 253 | 69 | 121 | 63 | 36% | -0.048 % |
 | macd | 633 | 160 | 354 | 119 | 31% | -0.034 % |
 | orb | 151 | 46 | 69 | 36 | 40% | +0.035 % |
 | pdhl | 282 | 86 | 142 | 54 | 38% | +0.028 % |
 | rsi | 1907 | 545 | 1030 | 332 | 35% | -0.038 % |
-| trend_15m | 2433 | 673 | 1314 | 446 | 34% | -0.045 % |
-| trend_1h | 2407 | 665 | 1302 | 440 | 34% | -0.045 % |
+| trend_15m | 2434 | 674 | 1314 | 446 | 34% | -0.045 % |
+| trend_1h | 2408 | 666 | 1302 | 440 | 34% | -0.045 % |
 | trend_5m | 2210 | 624 | 1205 | 381 | 34% | -0.042 % |
 | volume | 73 | 16 | 50 | 7 | 24% | -0.163 % |
-| vwap | 2376 | 660 | 1284 | 432 | 34% | -0.043 % |
+| vwap | 2377 | 661 | 1284 | 432 | 34% | -0.043 % |
 
 ### Fantômes par actif
 
@@ -134,7 +134,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | bitcoin | 213 | 64 | 105 | 44 | 38% | -0.084 % |
 | ethereum | 168 | 42 | 100 | 26 | 30% | -0.221 % |
 | euro | 98 | 38 | 52 | 8 | 42% | -0.011 % |
-| gold | 798 | 242 | 346 | 210 | 41% | -0.011 % |
+| gold | 799 | 243 | 346 | 210 | 41% | -0.011 % |
 | nasdaq | 801 | 180 | 519 | 102 | 26% | -0.043 % |
 | oil | 197 | 60 | 100 | 37 | 38% | -0.042 % |
 | sp500 | 158 | 47 | 92 | 19 | 34% | -0.017 % |
@@ -196,7 +196,7 @@ Tranches horaires évitées (UTC) : [9, 10, 12, 19]
 Corrections par actif :
 
 - bitcoin : {'macd': 0.988, 'level': 1.169}
-- ethereum : {'trend_5m': 0.887, 'trend_15m': 0.887, 'trend_1h': 0.887, 'adx': 0.887, 'vwap': 0.726, 'rsi': 0.834, 'macd': 0.887, 'level': 0.576, 'pdhl': 0.632}
+- ethereum : {'trend_5m': 0.886, 'trend_15m': 0.886, 'trend_1h': 0.886, 'adx': 0.886, 'vwap': 0.725, 'rsi': 0.834, 'macd': 0.887, 'level': 0.576, 'pdhl': 0.632}
 - nasdaq : {'pdhl': 1.244}
 - sp500 : {'pdhl': 0.97}
 
@@ -204,7 +204,7 @@ Corrections par actif :
 |---|---:|---:|---|
 | indices le matin européen | 181 | -0.53 R | en test |
 | horizon ~3 h | 399 | -0.28 R | en test |
-| confiance moyenne | 99 | -0.10 R | en test |
+| confiance moyenne | 100 | -0.09 R | en test |
 | entrées dans l'heure avant l'ouverture américaine | 34 | +0.25 R | en test |
 | reprise juste après un stop | 33 | -0.06 R | en test |
 | nouvel actif : S&P 500 (ES) | 84 | -0.04 R | en test |
@@ -233,7 +233,7 @@ Notes :
 - sp500, pdhl : -0,24 R contre +0,11 R en global sur 38 trades éq. → poids ×0,97 sur cet actif
 - variante « indices le matin européen » en test : 181 trades, -0,53 R net, pas meilleure que les signaux réels
 - variante « horizon ~3 h » en test : 399 trades, -0,28 R net, pas meilleure que les signaux réels
-- variante « confiance moyenne » en test : 99 trades, -0,10 R net, encore 1 trades avant décision
+- variante « confiance moyenne » en test : 100 trades, -0,09 R net, pas meilleure que les signaux réels
 - variante « entrées dans l'heure avant l'ouverture américaine » en test : 34 trades, +0,25 R net, encore 66 trades avant décision
 - variante « reprise juste après un stop » en test : 33 trades, -0,06 R net, encore 67 trades avant décision
 
