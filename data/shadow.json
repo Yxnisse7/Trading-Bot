@@ -1,105 +1,5 @@
 [
   {
-    "id": "0378e13d25",
-    "asset": "gold",
-    "asset_label": "Or (XAU/USD)",
-    "direction": "short",
-    "entry": 3642.3,
-    "take_profit": 3633.7,
-    "stop_loss": 3649.0,
-    "risk_reward": 1.28,
-    "confidence": "fort",
-    "score": 5.8,
-    "criteria": [
-      "adx",
-      "rsi",
-      "trend_15m",
-      "trend_1h",
-      "trend_5m",
-      "vwap"
-    ],
-    "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 16.83 (0.46 %), TP = 51 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 91%.",
-    "news_context": "actualité à surveiller (score 2) : Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-    "created_at": "2026-12-16T17:41:41Z",
-    "expires_at": "2026-12-16T18:41:41Z",
-    "status": "open",
-    "closed_at": null,
-    "close_price": null,
-    "pnl_pct": null,
-    "pnl_gross_pct": null,
-    "duration_minutes": null,
-    "hourly_range": 16.833252,
-    "source": "shadow",
-    "horizon": "1h",
-    "horizon_minutes": 60,
-    "meta": {
-      "tick": 0.1,
-      "details": {
-        "trend_5m": "EMA20 3643.83 / EMA50 3650.64 (5 min)",
-        "trend_15m": "EMA20 3652.10 / EMA50 3669.63",
-        "trend_1h": "prix vs EMA20 1 h 3679.54",
-        "adx": "ADX15 35.8 (+DI 12.3 / -DI 22.7)",
-        "vwap": "VWAP jour 3673.12",
-        "rsi": "RSI14 5 min 44.9",
-        "macd": "histogramme MACD 0.8490",
-        "level": "support 3632.70 / résistance 3669.50",
-        "volume": "z-score volume -1.21",
-        "pdhl": "veille : haut 3748.20 / bas 3677.10",
-        "activity": "activité de l'heure 0.87× la moyenne",
-        "corr": "DXY +0.01 % sur 1 h, taux 10 ans +0.6 % sur 1 h"
-      },
-      "support": 3632.699951171875,
-      "resistance": 3669.5,
-      "atr_5m": 4.602739072659505,
-      "atr_ratio": 0.9563377170914861,
-      "hourly_range_pct": 0.4622,
-      "adx_15m": 35.827642445464804,
-      "sigma_5m": 0.001157454761608959,
-      "p_resolution": 0.9136666666666666,
-      "p_tp_neutral": 0.4076666666666667,
-      "activity_ratio": 0.873,
-      "base_minutes": 5,
-      "ctx": {
-        "adx": 35.83,
-        "rsi_dir": 55.09,
-        "vwap_ext": 1.831,
-        "ema_ext": 0.0908,
-        "atr_ratio": 0.956,
-        "activity": 0.873,
-        "range_pct": 0.4622,
-        "cost_r": 0.1087,
-        "us_open_min": 191.7,
-        "weekday": 2
-      },
-      "price_time": "2026-12-16T17:35:00Z",
-      "ctx_avoid": [
-        "volatilité du moment / moyenne 24 h : bas (< 1,06)"
-      ],
-      "model_r": 0.0162,
-      "filters": [
-        "filtre_contexte",
-        "bot_en_ombre"
-      ],
-      "filters_checked": true,
-      "variant": "bot_en_ombre",
-      "exc": {
-        "mfe": 0.0299,
-        "mae": 0.0896,
-        "armed": {
-          "0.5": false,
-          "0.8": false,
-          "1.0": false
-        },
-        "be": {
-          "0.5": false,
-          "0.8": false,
-          "1.0": false
-        },
-        "last_ts": null
-      }
-    }
-  },
-  {
     "id": "e1572cad2d",
     "asset": "gold",
     "asset_label": "Or (XAU/USD)",
@@ -173,7 +73,7 @@
       "variant": "horizon_3h_gold",
       "exc": {
         "mfe": 0.019,
-        "mae": 0.0571,
+        "mae": 0.6857,
         "armed": {
           "0.5": false,
           "0.8": false,
@@ -184,7 +84,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": null
+        "last_ts": 1797443160
       }
     }
   },
@@ -273,7 +173,7 @@
       "variant": "bot_en_ombre",
       "exc": {
         "mfe": 0.0,
-        "mae": 0.0746,
+        "mae": 0.7612,
         "armed": {
           "0.5": false,
           "0.8": false,
@@ -370,7 +270,97 @@
         "bot_en_ombre"
       ],
       "filters_checked": true,
-      "variant": "bot_en_ombre"
+      "variant": "bot_en_ombre",
+      "exc": {
+        "mfe": 0.0,
+        "mae": 0.6308,
+        "armed": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "be": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "last_ts": null
+      }
+    }
+  },
+  {
+    "id": "08bbdc1ebc",
+    "asset": "oil",
+    "asset_label": "Pétrole WTI (CL)",
+    "direction": "long",
+    "entry": 78.59,
+    "take_profit": 78.92,
+    "stop_loss": 78.37,
+    "risk_reward": 1.5,
+    "confidence": "fort",
+    "score": 5.75,
+    "criteria": [
+      "adx",
+      "macd",
+      "trend_15m",
+      "trend_1h",
+      "trend_5m",
+      "vwap"
+    ],
+    "rationale": "Achat : tendance forte (ADX), MACD en expansion, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.56 (0.71 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 71%.",
+    "news_context": "actualité à surveiller (score 1) : Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+    "created_at": "2026-12-16T17:56:03Z",
+    "expires_at": "2026-12-16T18:56:03Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 0.556669,
+    "source": "shadow",
+    "horizon": "1h",
+    "horizon_minutes": 60,
+    "meta": {
+      "tick": 0.01,
+      "details": {
+        "trend_5m": "EMA20 78.14 / EMA50 77.93 (5 min)",
+        "trend_15m": "EMA20 77.93 / EMA50 77.43",
+        "trend_1h": "prix vs EMA20 1 h 77.22",
+        "adx": "ADX15 38.3 (+DI 30.2 / -DI 9.9)",
+        "vwap": "VWAP jour 77.52",
+        "rsi": "RSI14 5 min 74.8",
+        "macd": "histogramme MACD 0.0473",
+        "level": "support 77.63 / résistance -",
+        "volume": "z-score volume -0.14",
+        "pdhl": "veille : haut 78.05 / bas 75.57",
+        "activity": "activité de l'heure 1.15× la moyenne"
+      },
+      "support": 77.62999725341797,
+      "resistance": null,
+      "atr_5m": 0.14822340004361464,
+      "atr_ratio": 1.158715026388017,
+      "hourly_range_pct": 0.7083,
+      "adx_15m": 38.252358224904256,
+      "sigma_5m": 0.00131694872589556,
+      "p_resolution": 0.7146666666666667,
+      "p_tp_neutral": 0.27166666666666667,
+      "activity_ratio": 1.147,
+      "base_minutes": 5,
+      "ctx": {
+        "adx": 38.25,
+        "rsi_dir": 74.76,
+        "vwap_ext": 1.9301,
+        "ema_ext": 0.8105,
+        "atr_ratio": 1.159,
+        "activity": 1.147,
+        "range_pct": 0.7083,
+        "cost_r": 0.1072,
+        "us_open_min": 206.1,
+        "weekday": 2
+      },
+      "price_time": "2026-12-16T17:50:00Z",
+      "variant": "essai_oil"
     }
   }
 ]
