@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 16/12/2026 à 17:31 (Europe/Paris)._
+_Mis à jour le 16/12/2026 à 17:36 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 16/12/2026 à 17:31 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **35%** — hasard attendu 37%, avantage **-2%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-11.72 %** (brut -7.28 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2468** clôturés, 2 ouverts, taux de réussite 34% (hasard attendu 37%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2469** clôturés, 1 ouverts, taux de réussite 34% (hasard attendu 37%)
 
 ## Statistiques
 
@@ -114,24 +114,24 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2468 | 689 | 1333 | 446 | 34% | -0.045 % |
+| adx | 2469 | 690 | 1333 | 446 | 34% | -0.045 % |
 | corr | 265 | 72 | 149 | 44 | 33% | -0.029 % |
 | level | 256 | 70 | 123 | 63 | 36% | -0.050 % |
 | macd | 642 | 164 | 359 | 119 | 31% | -0.033 % |
 | orb | 153 | 48 | 69 | 36 | 41% | +0.039 % |
 | pdhl | 284 | 87 | 143 | 54 | 38% | +0.026 % |
 | rsi | 1934 | 555 | 1047 | 332 | 35% | -0.040 % |
-| trend_15m | 2468 | 689 | 1333 | 446 | 34% | -0.045 % |
-| trend_1h | 2442 | 681 | 1321 | 440 | 34% | -0.045 % |
-| trend_5m | 2243 | 638 | 1224 | 381 | 34% | -0.043 % |
-| volume | 75 | 18 | 50 | 7 | 26% | -0.144 % |
-| vwap | 2409 | 676 | 1301 | 432 | 34% | -0.042 % |
+| trend_15m | 2469 | 690 | 1333 | 446 | 34% | -0.045 % |
+| trend_1h | 2443 | 682 | 1321 | 440 | 34% | -0.045 % |
+| trend_5m | 2244 | 639 | 1224 | 381 | 34% | -0.043 % |
+| volume | 76 | 19 | 50 | 7 | 28% | -0.133 % |
+| vwap | 2410 | 677 | 1301 | 432 | 34% | -0.042 % |
 
 ### Fantômes par actif
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| bitcoin | 220 | 66 | 110 | 44 | 38% | -0.088 % |
+| bitcoin | 221 | 67 | 110 | 44 | 38% | -0.085 % |
 | ethereum | 173 | 43 | 104 | 26 | 29% | -0.223 % |
 | euro | 104 | 42 | 54 | 8 | 44% | -0.010 % |
 | gold | 806 | 249 | 347 | 210 | 42% | -0.009 % |
@@ -196,8 +196,8 @@ Tranches horaires évitées (UTC) : [9, 10, 12, 19]
 Corrections par actif :
 
 - bitcoin : {'macd': 0.984, 'level': 1.254}
-- ethereum : {'trend_5m': 0.87, 'trend_15m': 0.87, 'trend_1h': 0.87, 'adx': 0.87, 'vwap': 0.706, 'rsi': 0.793, 'macd': 0.956, 'level': 0.5, 'pdhl': 0.58}
-- gold : {'trend_5m': 1.011, 'trend_15m': 1.011, 'trend_1h': 1.011, 'adx': 1.011}
+- ethereum : {'trend_5m': 0.869, 'trend_15m': 0.869, 'trend_1h': 0.869, 'adx': 0.869, 'vwap': 0.705, 'rsi': 0.793, 'macd': 0.956, 'level': 0.5, 'pdhl': 0.58}
+- gold : {'trend_5m': 1.01, 'trend_15m': 1.01, 'trend_1h': 1.01, 'adx': 1.01}
 - nasdaq : {'pdhl': 1.243}
 - sp500 : {'pdhl': 0.97}
 
@@ -209,7 +209,7 @@ Corrections par actif :
 | entrées dans l'heure avant l'ouverture américaine | 34 | +0.25 R | en test |
 | reprise juste après un stop | 33 | -0.06 R | en test |
 | nouvel actif : S&P 500 (ES) | 85 | -0.05 R | en test |
-| nouvel actif : Bitcoin (BTC/USD) | 198 | -0.25 R | en test |
+| nouvel actif : Bitcoin (BTC/USD) | 199 | -0.25 R | en test |
 | nouvel actif : Ethereum (ETH/USD) | 167 | -0.38 R | en test |
 | horizon ~3 h sur Or (XAU/USD) | 94 | +0.00 R | en test |
 | nouvel actif : Pétrole WTI (CL) | 202 | -0.12 R | en test |
