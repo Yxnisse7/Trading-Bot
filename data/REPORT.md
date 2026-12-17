@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 17/12/2026 à 16:11 (Europe/Paris)._
+_Mis à jour le 17/12/2026 à 16:16 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 17/12/2026 à 16:11 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **35%** — hasard attendu 37%, avantage **-2%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-11.72 %** (brut -7.28 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2506** clôturés, 10 ouverts, taux de réussite 34% (hasard attendu 37%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2508** clôturés, 9 ouverts, taux de réussite 34% (hasard attendu 37%)
 
 ## Statistiques
 
@@ -114,18 +114,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2506 | 709 | 1347 | 450 | 34% | -0.042 % |
+| adx | 2508 | 710 | 1348 | 450 | 34% | -0.042 % |
 | corr | 273 | 78 | 151 | 44 | 34% | -0.021 % |
 | level | 258 | 72 | 123 | 63 | 37% | -0.045 % |
-| macd | 649 | 167 | 362 | 120 | 32% | -0.031 % |
+| macd | 651 | 168 | 363 | 120 | 32% | -0.031 % |
 | orb | 154 | 49 | 69 | 36 | 42% | +0.041 % |
 | pdhl | 285 | 88 | 143 | 54 | 38% | +0.028 % |
-| rsi | 1967 | 573 | 1058 | 336 | 35% | -0.036 % |
-| trend_15m | 2506 | 709 | 1347 | 450 | 34% | -0.042 % |
-| trend_1h | 2480 | 701 | 1335 | 444 | 34% | -0.042 % |
-| trend_5m | 2278 | 656 | 1237 | 385 | 35% | -0.040 % |
+| rsi | 1968 | 573 | 1059 | 336 | 35% | -0.036 % |
+| trend_15m | 2508 | 710 | 1348 | 450 | 34% | -0.042 % |
+| trend_1h | 2482 | 702 | 1336 | 444 | 34% | -0.042 % |
+| trend_5m | 2280 | 657 | 1238 | 385 | 35% | -0.040 % |
 | volume | 79 | 22 | 50 | 7 | 31% | -0.108 % |
-| vwap | 2447 | 696 | 1315 | 436 | 35% | -0.039 % |
+| vwap | 2449 | 697 | 1316 | 436 | 35% | -0.039 % |
 
 ### Fantômes par actif
 
@@ -136,8 +136,8 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | euro | 107 | 42 | 57 | 8 | 42% | -0.011 % |
 | gold | 816 | 251 | 353 | 212 | 42% | -0.010 % |
 | nasdaq | 806 | 182 | 522 | 102 | 26% | -0.042 % |
-| oil | 207 | 65 | 104 | 38 | 38% | -0.036 % |
-| sp500 | 159 | 47 | 93 | 19 | 34% | -0.018 % |
+| oil | 208 | 65 | 105 | 38 | 38% | -0.038 % |
+| sp500 | 160 | 48 | 93 | 19 | 34% | -0.016 % |
 
 ## Derniers trades
 
@@ -195,8 +195,8 @@ Tranches horaires évitées (UTC) : [9, 10, 12, 19]
 
 Corrections par actif :
 
-- bitcoin : {'macd': 0.954, 'level': 1.307}
-- ethereum : {'trend_5m': 0.942, 'trend_15m': 0.942, 'trend_1h': 0.942, 'adx': 0.942, 'rsi': 0.887, 'macd': 0.978, 'level': 0.618, 'pdhl': 0.571}
+- bitcoin : {'macd': 0.953, 'level': 1.307}
+- ethereum : {'trend_5m': 0.941, 'trend_15m': 0.941, 'trend_1h': 0.941, 'adx': 0.941, 'rsi': 0.888, 'macd': 0.977, 'level': 0.618, 'pdhl': 0.571}
 - nasdaq : {'pdhl': 1.235}
 - sp500 : {'pdhl': 0.961}
 
@@ -207,11 +207,11 @@ Corrections par actif :
 | confiance moyenne | 103 | -0.08 R | en test |
 | entrées dans l'heure avant l'ouverture américaine | 34 | +0.25 R | en test |
 | reprise juste après un stop | 33 | -0.06 R | en test |
-| nouvel actif : S&P 500 (ES) | 85 | -0.05 R | en test |
+| nouvel actif : S&P 500 (ES) | 86 | -0.04 R | en test |
 | nouvel actif : Bitcoin (BTC/USD) | 207 | -0.21 R | en test |
 | nouvel actif : Ethereum (ETH/USD) | 176 | -0.33 R | en test |
 | horizon ~3 h sur Or (XAU/USD) | 96 | +0.01 R | en test |
-| nouvel actif : Pétrole WTI (CL) | 207 | -0.10 R | en test |
+| nouvel actif : Pétrole WTI (CL) | 208 | -0.11 R | en test |
 | nouvel actif : Euro / dollar (6E) | 107 | -0.17 R | en test |
 
 Notes :
@@ -235,7 +235,7 @@ Notes :
 - variante « confiance moyenne » en test : 103 trades, -0,08 R net, pas meilleure que les signaux réels
 - variante « entrées dans l'heure avant l'ouverture américaine » en test : 34 trades, +0,25 R net, encore 66 trades avant décision
 - variante « reprise juste après un stop » en test : 33 trades, -0,06 R net, encore 67 trades avant décision
-- variante « nouvel actif : S&P 500 (ES) » en test : 85 trades, -0,05 R net, encore 15 trades avant décision
+- variante « nouvel actif : S&P 500 (ES) » en test : 86 trades, -0,04 R net, encore 14 trades avant décision
 
 ## Backtests (données historiques 5 min)
 
