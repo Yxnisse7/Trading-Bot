@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:51:42.438779+01:00",
+  "updated_at": "2026-12-17T15:56:27.093027+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2213,7 +2213,7 @@
       "avg_pnl_pct": -0.0423
     },
     "open": 0,
-    "open_shadow": 5
+    "open_shadow": 6
   },
   "by_source": {
     "bot": {
@@ -5663,6 +5663,40 @@
   ],
   "open_signals": [
     {
+      "id": "e0c801a8b5",
+      "asset": "nasdaq",
+      "asset_label": "Nasdaq 100 (NQ)",
+      "direction": "long",
+      "horizon": "24h",
+      "entry": 27228.25,
+      "take_profit": 27663.5,
+      "stop_loss": 27083.0,
+      "risk_reward": 3.0,
+      "confidence": "fort",
+      "score": 5.75,
+      "criteria": [
+        "adx",
+        "macd",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-17T14:56:18Z",
+      "closed_at": null,
+      "created_local": "17/12 15:56",
+      "expires_at": "2026-12-18T14:56:18Z",
+      "rationale": "Achat : tendance forte (ADX), MACD en expansion, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 242.09 (0.89 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 3 h ≈ 54%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+      "news_context": "actualité à surveiller (score 2) : European Central Bank follows Fed with rate hike after surprise UK hold",
+      "manual_exit": null
+    },
+    {
       "id": "8e9b3578ae",
       "asset": "nasdaq",
       "asset_label": "Nasdaq 100 (NQ)",
@@ -8381,10 +8415,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-17T14:51:28Z",
+    "last_scan": "2026-12-17T14:56:18Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-16T23:06:14Z",
-    "last_track": "2026-12-17T14:51:28Z",
+    "last_track": "2026-12-17T14:56:18Z",
     "last_summary_day": "2026-12-16",
     "pc_down": 1794622543
   },
