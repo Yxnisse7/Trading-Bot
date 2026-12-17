@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 17/12/2026 à 14:36 (Europe/Paris)._
+_Mis à jour le 17/12/2026 à 14:41 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 17/12/2026 à 14:36 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **35%** — hasard attendu 37%, avantage **-2%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-11.72 %** (brut -7.28 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2501** clôturés, 4 ouverts, taux de réussite 34% (hasard attendu 37%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2502** clôturés, 3 ouverts, taux de réussite 34% (hasard attendu 37%)
 
 ## Statistiques
 
@@ -114,18 +114,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2501 | 704 | 1347 | 450 | 34% | -0.043 % |
+| adx | 2502 | 705 | 1347 | 450 | 34% | -0.043 % |
 | corr | 271 | 76 | 151 | 44 | 33% | -0.024 % |
 | level | 258 | 72 | 123 | 63 | 37% | -0.045 % |
-| macd | 648 | 166 | 362 | 120 | 31% | -0.032 % |
+| macd | 649 | 167 | 362 | 120 | 32% | -0.031 % |
 | orb | 154 | 49 | 69 | 36 | 42% | +0.041 % |
 | pdhl | 285 | 88 | 143 | 54 | 38% | +0.028 % |
-| rsi | 1962 | 568 | 1058 | 336 | 35% | -0.037 % |
-| trend_15m | 2501 | 704 | 1347 | 450 | 34% | -0.043 % |
-| trend_1h | 2475 | 696 | 1335 | 444 | 34% | -0.043 % |
-| trend_5m | 2273 | 651 | 1237 | 385 | 34% | -0.041 % |
+| rsi | 1963 | 569 | 1058 | 336 | 35% | -0.037 % |
+| trend_15m | 2502 | 705 | 1347 | 450 | 34% | -0.043 % |
+| trend_1h | 2476 | 697 | 1335 | 444 | 34% | -0.043 % |
+| trend_5m | 2274 | 652 | 1237 | 385 | 35% | -0.041 % |
 | volume | 78 | 21 | 50 | 7 | 30% | -0.114 % |
-| vwap | 2442 | 691 | 1315 | 436 | 34% | -0.040 % |
+| vwap | 2443 | 692 | 1315 | 436 | 34% | -0.040 % |
 
 ### Fantômes par actif
 
@@ -136,7 +136,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | euro | 107 | 42 | 57 | 8 | 42% | -0.011 % |
 | gold | 816 | 251 | 353 | 212 | 42% | -0.010 % |
 | nasdaq | 805 | 181 | 522 | 102 | 26% | -0.043 % |
-| oil | 205 | 63 | 104 | 38 | 38% | -0.041 % |
+| oil | 206 | 64 | 104 | 38 | 38% | -0.038 % |
 | sp500 | 159 | 47 | 93 | 19 | 34% | -0.018 % |
 
 ## Derniers trades
@@ -195,8 +195,8 @@ Tranches horaires évitées (UTC) : [9, 10, 12, 19]
 
 Corrections par actif :
 
-- bitcoin : {'macd': 0.958, 'level': 1.307}
-- ethereum : {'trend_5m': 0.922, 'trend_15m': 0.922, 'trend_1h': 0.922, 'adx': 0.922, 'rsi': 0.861, 'macd': 0.983, 'level': 0.618, 'pdhl': 0.571}
+- bitcoin : {'macd': 0.954, 'level': 1.307}
+- ethereum : {'trend_5m': 0.921, 'trend_15m': 0.921, 'trend_1h': 0.921, 'adx': 0.921, 'rsi': 0.86, 'macd': 0.978, 'level': 0.618, 'pdhl': 0.571}
 - nasdaq : {'pdhl': 1.235}
 - sp500 : {'pdhl': 0.961}
 
@@ -211,7 +211,7 @@ Corrections par actif :
 | nouvel actif : Bitcoin (BTC/USD) | 207 | -0.21 R | en test |
 | nouvel actif : Ethereum (ETH/USD) | 174 | -0.34 R | en test |
 | horizon ~3 h sur Or (XAU/USD) | 96 | +0.01 R | en test |
-| nouvel actif : Pétrole WTI (CL) | 205 | -0.12 R | en test |
+| nouvel actif : Pétrole WTI (CL) | 206 | -0.11 R | en test |
 | nouvel actif : Euro / dollar (6E) | 107 | -0.17 R | en test |
 
 Notes :
@@ -221,7 +221,7 @@ Notes :
 - tranche 10h UTC : -0,25 R sur 120 trades éq. → évitée
 - tranche 12h UTC : -0,36 R sur 79 trades éq. → évitée
 - tranche 19h UTC : -0,29 R sur 98 trades éq. → évitée
-- bitcoin, macd : -0,27 R contre -0,05 R en global sur 101 trades éq. → poids ×0,96 sur cet actif
+- bitcoin, macd : -0,27 R contre -0,05 R en global sur 101 trades éq. → poids ×0,95 sur cet actif
 - bitcoin, level : +0,45 R contre -0,00 R en global sur 40 trades éq. → poids ×1,31 sur cet actif
 - ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,17 R contre -0,01 R en global sur 289 trades éq. → poids ×0,92 sur cet actif
 - ethereum, rsi : -0,19 R contre +0,01 R en global sur 232 trades éq. → poids ×0,86 sur cet actif
