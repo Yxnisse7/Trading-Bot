@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:56:26.598415+01:00",
+  "updated_at": "2026-12-17T02:02:06.001876+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2213,7 +2213,7 @@
       "avg_pnl_pct": -0.0458
     },
     "open": 0,
-    "open_shadow": 0
+    "open_shadow": 1
   },
   "by_source": {
     "bot": {
@@ -5659,7 +5659,44 @@
       ]
     }
   ],
-  "open_signals": [],
+  "open_signals": [
+    {
+      "id": "88cd7f77aa",
+      "asset": "ethereum",
+      "asset_label": "Ethereum (ETH/USD)",
+      "direction": "long",
+      "horizon": "1h",
+      "entry": 1368.5,
+      "take_profit": 1378.5,
+      "stop_loss": 1361.8,
+      "risk_reward": 1.49,
+      "confidence": "fort",
+      "score": 6.0,
+      "criteria": [
+        "adx",
+        "corr",
+        "level",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-17T01:01:54Z",
+      "closed_at": null,
+      "created_local": "17/12 02:01",
+      "expires_at": "2026-12-17T02:01:54Z",
+      "rationale": "Achat : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 16.75 (1.22 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 63%.",
+      "news_context": "actualité à surveiller (score 1) : Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "manual_exit": null
+    }
+  ],
   "recent_trades": [
     {
       "id": "47a5b58fe7",
@@ -8220,7 +8257,7 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-17T00:56:18Z",
+    "last_scan": "2026-12-17T01:01:54Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-16T23:06:14Z",
     "last_track": "2026-12-17T00:35:57Z",
@@ -21730,29 +21767,24 @@
           "entry_at": "2026-12-16T09:00:00Z",
           "direction": "short",
           "entry": 3685.800048828125,
-          "risk": 30.952131,
-          "stop": 3716.75218,
+          "risk": 30.952133,
+          "stop": 3716.752182,
           "status": "open",
           "reason": null,
           "exit_ts": null,
           "exit": null,
-          "last": 3681.0,
+          "last": 3676.800048828125,
           "r_topstep": null,
           "r_bot": null
         }
       ],
-      "checked_hour": "2026-12-17T00:00:00Z",
+      "checked_hour": "2026-12-17T01:00:00Z",
       "n": 37,
       "mean_r": -0.0229,
       "live": false,
       "levels": {
         "kind": "channel",
         "points": [
-          [
-            1797282000,
-            3767.5,
-            3675.8
-          ],
           [
             1797289200,
             3744.5,
@@ -21985,6 +22017,11 @@
           ],
           [
             1797462000,
+            3715.3,
+            3632.7
+          ],
+          [
+            1797465600,
             3715.3,
             3632.7
           ]
@@ -27662,7 +27699,7 @@
       "since": "2026-10-26T12:00:00Z",
       "trades": [],
       "live": true,
-      "checked_hour": "2026-12-17T00:45:00Z",
+      "checked_hour": "2026-12-17T01:00:00Z",
       "n": 0,
       "mean_r": null
     },
@@ -27718,7 +27755,7 @@
         }
       ],
       "live": false,
-      "checked_hour": "2026-12-17T00:00:00Z",
+      "checked_hour": "2026-12-17T01:00:00Z",
       "n": 3,
       "mean_r": 0.5712
     },
@@ -27896,13 +27933,13 @@
       "live": false,
       "levels": {
         "kind": "level",
-        "from": 1797379200,
-        "to": 1797465600,
-        "level": 1413.52,
-        "stop": 1378.72,
-        "range": 69.6
+        "from": 1797465600,
+        "to": 1797552000,
+        "level": 1413.7549,
+        "stop": 1359.1899,
+        "range": 109.13
       },
-      "checked_hour": "2026-12-17T00:00:00Z",
+      "checked_hour": "2026-12-17T01:00:00Z",
       "n": 11,
       "mean_r": -0.7265
     }
