@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 18/12/2026 à 08:01 (Europe/Paris)._
+_Mis à jour le 18/12/2026 à 08:07 (Europe/Paris)._
 
 ## Vue d'ensemble
 
