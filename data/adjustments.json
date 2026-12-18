@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:21:37.170867+00:00",
+  "updated_at": "2026-12-18T03:01:42.219600+00:00",
   "method": "v2 : recalcul complet, marge de sécurité, résultats en R, sources pondérées",
   "weights": {
     "trend_5m": 1.0,
@@ -23,22 +23,22 @@
       "adx": 1.0,
       "vwap": 0.75,
       "rsi": 1.0,
-      "macd": 0.968,
-      "level": 1.314,
+      "macd": 0.948,
+      "level": 1.23,
       "volume": 0.75,
       "orb": 1.0,
       "pdhl": 1.0,
       "corr": 0.5
     },
     "ethereum": {
-      "trend_5m": 0.927,
-      "trend_15m": 0.927,
-      "trend_1h": 0.927,
-      "adx": 0.927,
+      "trend_5m": 0.928,
+      "trend_15m": 0.928,
+      "trend_1h": 0.928,
+      "adx": 0.928,
       "vwap": 0.75,
       "rsi": 0.886,
-      "macd": 0.973,
-      "level": 0.579,
+      "macd": 0.975,
+      "level": 0.586,
       "volume": 0.75,
       "orb": 1.0,
       "pdhl": 0.571,
@@ -130,9 +130,9 @@
         "trend_1h",
         "adx"
       ],
-      "n": 3867,
-      "n_eff": 3388.5,
-      "mean_r": -0.0015,
+      "n": 3868,
+      "n_eff": 3389.5,
+      "mean_r": -0.0018,
       "margin_r": 0.0431,
       "multiplier": 1.0
     },
@@ -140,9 +140,9 @@
       "members": [
         "vwap"
       ],
-      "n": 3500,
-      "n_eff": 3126.2,
-      "mean_r": 0.0049,
+      "n": 3501,
+      "n_eff": 3127.2,
+      "mean_r": 0.0045,
       "margin_r": 0.0452,
       "multiplier": 1.0
     },
@@ -160,30 +160,30 @@
       "members": [
         "macd"
       ],
-      "n": 1099,
-      "n_eff": 943.4,
-      "mean_r": -0.0362,
-      "margin_r": 0.0806,
+      "n": 1100,
+      "n_eff": 944.4,
+      "mean_r": -0.0372,
+      "margin_r": 0.0805,
       "multiplier": 1.0
     },
     "level": {
       "members": [
         "level"
       ],
-      "n": 435,
-      "n_eff": 373.7,
-      "mean_r": -0.0074,
-      "margin_r": 0.1249,
+      "n": 436,
+      "n_eff": 374.7,
+      "mean_r": -0.0102,
+      "margin_r": 0.1246,
       "multiplier": 1.0
     },
     "volume": {
       "members": [
         "volume"
       ],
-      "n": 194,
-      "n_eff": 158.4,
-      "mean_r": -0.0334,
-      "margin_r": 0.2034,
+      "n": 195,
+      "n_eff": 159.4,
+      "mean_r": -0.0404,
+      "margin_r": 0.2024,
       "multiplier": 1.0
     },
     "orb": {
@@ -224,8 +224,8 @@
       "margin_r": 0.1712
     },
     "fantômes": {
-      "n": 2523,
-      "mean_r": 0.0086,
+      "n": 2524,
+      "mean_r": 0.0082,
       "margin_r": 0.0508
     },
     "backtest": {
@@ -285,9 +285,9 @@
     },
     "essai_bitcoin": {
       "label": "nouvel actif : Bitcoin (BTC/USD)",
-      "n": 209,
-      "mean_net_r": -0.2113,
-      "lower_r": -0.4247,
+      "n": 210,
+      "mean_net_r": -0.2156,
+      "lower_r": -0.4284,
       "promoted": false,
       "missing": 0
     },
@@ -331,7 +331,7 @@
   "variants_z": 2.75,
   "promoted_variants": [],
   "context": {
-    "n": 3636,
+    "n": 3637,
     "features": {
       "adx": {
         "label": "force de tendance (ADX 15 min)",
@@ -349,7 +349,7 @@
           {
             "label": "milieu (27 à 37)",
             "lo": 27.03,
-            "hi": 36.81,
+            "hi": 36.8,
             "n": 1212,
             "n_eff": 1070.4,
             "mean_r": 0.0217,
@@ -358,12 +358,12 @@
           },
           {
             "label": "haut (≥ 37)",
-            "lo": 36.81,
+            "lo": 36.8,
             "hi": 1000000000.0,
-            "n": 1212,
-            "n_eff": 1071.8,
-            "mean_r": 0.0768,
-            "margin_r": 0.1019,
+            "n": 1213,
+            "n_eff": 1072.8,
+            "mean_r": 0.0758,
+            "margin_r": 0.1018,
             "avoid": false
           }
         ]
@@ -395,10 +395,10 @@
             "label": "haut (≥ 66)",
             "lo": 65.98,
             "hi": 1000000000.0,
-            "n": 1212,
-            "n_eff": 1050.4,
-            "mean_r": -0.0054,
-            "margin_r": 0.0995,
+            "n": 1213,
+            "n_eff": 1051.4,
+            "mean_r": -0.0064,
+            "margin_r": 0.0994,
             "avoid": false
           }
         ]
@@ -409,21 +409,21 @@
           {
             "label": "bas (< 0,85)",
             "lo": -1000000000.0,
-            "hi": 0.8491,
-            "n": 1117,
-            "n_eff": 1016.6,
-            "mean_r": -0.0893,
-            "margin_r": 0.0936,
+            "hi": 0.8492,
+            "n": 1118,
+            "n_eff": 1017.6,
+            "mean_r": -0.0862,
+            "margin_r": 0.0938,
             "avoid": false
           },
           {
             "label": "milieu (0,85 à 1,49)",
-            "lo": 0.8491,
+            "lo": 0.8492,
             "hi": 1.4862,
             "n": 1118,
             "n_eff": 994.0,
-            "mean_r": -0.0336,
-            "margin_r": 0.1031,
+            "mean_r": -0.0377,
+            "margin_r": 0.1029,
             "avoid": false
           },
           {
@@ -465,9 +465,9 @@
             "label": "haut (≥ 0,52)",
             "lo": 0.5236,
             "hi": 1000000000.0,
-            "n": 1212,
-            "n_eff": 1051.2,
-            "mean_r": 0.0304,
+            "n": 1213,
+            "n_eff": 1052.2,
+            "mean_r": 0.0294,
             "margin_r": 0.1074,
             "avoid": false
           }
@@ -490,9 +490,9 @@
             "label": "milieu (1,05 à 1,41)",
             "lo": 1.052,
             "hi": 1.406,
-            "n": 1213,
-            "n_eff": 1062.0,
-            "mean_r": 0.0401,
+            "n": 1214,
+            "n_eff": 1063.0,
+            "mean_r": 0.0391,
             "margin_r": 0.0971,
             "avoid": false
           },
@@ -525,10 +525,10 @@
             "label": "milieu (0,97 à 1,28)",
             "lo": 0.968,
             "hi": 1.277,
-            "n": 1054,
-            "n_eff": 907.8,
-            "mean_r": -0.0553,
-            "margin_r": 0.1014,
+            "n": 1055,
+            "n_eff": 908.7,
+            "mean_r": -0.0564,
+            "margin_r": 0.1013,
             "avoid": false
           },
           {
@@ -570,10 +570,10 @@
             "label": "haut (≥ 0,83)",
             "lo": 0.8321,
             "hi": 1000000000.0,
-            "n": 1215,
-            "n_eff": 1066.1,
-            "mean_r": -0.0704,
-            "margin_r": 0.0952,
+            "n": 1216,
+            "n_eff": 1067.1,
+            "mean_r": -0.0714,
+            "margin_r": 0.0951,
             "avoid": false
           }
         ]
@@ -605,9 +605,9 @@
             "label": "haut (≥ 0,12)",
             "lo": 0.1221,
             "hi": 1000000000.0,
-            "n": 1214,
-            "n_eff": 1043.6,
-            "mean_r": -0.0051,
+            "n": 1215,
+            "n_eff": 1044.6,
+            "mean_r": -0.0062,
             "margin_r": 0.0898,
             "avoid": false
           }
@@ -620,10 +620,10 @@
             "label": "plus de 30 min avant l'ouverture US",
             "lo": -1000000000.0,
             "hi": -30.0,
-            "n": 1451,
-            "n_eff": 1298.3,
-            "mean_r": -0.102,
-            "margin_r": 0.0792,
+            "n": 1452,
+            "n_eff": 1299.3,
+            "mean_r": -0.1027,
+            "margin_r": 0.0791,
             "avoid": true
           },
           {
@@ -695,10 +695,10 @@
             "label": "vendredi",
             "lo": 4,
             "hi": 5,
-            "n": 668,
-            "n_eff": 578.8,
-            "mean_r": 0.2345,
-            "margin_r": 0.1386,
+            "n": 669,
+            "n_eff": 579.8,
+            "mean_r": 0.2323,
+            "margin_r": 0.1384,
             "avoid": false
           },
           {
@@ -746,8 +746,8 @@
         "lo": -1000000000.0,
         "hi": -30.0,
         "label": "minutes depuis l'ouverture américaine : plus de 30 min avant l'ouverture US",
-        "mean_r": -0.102,
-        "n": 1451
+        "mean_r": -0.1027,
+        "n": 1452
       },
       {
         "feature": "weekday",
@@ -761,30 +761,30 @@
   },
   "exits": {
     "réels et en ombre": {
-      "n": 2502,
-      "current_net_r": -0.0887,
-      "mfe_median": 0.85,
+      "n": 2503,
+      "current_net_r": -0.0891,
+      "mfe_median": 0.848,
       "sl_reached": {
-        "0.5": 536,
+        "0.5": 537,
         "0.8": 312,
         "1.0": 219
       },
-      "n_sl": 1353,
+      "n_sl": 1354,
       "rules": {
         "0.5": {
           "net_r": -0.0702,
-          "diff_r": 0.0186,
+          "diff_r": 0.019,
           "margin_r": 0.0312,
           "better": false
         },
         "0.8": {
-          "net_r": -0.0837,
+          "net_r": -0.0841,
           "diff_r": 0.0051,
           "margin_r": 0.0248,
           "better": false
         },
         "1.0": {
-          "net_r": -0.0863,
+          "net_r": -0.0867,
           "diff_r": 0.0024,
           "margin_r": 0.0214,
           "better": false
@@ -906,12 +906,12 @@
     "tranche 12h UTC : -0,36 R sur 79 trades éq. → évitée",
     "tranche 18h UTC : -0,17 R sur 339 trades éq. → évitée",
     "tranche 19h UTC : -0,29 R sur 98 trades éq. → évitée",
-    "bitcoin, macd : -0,26 R contre -0,04 R en global sur 102 trades éq. → poids ×0,97 sur cet actif",
-    "bitcoin, level : +0,45 R contre -0,01 R en global sur 40 trades éq. → poids ×1,31 sur cet actif",
+    "bitcoin, macd : -0,27 R contre -0,04 R en global sur 103 trades éq. → poids ×0,95 sur cet actif",
+    "bitcoin, level : +0,41 R contre -0,01 R en global sur 41 trades éq. → poids ×1,23 sur cet actif",
     "ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,16 R contre -0,00 R en global sur 294 trades éq. → poids ×0,93 sur cet actif",
     "ethereum, rsi : -0,17 R contre +0,01 R en global sur 236 trades éq. → poids ×0,89 sur cet actif",
-    "ethereum, macd : -0,26 R contre -0,04 R en global sur 96 trades éq. → poids ×0,97 sur cet actif",
-    "ethereum, level : -0,45 R contre -0,01 R en global sur 48 trades éq. → poids ×0,58 sur cet actif",
+    "ethereum, macd : -0,26 R contre -0,04 R en global sur 96 trades éq. → poids ×0,98 sur cet actif",
+    "ethereum, level : -0,45 R contre -0,01 R en global sur 48 trades éq. → poids ×0,59 sur cet actif",
     "ethereum, pdhl : -0,34 R contre +0,11 R en global sur 56 trades éq. → poids ×0,57 sur cet actif",
     "nasdaq, pdhl : +0,52 R contre +0,11 R en global sur 104 trades éq. → poids ×1,23 sur cet actif",
     "sp500, pdhl : -0,24 R contre +0,11 R en global sur 38 trades éq. → poids ×0,96 sur cet actif",
@@ -921,10 +921,10 @@
     "variante « entrées dans l'heure avant l'ouverture américaine » en test : 34 trades, +0,25 R net, encore 66 trades avant décision",
     "variante « reprise juste après un stop » en test : 33 trades, -0,06 R net, encore 67 trades avant décision"
   ],
-  "sample": 3868,
+  "sample": 3869,
   "sample_by_source": {
     "bot": 209,
-    "shadow": 2523,
+    "shadow": 2524,
     "manual": 1,
     "backtest": 1135
   }
