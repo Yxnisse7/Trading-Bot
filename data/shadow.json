@@ -92,7 +92,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797605760
+        "last_ts": 1797606060
       }
     }
   },
@@ -189,7 +189,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797605760
+        "last_ts": 1797606060
       }
     }
   },
@@ -285,7 +285,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797605760
+        "last_ts": 1797606060
       }
     }
   },
@@ -382,7 +382,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797605760
+        "last_ts": 1797606060
       }
     }
   },
@@ -478,7 +478,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797605760
+        "last_ts": 1797606060
       }
     }
   },
@@ -574,7 +574,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797605760
+        "last_ts": 1797606060
       }
     }
   },
@@ -670,7 +670,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797605760
+        "last_ts": 1797606060
       }
     }
   },
@@ -770,7 +770,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797605760
+        "last_ts": 1797606060
       }
     }
   },
@@ -861,7 +861,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797605760
+        "last_ts": 1797606060
       }
     }
   },
@@ -959,7 +959,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797605760
+        "last_ts": 1797606060
       }
     }
   },
@@ -1045,19 +1045,19 @@
       "filters_checked": true,
       "variant": "modele_arbres",
       "exc": {
-        "mfe": 0.9872,
+        "mfe": 1.0641,
         "mae": 0.0,
         "armed": {
           "0.5": true,
           "0.8": true,
-          "1.0": false
+          "1.0": true
         },
         "be": {
           "0.5": false,
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797605760
+        "last_ts": 1797606060
       }
     }
   },
@@ -1143,7 +1143,7 @@
       "variant": "horizon_3h",
       "exc": {
         "mfe": 1.2776,
-        "mae": 0.3801,
+        "mae": 0.4151,
         "armed": {
           "0.5": true,
           "0.8": true,
@@ -1154,7 +1154,7 @@
           "0.8": true,
           "1.0": true
         },
-        "last_ts": 1797605760
+        "last_ts": 1797606060
       }
     }
   },
@@ -1245,7 +1245,7 @@
           "0.8": true,
           "1.0": true
         },
-        "last_ts": 1797606360
+        "last_ts": 1797606660
       }
     }
   },
@@ -1426,7 +1426,182 @@
         "source": "essai 29"
       },
       "price_time": "2026-12-18T15:00:00Z",
+      "variant": "horizon_3h",
+      "exc": {
+        "mfe": 0.0,
+        "mae": 0.2192,
+        "armed": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "be": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "last_ts": null
+      }
+    }
+  },
+  {
+    "id": "ad9f733009",
+    "asset": "nasdaq",
+    "asset_label": "Nasdaq 100 (NQ)",
+    "direction": "long",
+    "entry": 27637.5,
+    "take_profit": 27930.0,
+    "stop_loss": 27540.0,
+    "risk_reward": 3.0,
+    "confidence": "fort",
+    "score": 6.75,
+    "criteria": [
+      "adx",
+      "macd",
+      "rsi",
+      "trend_15m",
+      "trend_1h",
+      "trend_5m",
+      "vwap"
+    ],
+    "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 45 min, tendance 3 h, tendance 15 min, prix du bon côté du VWAP. Range moyen sur 3 h ≈ 225.37 (0.82 %), TP = 35 % du range, SL = 29 % du range, probabilité de résolution sous 3 h ≈ 77%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+    "news_context": "actualité à surveiller (score 1) : Russian central bank warns of rate hikes as drone attacks drive up prices",
+    "created_at": "2026-12-18T15:11:41Z",
+    "expires_at": "2026-12-19T15:11:41Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 225.366667,
+    "source": "shadow",
+    "horizon": "24h",
+    "horizon_minutes": 1440,
+    "meta": {
+      "tick": 0.25,
+      "details": {
+        "trend_5m": "EMA20 27565.36 / EMA50 27511.30 (15 min)",
+        "trend_15m": "EMA20 27506.84 / EMA50 27286.42",
+        "trend_1h": "prix vs EMA20 1 h 27163.35",
+        "adx": "ADX15 39.8 (+DI 34.2 / -DI 10.7)",
+        "vwap": "VWAP jour 27552.51",
+        "rsi": "RSI14 5 min 61.6",
+        "macd": "histogramme MACD 9.3838",
+        "level": "support 27371.00 / résistance 27724.25",
+        "volume": "z-score volume -0.27",
+        "orb": "range d'ouverture 27519.25 – 27760.25",
+        "pdhl": "veille : haut 27724.25 / bas 26500.50",
+        "corr": "VIX -0.8 % sur 15 min"
+      },
+      "support": 27371.0,
+      "resistance": 27724.25,
+      "atr_5m": 64.44483894875694,
+      "atr_ratio": 0.9939052849515564,
+      "hourly_range_pct": 0.8154,
+      "adx_15m": 39.814247180860015,
+      "sigma_5m": 0.0010621224015816182,
+      "p_resolution": 0.7656666666666667,
+      "p_tp_neutral": 0.343,
+      "activity_ratio": null,
+      "base_minutes": 15,
+      "ctx": {
+        "adx": 39.81,
+        "rsi_dir": 61.59,
+        "vwap_ext": 0.3771,
+        "ema_ext": 0.3201,
+        "atr_ratio": 0.994,
+        "range_pct": 0.8154,
+        "cost_r": 0.0425,
+        "us_open_min": 41.7,
+        "weekday": 4
+      },
+      "exit_override": {
+        "stop_x": 1.5,
+        "target_x": 3.0,
+        "minutes": 1440,
+        "source": "essai 29"
+      },
+      "price_time": "2026-12-18T15:05:00Z",
       "variant": "horizon_3h"
+    }
+  },
+  {
+    "id": "a227f479a5",
+    "asset": "sp500",
+    "asset_label": "S&P 500 (ES)",
+    "direction": "long",
+    "entry": 7278.25,
+    "take_profit": 7299.0,
+    "stop_loss": 7264.5,
+    "risk_reward": 1.51,
+    "confidence": "fort",
+    "score": 6.7,
+    "criteria": [
+      "adx",
+      "pdhl",
+      "rsi",
+      "trend_15m",
+      "trend_1h",
+      "trend_5m",
+      "vwap"
+    ],
+    "rationale": "Achat : tendance forte (ADX), cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 34.56 (0.47 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 39%.",
+    "news_context": "actualité à surveiller (score 1) : Russian central bank warns of rate hikes as drone attacks drive up prices",
+    "created_at": "2026-12-18T15:11:41Z",
+    "expires_at": "2026-12-18T16:11:41Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 34.5625,
+    "source": "shadow",
+    "horizon": "1h",
+    "horizon_minutes": 60,
+    "meta": {
+      "tick": 0.25,
+      "details": {
+        "trend_5m": "EMA20 7262.31 / EMA50 7253.17 (5 min)",
+        "trend_15m": "EMA20 7254.42 / EMA50 7241.92",
+        "trend_1h": "prix vs EMA20 1 h 7232.63",
+        "adx": "ADX15 23.5 (+DI 32.0 / -DI 8.2)",
+        "vwap": "VWAP jour 7255.24",
+        "rsi": "RSI14 5 min 67.8",
+        "macd": "histogramme MACD 3.0199",
+        "level": "support 7241.25 / résistance -",
+        "volume": "z-score volume -0.44",
+        "orb": "range d'ouverture 7242.25 – 7292.75",
+        "pdhl": "veille : haut 7276.75 / bas 7029.25",
+        "activity": "activité de l'heure 1.96× la moyenne",
+        "corr": "VIX -0.8 % sur 15 min"
+      },
+      "support": 7241.25,
+      "resistance": null,
+      "atr_5m": 10.165529543317435,
+      "atr_ratio": 1.9102229166679645,
+      "hourly_range_pct": 0.4749,
+      "adx_15m": 23.52043065652303,
+      "sigma_5m": 0.0005759576999621659,
+      "p_resolution": 0.38966666666666666,
+      "p_tp_neutral": 0.11766666666666667,
+      "activity_ratio": 1.961,
+      "base_minutes": 5,
+      "ctx": {
+        "adx": 23.52,
+        "rsi_dir": 67.79,
+        "vwap_ext": 0.6657,
+        "ema_ext": 0.4613,
+        "atr_ratio": 1.91,
+        "activity": 1.961,
+        "range_pct": 0.4749,
+        "cost_r": 0.0529,
+        "us_open_min": 41.7,
+        "weekday": 4
+      },
+      "price_time": "2026-12-18T15:05:00Z",
+      "variant": "essai_sp500"
     }
   }
 ]
