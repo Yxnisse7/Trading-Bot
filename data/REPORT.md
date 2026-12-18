@@ -1,20 +1,19 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 18/12/2026 à 17:11 (Europe/Paris)._
+_Mis à jour le 18/12/2026 à 17:16 (Europe/Paris)._
 
 ## Vue d'ensemble
 
-- Trades clôturés : **212**
-- Taux de réussite cumulé (TP / (TP+SL)) : **35%** — hasard attendu 37%, avantage **-2%**
-- P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-9.68 %** (brut -5.20 %)
-- Signaux ouverts : **4**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2551** clôturés, 15 ouverts, taux de réussite 35% (hasard attendu 37%)
+- Trades clôturés : **213**
+- Taux de réussite cumulé (TP / (TP+SL)) : **35%** — hasard attendu 37%, avantage **-1%**
+- P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-8.70 %** (brut -4.21 %)
+- Signaux ouverts : **3**
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2553** clôturés, 13 ouverts, taux de réussite 35% (hasard attendu 37%)
 
 ## Signaux ouverts
 
 | Heure | Actif | Sens | Entrée | TP | SL | Confiance | Source | Expire |
 |---|---|---|---:|---:|---:|---|---|---|
-| 18/12 16:06 | Nasdaq 100 (NQ) | long | 27643.25 | 27916.5 | 27552.0 | fort | signaux du bot | 16:06 |
 | 18/12 16:11 | Nasdaq 100 (NQ) | long | 27637.5 | 27930.0 | 27540.0 | fort | signaux du bot | 16:11 |
 | 18/12 16:36 | Nasdaq 100 (NQ) | long | 27773.0 | 28159.0 | 27644.5 | fort | signaux du bot | 16:36 |
 | 18/12 16:46 | Nasdaq 100 (NQ) | long | 27780.75 | 28211.5 | 27637.0 | fort | signaux du bot | 16:46 |
@@ -28,21 +27,21 @@ _Mis à jour le 18/12/2026 à 17:11 (Europe/Paris)._
 | bitcoin | 24 | 6 | 9 | 9 | 40% | -0.050 % |
 | ethereum | 11 | 2 | 6 | 3 | 25% | -0.163 % |
 | gold | 39 | 13 | 17 | 9 | 43% | -0.034 % |
-| nasdaq | 109 | 31 | 67 | 11 | 32% | -0.044 % |
+| nasdaq | 110 | 32 | 67 | 11 | 32% | -0.035 % |
 | sp500 | 29 | 8 | 13 | 8 | 38% | -0.018 % |
 
 ### Par sens
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| long | 116 | 26 | 63 | 27 | 29% | -0.058 % |
+| long | 117 | 27 | 63 | 27 | 30% | -0.049 % |
 | short | 96 | 34 | 49 | 13 | 41% | -0.031 % |
 
 ### Par confiance
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| fort | 208 | 59 | 110 | 39 | 35% | -0.045 % |
+| fort | 209 | 60 | 110 | 39 | 35% | -0.040 % |
 | manuel | 1 | 0 | 0 | 1 | n/a | -0.159 % |
 | moyen | 3 | 1 | 2 | 0 | 33% | -0.052 % |
 
@@ -50,25 +49,25 @@ _Mis à jour le 18/12/2026 à 17:11 (Europe/Paris)._
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 211 | 60 | 112 | 39 | 35% | -0.045 % |
-| corr | 24 | 5 | 13 | 6 | 28% | -0.061 % |
+| adx | 212 | 61 | 112 | 39 | 35% | -0.040 % |
+| corr | 25 | 6 | 13 | 6 | 32% | -0.020 % |
 | level | 20 | 4 | 12 | 4 | 25% | -0.059 % |
 | macd | 60 | 14 | 33 | 13 | 30% | -0.056 % |
 | orb | 37 | 9 | 21 | 7 | 30% | -0.017 % |
 | pdhl | 27 | 9 | 12 | 6 | 43% | +0.046 % |
-| rsi | 181 | 53 | 93 | 35 | 36% | -0.047 % |
-| trend_15m | 211 | 60 | 112 | 39 | 35% | -0.045 % |
-| trend_1h | 211 | 60 | 112 | 39 | 35% | -0.045 % |
-| trend_5m | 193 | 56 | 101 | 36 | 36% | -0.040 % |
+| rsi | 182 | 54 | 93 | 35 | 37% | -0.041 % |
+| trend_15m | 212 | 61 | 112 | 39 | 35% | -0.040 % |
+| trend_1h | 212 | 61 | 112 | 39 | 35% | -0.040 % |
+| trend_5m | 194 | 57 | 101 | 36 | 36% | -0.034 % |
 | volume | 6 | 2 | 3 | 1 | 40% | -0.114 % |
-| vwap | 209 | 60 | 110 | 39 | 35% | -0.043 % |
+| vwap | 210 | 61 | 110 | 39 | 36% | -0.038 % |
 
 ### Par contexte d'actualité
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
 | actualité calme | 77 | 22 | 34 | 21 | 39% | +0.008 % |
-| actualité chargée | 135 | 38 | 78 | 19 | 33% | -0.076 % |
+| actualité chargée | 136 | 39 | 78 | 19 | 33% | -0.069 % |
 
 ### Par heure d'émission (UTC)
 
@@ -88,7 +87,7 @@ _Mis à jour le 18/12/2026 à 17:11 (Europe/Paris)._
 | 12h | 6 | 3 | 3 | 0 | 50% | -0.021 % |
 | 13h | 10 | 0 | 8 | 2 | 0% | -0.145 % |
 | 14h | 20 | 8 | 8 | 4 | 50% | +0.020 % |
-| 15h | 43 | 17 | 19 | 7 | 47% | +0.105 % |
+| 15h | 44 | 18 | 19 | 7 | 49% | +0.124 % |
 | 16h | 34 | 3 | 25 | 6 | 11% | -0.187 % |
 | 17h | 20 | 4 | 13 | 3 | 24% | -0.100 % |
 | 18h | 21 | 7 | 12 | 2 | 37% | -0.118 % |
@@ -103,14 +102,14 @@ _Mis à jour le 18/12/2026 à 17:11 (Europe/Paris)._
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
 | demandes manuelles | 1 | 0 | 0 | 1 | n/a | -0.159 % |
-| signaux du bot | 211 | 60 | 112 | 39 | 35% | -0.045 % |
+| signaux du bot | 212 | 61 | 112 | 39 | 35% | -0.040 % |
 
 ### Par horizon
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
 | 1h | 145 | 48 | 62 | 35 | 44% | -0.026 % |
-| 24h | 65 | 12 | 48 | 5 | 20% | -0.081 % |
+| 24h | 66 | 13 | 48 | 5 | 21% | -0.065 % |
 | 3h | 2 | 0 | 2 | 0 | 0% | -0.280 % |
 
 Trades expirés : 40, 62% terminés dans le bon sens, P&L moyen +0.094 %.
@@ -123,18 +122,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2551 | 739 | 1361 | 451 | 35% | -0.033 % |
-| corr | 279 | 80 | 155 | 44 | 34% | -0.025 % |
+| adx | 2553 | 741 | 1361 | 451 | 35% | -0.032 % |
+| corr | 280 | 81 | 155 | 44 | 34% | -0.022 % |
 | level | 263 | 74 | 126 | 63 | 37% | -0.047 % |
-| macd | 669 | 181 | 368 | 120 | 33% | -0.014 % |
+| macd | 671 | 183 | 368 | 120 | 33% | -0.011 % |
 | orb | 163 | 58 | 69 | 36 | 46% | +0.113 % |
 | pdhl | 289 | 90 | 145 | 54 | 38% | +0.026 % |
-| rsi | 1995 | 590 | 1068 | 337 | 36% | -0.032 % |
-| trend_15m | 2551 | 739 | 1361 | 451 | 35% | -0.033 % |
-| trend_1h | 2525 | 731 | 1349 | 445 | 35% | -0.032 % |
-| trend_5m | 2322 | 686 | 1250 | 386 | 35% | -0.029 % |
-| volume | 84 | 26 | 51 | 7 | 34% | -0.033 % |
-| vwap | 2492 | 726 | 1329 | 437 | 35% | -0.029 % |
+| rsi | 1997 | 592 | 1068 | 337 | 36% | -0.031 % |
+| trend_15m | 2553 | 741 | 1361 | 451 | 35% | -0.032 % |
+| trend_1h | 2527 | 733 | 1349 | 445 | 35% | -0.032 % |
+| trend_5m | 2324 | 688 | 1250 | 386 | 36% | -0.028 % |
+| volume | 85 | 27 | 51 | 7 | 35% | -0.021 % |
+| vwap | 2494 | 728 | 1329 | 437 | 35% | -0.029 % |
 
 ### Fantômes par actif
 
@@ -144,7 +143,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | ethereum | 188 | 51 | 110 | 27 | 32% | -0.197 % |
 | euro | 110 | 44 | 58 | 8 | 43% | -0.010 % |
 | gold | 822 | 256 | 354 | 212 | 42% | -0.008 % |
-| nasdaq | 822 | 197 | 523 | 102 | 27% | -0.012 % |
+| nasdaq | 824 | 199 | 523 | 102 | 28% | -0.010 % |
 | oil | 214 | 68 | 108 | 38 | 39% | -0.037 % |
 | sp500 | 162 | 49 | 94 | 19 | 34% | -0.015 % |
 
@@ -152,6 +151,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Émis | Actif | Sens | Entrée | Clôture | Résultat | P&L | Durée |
 |---|---|---|---:|---:|---|---:|---:|
+| 18/12 16:06 | Nasdaq 100 (NQ) | long | 27643.25 | 27916.5 | ✅ TP | +0.98 % | 55 min |
 | 17/12 19:46 | Nasdaq 100 (NQ) | long | 27609.0 | 27498.5 | ❌ SL | -0.41 % | 253 min |
 | 17/12 19:31 | Nasdaq 100 (NQ) | long | 27585.5 | 27458.75 | ❌ SL | -0.47 % | 287 min |
 | 17/12 16:36 | Nasdaq 100 (NQ) | long | 27368.25 | 27759.75 | ✅ TP | +1.42 % | 1395 min |
@@ -181,7 +181,6 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | 16/11 16:16 | Nasdaq 100 (NQ) | short | 27402.25 | 27593.0 | ❌ SL | -0.71 % | 40 min |
 | 16/11 16:11 | Nasdaq 100 (NQ) | short | 27473.0 | 27203.75 | ⏱️ expiré | +0.97 % | 1444 min |
 | 13/11 17:46 | Nasdaq 100 (NQ) | short | 27821.25 | 27911.0 | ❌ SL | -0.33 % | 19 min |
-| 13/11 17:41 | Nasdaq 100 (NQ) | short | 27850.0 | 27940.5 | ❌ SL | -0.34 % | 26 min |
 
 ## Apprentissage
 
@@ -204,14 +203,14 @@ Tranches horaires évitées (UTC) : [9, 10, 12, 18, 19]
 
 Corrections par actif :
 
-- bitcoin : {'macd': 0.9, 'level': 1.131}
-- ethereum : {'trend_5m': 0.892, 'trend_15m': 0.892, 'trend_1h': 0.892, 'adx': 0.892, 'vwap': 0.737, 'rsi': 0.876, 'macd': 0.928, 'level': 0.703, 'pdhl': 0.57}
+- bitcoin : {'macd': 0.884, 'level': 1.131}
+- ethereum : {'trend_5m': 0.884, 'trend_15m': 0.884, 'trend_1h': 0.884, 'adx': 0.884, 'vwap': 0.731, 'rsi': 0.866, 'macd': 0.912, 'level': 0.703, 'pdhl': 0.57}
 - nasdaq : {'pdhl': 1.203}
 
 | Variante testée en fantôme | Trades | Gain net moyen | Statut |
 |---|---:|---:|---|
 | indices le matin européen | 186 | -0.50 R | en test |
-| horizon ~3 h | 415 | -0.16 R | en test |
+| horizon ~3 h | 417 | -0.14 R | en test |
 | confiance moyenne | 103 | -0.08 R | en test |
 | entrées dans l'heure avant l'ouverture américaine | 35 | +0.28 R | en test |
 | reprise juste après un stop | 33 | -0.06 R | en test |
@@ -224,24 +223,24 @@ Corrections par actif :
 
 Notes :
 
-- trades réels : -0,00 R ± 0,17 R par trade avant frais sur 212 trades (0 R = hasard)
+- trades réels : +0,01 R ± 0,18 R par trade avant frais sur 213 trades (0 R = hasard)
 - orb : +0,27 R ± 0,19 R sur 224 trades éq. → poids ×1,20
 - tranche 09h UTC : -0,20 R sur 179 trades éq. → évitée
 - tranche 10h UTC : -0,25 R sur 120 trades éq. → évitée
 - tranche 12h UTC : -0,36 R sur 79 trades éq. → évitée
 - tranche 18h UTC : -0,17 R sur 339 trades éq. → évitée
 - tranche 19h UTC : -0,29 R sur 98 trades éq. → évitée
-- bitcoin, macd : -0,27 R contre -0,02 R en global sur 103 trades éq. → poids ×0,90 sur cet actif
+- bitcoin, macd : -0,27 R contre -0,01 R en global sur 103 trades éq. → poids ×0,88 sur cet actif
 - bitcoin, level : +0,37 R contre -0,00 R en global sur 42 trades éq. → poids ×1,13 sur cet actif
-- ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,16 R contre +0,01 R en global sur 297 trades éq. → poids ×0,89 sur cet actif
-- ethereum, vwap : -0,14 R contre +0,02 R en global sur 194 trades éq. → poids ×0,98 sur cet actif
-- ethereum, rsi : -0,17 R contre +0,02 R en global sur 238 trades éq. → poids ×0,88 sur cet actif
-- ethereum, macd : -0,26 R contre -0,02 R en global sur 96 trades éq. → poids ×0,93 sur cet actif
+- ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,16 R contre +0,01 R en global sur 297 trades éq. → poids ×0,88 sur cet actif
+- ethereum, vwap : -0,14 R contre +0,02 R en global sur 194 trades éq. → poids ×0,97 sur cet actif
+- ethereum, rsi : -0,17 R contre +0,02 R en global sur 238 trades éq. → poids ×0,87 sur cet actif
+- ethereum, macd : -0,26 R contre -0,01 R en global sur 96 trades éq. → poids ×0,91 sur cet actif
 - ethereum, level : -0,40 R contre -0,00 R en global sur 49 trades éq. → poids ×0,70 sur cet actif
 - ethereum, pdhl : -0,34 R contre +0,11 R en global sur 56 trades éq. → poids ×0,57 sur cet actif
 - nasdaq, pdhl : +0,51 R contre +0,11 R en global sur 106 trades éq. → poids ×1,20 sur cet actif
 - variante « indices le matin européen » en test : 186 trades, -0,50 R net, pas meilleure que les signaux réels
-- variante « horizon ~3 h » en test : 415 trades, -0,16 R net, pas meilleure que les signaux réels
+- variante « horizon ~3 h » en test : 417 trades, -0,14 R net, pas meilleure que les signaux réels
 - variante « confiance moyenne » en test : 103 trades, -0,08 R net, pas meilleure que les signaux réels
 - variante « entrées dans l'heure avant l'ouverture américaine » en test : 35 trades, +0,28 R net, encore 65 trades avant décision
 
