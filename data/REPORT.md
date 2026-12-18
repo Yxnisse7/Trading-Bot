@@ -1,13 +1,13 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 18/12/2026 à 18:21 (Europe/Paris)._
+_Mis à jour le 18/12/2026 à 18:26 (Europe/Paris)._
 
 ## Vue d'ensemble
 
 - Trades clôturés : **214**
 - Taux de réussite cumulé (TP / (TP+SL)) : **36%** — hasard attendu 36%, avantage **-1%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-7.66 %** (brut -3.16 %)
-- Signaux ouverts : **2**
+- Signaux ouverts : **3**
 - Signaux fantômes (suivis en silence pour l'apprentissage) : **2562** clôturés, 7 ouverts, taux de réussite 35% (hasard attendu 37%)
 
 ## Signaux ouverts
@@ -16,6 +16,7 @@ _Mis à jour le 18/12/2026 à 18:21 (Europe/Paris)._
 |---|---|---|---:|---:|---:|---|---|---|
 | 18/12 16:36 | Nasdaq 100 (NQ) | long | 27773.0 | 28159.0 | 27644.5 | fort | signaux du bot | 16:36 |
 | 18/12 16:46 | Nasdaq 100 (NQ) | long | 27780.75 | 28211.5 | 27637.0 | fort | signaux du bot | 16:46 |
+| 18/12 18:26 | Nasdaq 100 (NQ) | long | 28049.25 | 28317.0 | 27960.0 | fort | signaux du bot | 18:26 |
 
 ## Statistiques
 
