@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 21/12/2026 à 00:01 (Europe/Paris)._
+_Mis à jour le 21/12/2026 à 00:08 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -187,18 +187,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | macd | 1.0 |
 | level | 1.0 |
 | volume | 0.75 |
-| orb | 1.385 |
-| pdhl | 1.073 |
+| orb | 1.404 |
+| pdhl | 1.076 |
 | corr | 0.5 |
 
-Tranches horaires évitées (UTC) : [9, 10, 12, 18, 19]
+Tranches horaires évitées (UTC) : [12, 18, 19]
 
 Corrections par actif :
 
-- bitcoin : {'macd': 0.819, 'pdhl': 1.03}
-- ethereum : {'trend_5m': 0.963, 'trend_15m': 0.963, 'trend_1h': 0.963, 'adx': 0.963, 'rsi': 0.954, 'macd': 0.921, 'level': 0.781, 'pdhl': 0.597}
-- nasdaq : {'macd': 1.069, 'pdhl': 1.5}
-- sp500 : {'trend_5m': 0.97, 'trend_15m': 0.97, 'trend_1h': 0.97, 'adx': 0.97, 'vwap': 0.727, 'rsi': 0.985, 'pdhl': 1.04}
+- bitcoin : {'macd': 0.784, 'pdhl': 1.032}
+- ethereum : {'trend_5m': 0.998, 'trend_15m': 0.998, 'trend_1h': 0.998, 'adx': 0.998, 'macd': 0.911, 'level': 0.865, 'pdhl': 0.656}
+- nasdaq : {'macd': 1.077, 'pdhl': 1.495}
+- sp500 : {'trend_5m': 0.969, 'trend_15m': 0.969, 'trend_1h': 0.969, 'adx': 0.969, 'vwap': 0.727, 'rsi': 0.972, 'pdhl': 1.008}
 
 | Variante testée en fantôme | Trades | Gain net moyen | Statut |
 |---|---:|---:|---|
@@ -217,37 +217,37 @@ Corrections par actif :
 Notes :
 
 - trades réels : +0,04 R ± 0,18 R par trade avant frais sur 218 trades (0 R = hasard)
-- orb : +0,35 R ± 0,19 R sur 232 trades éq. → poids ×1,38
-- pdhl : +0,16 R ± 0,13 R sur 415 trades éq. → poids ×1,07
-- tranche 09h UTC : -0,20 R sur 179 trades éq. → évitée
-- tranche 10h UTC : -0,25 R sur 120 trades éq. → évitée
-- tranche 12h UTC : -0,36 R sur 79 trades éq. → évitée
-- tranche 18h UTC : -0,17 R sur 339 trades éq. → évitée
-- tranche 19h UTC : -0,29 R sur 98 trades éq. → évitée
-- bitcoin, macd : -0,27 R contre +0,01 R en global sur 103 trades éq. → poids ×0,82 sur cet actif
+- orb : +0,35 R ± 0,19 R sur 235 trades éq. → poids ×1,40
+- pdhl : +0,16 R ± 0,13 R sur 419 trades éq. → poids ×1,08
+- tranche 12h UTC : -0,36 R sur 82 trades éq. → évitée
+- tranche 18h UTC : -0,17 R sur 342 trades éq. → évitée
+- tranche 19h UTC : -0,29 R sur 100 trades éq. → évitée
+- bitcoin, macd : -0,28 R contre +0,01 R en global sur 106 trades éq. → poids ×0,78 sur cet actif
 - bitcoin, pdhl : -0,13 R contre +0,16 R en global sur 61 trades éq. → poids ×0,96 sur cet actif
-- ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,11 R contre +0,03 R en global sur 316 trades éq. → poids ×0,96 sur cet actif
-- ethereum, rsi : -0,13 R contre +0,03 R en global sur 253 trades éq. → poids ×0,95 sur cet actif
-- ethereum, macd : -0,23 R contre +0,01 R en global sur 99 trades éq. → poids ×0,92 sur cet actif
-- ethereum, level : -0,38 R contre -0,01 R en global sur 51 trades éq. → poids ×0,78 sur cet actif
-- ethereum, pdhl : -0,30 R contre +0,16 R en global sur 57 trades éq. → poids ×0,56 sur cet actif
-- nasdaq, macd : +0,24 R contre +0,01 R en global sur 261 trades éq. → poids ×1,07 sur cet actif
-- nasdaq, pdhl : +0,63 R contre +0,16 R en global sur 111 trades éq. → poids ×1,40 sur cet actif
-- sp500, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,12 R contre +0,03 R en global sur 296 trades éq. → poids ×0,97 sur cet actif
-- sp500, vwap : -0,11 R contre +0,03 R en global sur 290 trades éq. → poids ×0,97 sur cet actif
-- sp500, rsi : -0,12 R contre +0,03 R en global sur 244 trades éq. → poids ×0,99 sur cet actif
+- ethereum, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,10 R contre +0,03 R en global sur 335 trades éq. → poids ×1,00 sur cet actif
+- ethereum, macd : -0,23 R contre +0,01 R en global sur 102 trades éq. → poids ×0,91 sur cet actif
+- ethereum, level : -0,34 R contre -0,01 R en global sur 54 trades éq. → poids ×0,87 sur cet actif
+- ethereum, pdhl : -0,28 R contre +0,16 R en global sur 59 trades éq. → poids ×0,61 sur cet actif
+- nasdaq, macd : +0,24 R contre +0,01 R en global sur 262 trades éq. → poids ×1,08 sur cet actif
+- nasdaq, pdhl : +0,62 R contre +0,16 R en global sur 112 trades éq. → poids ×1,39 sur cet actif
+- sp500, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,12 R contre +0,03 R en global sur 302 trades éq. → poids ×0,97 sur cet actif
+- sp500, vwap : -0,11 R contre +0,03 R en global sur 297 trades éq. → poids ×0,97 sur cet actif
+- sp500, rsi : -0,13 R contre +0,03 R en global sur 250 trades éq. → poids ×0,97 sur cet actif
+- sp500, pdhl : -0,20 R contre +0,16 R en global sur 39 trades éq. → poids ×0,94 sur cet actif
+- variante « indices le matin européen » en test : 186 trades, -0,50 R net, pas meilleure que les signaux réels
+- variante « horizon ~3 h » en test : 427 trades, -0,09 R net, pas meilleure que les signaux réels
 
 ## Backtests (données historiques 5 min)
 
 | Actif | Période | Signaux | TP | SL | Expirés | Taux de réussite | Hasard attendu | Avantage | P&L net | Espérance nette / trade |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Nasdaq 100 (NQ) | 09/07/2026 → 14/12/2026 | 91 | 20 | 65 | 6 | 24% | 25% | -1% | -0.29 % | -0.003 % |
-| S&P 500 (ES) | 09/07/2026 → 14/12/2026 | 176 | 57 | 97 | 22 | 37% | 42% | -5% | -3.25 % | -0.018 % |
-| Bitcoin (BTC/USD) | 20/07/2026 → 14/12/2026 | 159 | 51 | 82 | 26 | 38% | 41% | -2% | -5.84 % | -0.037 % |
-| Ethereum (ETH/USD) | 20/07/2026 → 14/12/2026 | 152 | 43 | 81 | 28 | 35% | 41% | -6% | -15.69 % | -0.103 % |
-| Or (XAU/USD) | 09/07/2026 → 14/12/2026 | 210 | 64 | 94 | 52 | 41% | 42% | -1% | -2.74 % | -0.013 % |
-| Pétrole WTI (CL) | 14/07/2026 → 14/12/2026 | 267 | 70 | 144 | 53 | 33% | 41% | -9% | -16.46 % | -0.062 % |
-| Euro / dollar (6E) | 14/07/2026 → 14/12/2026 | 80 | 28 | 45 | 7 | 38% | 40% | -2% | -1.09 % | -0.014 % |
+| Nasdaq 100 (NQ) | 09/07/2026 → 18/12/2026 | 95 | 21 | 67 | 7 | 24% | 25% | -1% | +1.35 % | +0.014 % |
+| S&P 500 (ES) | 09/07/2026 → 18/12/2026 | 186 | 61 | 102 | 23 | 37% | 42% | -4% | -3.08 % | -0.017 % |
+| Bitcoin (BTC/USD) | 20/07/2026 → 20/12/2026 | 176 | 55 | 93 | 28 | 37% | 41% | -4% | -8.71 % | -0.050 % |
+| Ethereum (ETH/USD) | 20/07/2026 → 20/12/2026 | 179 | 55 | 89 | 35 | 38% | 41% | -3% | -13.12 % | -0.073 % |
+| Or (XAU/USD) | 09/07/2026 → 18/12/2026 | 219 | 65 | 100 | 54 | 39% | 42% | -2% | -3.75 % | -0.017 % |
+| Pétrole WTI (CL) | 14/07/2026 → 18/12/2026 | 279 | 75 | 150 | 54 | 33% | 41% | -8% | -16.76 % | -0.060 % |
+| Euro / dollar (6E) | 14/07/2026 → 18/12/2026 | 97 | 36 | 52 | 9 | 41% | 40% | +1% | -1.01 % | -0.010 % |
 
 ---
 
