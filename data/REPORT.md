@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 21/12/2026 à 15:56 (Europe/Paris)._
+_Mis à jour le 21/12/2026 à 16:02 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 21/12/2026 à 15:56 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **35%** — hasard attendu 36%, avantage **-1%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-5.84 %** (brut -1.30 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2622** clôturés, 1 ouverts, taux de réussite 35% (hasard attendu 37%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2623** clôturés, 0 ouverts, taux de réussite 35% (hasard attendu 37%)
 
 ## Statistiques
 
@@ -114,25 +114,25 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2622 | 759 | 1396 | 467 | 35% | -0.028 % |
-| corr | 307 | 93 | 165 | 49 | 36% | -0.009 % |
+| adx | 2623 | 759 | 1397 | 467 | 35% | -0.028 % |
+| corr | 308 | 93 | 166 | 49 | 36% | -0.011 % |
 | level | 275 | 77 | 132 | 66 | 37% | -0.048 % |
 | macd | 692 | 189 | 375 | 128 | 34% | +0.003 % |
 | orb | 169 | 58 | 69 | 42 | 46% | +0.147 % |
 | pdhl | 301 | 93 | 149 | 59 | 38% | +0.040 % |
-| rsi | 2050 | 606 | 1099 | 345 | 36% | -0.030 % |
-| trend_15m | 2622 | 759 | 1396 | 467 | 35% | -0.028 % |
-| trend_1h | 2596 | 751 | 1384 | 461 | 35% | -0.027 % |
-| trend_5m | 2388 | 705 | 1282 | 401 | 35% | -0.023 % |
+| rsi | 2051 | 606 | 1100 | 345 | 36% | -0.030 % |
+| trend_15m | 2623 | 759 | 1397 | 467 | 35% | -0.028 % |
+| trend_1h | 2597 | 751 | 1385 | 461 | 35% | -0.027 % |
+| trend_5m | 2389 | 705 | 1283 | 401 | 35% | -0.024 % |
 | volume | 92 | 31 | 54 | 7 | 36% | -0.015 % |
-| vwap | 2563 | 746 | 1364 | 453 | 35% | -0.024 % |
+| vwap | 2564 | 746 | 1365 | 453 | 35% | -0.025 % |
 
 ### Fantômes par actif
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
 | bitcoin | 239 | 75 | 118 | 46 | 39% | -0.079 % |
-| ethereum | 217 | 64 | 121 | 32 | 35% | -0.157 % |
+| ethereum | 218 | 64 | 122 | 32 | 34% | -0.159 % |
 | euro | 112 | 44 | 59 | 9 | 43% | -0.011 % |
 | gold | 828 | 256 | 359 | 213 | 42% | -0.009 % |
 | nasdaq | 847 | 202 | 536 | 109 | 27% | -0.000 % |
@@ -198,7 +198,7 @@ Corrections par actif :
 - bitcoin : {'macd': 0.786, 'pdhl': 1.045}
 - ethereum : {'level': 0.975, 'pdhl': 0.635}
 - nasdaq : {'macd': 1.04, 'pdhl': 1.495}
-- sp500 : {'trend_5m': 0.979, 'trend_15m': 0.979, 'trend_1h': 0.979, 'adx': 0.979, 'vwap': 0.735, 'rsi': 0.984, 'pdhl': 1.012}
+- sp500 : {'trend_5m': 0.979, 'trend_15m': 0.979, 'trend_1h': 0.979, 'adx': 0.979, 'vwap': 0.736, 'rsi': 0.985, 'pdhl': 1.012}
 
 | Variante testée en fantôme | Trades | Gain net moyen | Statut |
 |---|---:|---:|---|
@@ -209,7 +209,7 @@ Corrections par actif :
 | reprise juste après un stop | 33 | -0.06 R | en test |
 | nouvel actif : S&P 500 (ES) | 89 | -0.05 R | en test |
 | nouvel actif : Bitcoin (BTC/USD) | 217 | -0.23 R | en test |
-| nouvel actif : Ethereum (ETH/USD) | 211 | -0.26 R | en test |
+| nouvel actif : Ethereum (ETH/USD) | 212 | -0.26 R | en test |
 | horizon ~3 h sur Or (XAU/USD) | 98 | +0.01 R | en test |
 | nouvel actif : Pétrole WTI (CL) | 216 | -0.09 R | en test |
 | nouvel actif : Euro / dollar (6E) | 112 | -0.17 R | en test |
@@ -232,7 +232,7 @@ Notes :
 - nasdaq, pdhl : +0,62 R contre +0,15 R en global sur 112 trades éq. → poids ×1,40 sur cet actif
 - sp500, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,12 R contre +0,02 R en global sur 302 trades éq. → poids ×0,98 sur cet actif
 - sp500, vwap : -0,11 R contre +0,03 R en global sur 297 trades éq. → poids ×0,98 sur cet actif
-- sp500, rsi : -0,13 R contre +0,02 R en global sur 250 trades éq. → poids ×0,98 sur cet actif
+- sp500, rsi : -0,13 R contre +0,02 R en global sur 250 trades éq. → poids ×0,99 sur cet actif
 - sp500, pdhl : -0,20 R contre +0,15 R en global sur 39 trades éq. → poids ×0,95 sur cet actif
 - variante « indices le matin européen » en test : 199 trades, -0,54 R net, pas meilleure que les signaux réels
 - variante « horizon ~3 h » en test : 427 trades, -0,09 R net, pas meilleure que les signaux réels
