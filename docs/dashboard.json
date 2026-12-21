@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:51:16.698077+01:00",
+  "updated_at": "2026-12-21T10:56:09.226108+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2292,18 +2292,18 @@
       "avg_pnl_pct": -0.0268
     },
     "shadow": {
-      "n": 2604,
+      "n": 2605,
       "tp": 758,
-      "sl": 1381,
+      "sl": 1382,
       "expired": 465,
-      "win_rate": 0.3543712014960262,
-      "neutral_win_rate": 0.3667,
-      "edge": -0.0123,
-      "pnl_pct": -69.4619,
+      "win_rate": 0.3542056074766355,
+      "neutral_win_rate": 0.3668,
+      "edge": -0.0126,
+      "pnl_pct": -69.6431,
       "avg_pnl_pct": -0.0267
     },
     "open": 0,
-    "open_shadow": 15
+    "open_shadow": 14
   },
   "by_source": {
     "bot": {
@@ -2340,14 +2340,14 @@
       "avg_pnl_pct": 0.0
     },
     "shadow": {
-      "n": 2604,
+      "n": 2605,
       "tp": 758,
-      "sl": 1381,
+      "sl": 1382,
       "expired": 465,
-      "win_rate": 0.3543712014960262,
-      "neutral_win_rate": 0.3667,
-      "edge": -0.0123,
-      "pnl_pct": -69.4619,
+      "win_rate": 0.3542056074766355,
+      "neutral_win_rate": 0.3668,
+      "edge": -0.0126,
+      "pnl_pct": -69.6431,
       "avg_pnl_pct": -0.0267
     }
   },
@@ -2565,15 +2565,15 @@
         "avg_pnl_pct": -0.0342
       },
       "shadow": {
-        "n": 827,
+        "n": 828,
         "tp": 256,
-        "sl": 358,
+        "sl": 359,
         "expired": 213,
-        "win_rate": 0.4169381107491857,
+        "win_rate": 0.416260162601626,
         "neutral_win_rate": 0.4119,
-        "edge": 0.005,
-        "pnl_pct": -7.6608,
-        "avg_pnl_pct": -0.0093
+        "edge": 0.0044,
+        "pnl_pct": -7.842,
+        "avg_pnl_pct": -0.0095
       },
       "open": 0,
       "session_utc": [
@@ -2680,15 +2680,15 @@
       "label": "Tendance 5 min",
       "weight": 1.0,
       "stats": {
-        "n": 2569,
+        "n": 2570,
         "tp": 762,
-        "sl": 1370,
+        "sl": 1371,
         "expired": 437,
-        "win_rate": 0.3574108818011257,
+        "win_rate": 0.35724331926863573,
         "neutral_win_rate": 0.3633,
-        "edge": -0.0059,
-        "pnl_pct": -56.5936,
-        "avg_pnl_pct": -0.022
+        "edge": -0.0061,
+        "pnl_pct": -56.7748,
+        "avg_pnl_pct": -0.0221
       },
       "by_source": {
         "bot": {
@@ -2725,18 +2725,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2370,
+          "n": 2371,
           "tp": 704,
-          "sl": 1267,
+          "sl": 1268,
           "expired": 399,
-          "win_rate": 0.3571790969051243,
+          "win_rate": 0.35699797160243407,
           "neutral_win_rate": 0.3637,
-          "edge": -0.0065,
-          "pnl_pct": -52.7844,
+          "edge": -0.0067,
+          "pnl_pct": -52.9656,
           "avg_pnl_pct": -0.0223
         }
       },
       "last_trades": [
+        {
+          "id": "42f41b34cc",
+          "asset": "gold",
+          "asset_label": "Or (XAU/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 3660.5,
+          "take_profit": 3651.7,
+          "stop_loss": 3666.4,
+          "risk_reward": 1.49,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1812,
+          "pnl_gross_pct": -0.1612,
+          "duration_minutes": 5,
+          "close_price": 3666.4,
+          "created_at": "2026-12-21T09:36:06Z",
+          "closed_at": "2026-12-21T09:42:00Z",
+          "created_local": "21/12 10:36",
+          "expires_at": "2026-12-21T10:36:06Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 14.66 (0.40 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 48%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "09ef4a2ccb",
           "asset": "gold",
@@ -2986,42 +3020,6 @@
           "rationale": "Vente : tendance forte (ADX), marché meneur favorable, cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 15.48 (1.02 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 76%.",
           "news_context": "actualité à surveiller (score 2) : Microsoft CEO warns AI risks tipping the scales in favor of hackers",
           "manual_exit": null
-        },
-        {
-          "id": "7bc6ff1e4a",
-          "asset": "ethereum",
-          "asset_label": "Ethereum (ETH/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 1533.4,
-          "take_profit": 1524.4,
-          "stop_loss": 1539.7,
-          "risk_reward": 1.43,
-          "confidence": "fort",
-          "score": 7.07,
-          "criteria": [
-            "adx",
-            "corr",
-            "level",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.5069,
-          "pnl_gross_pct": 0.5869,
-          "duration_minutes": 37,
-          "close_price": 1524.4,
-          "created_at": "2026-12-21T00:16:23Z",
-          "closed_at": "2026-12-21T00:54:00Z",
-          "created_local": "21/12 01:16",
-          "expires_at": "2026-12-21T01:16:23Z",
-          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 14.99 (0.98 %), TP = 60 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 77%.",
-          "news_context": "actualité à surveiller (score 1) : If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like",
-          "manual_exit": null
         }
       ]
     },
@@ -3030,15 +3028,15 @@
       "label": "Tendance 15 min",
       "weight": 1.0,
       "stats": {
-        "n": 2821,
+        "n": 2822,
         "tp": 820,
-        "sl": 1495,
+        "sl": 1496,
         "expired": 506,
-        "win_rate": 0.3542116630669546,
+        "win_rate": 0.3540587219343696,
         "neutral_win_rate": 0.3664,
-        "edge": -0.0122,
-        "pnl_pct": -75.1474,
-        "avg_pnl_pct": -0.0266
+        "edge": -0.0123,
+        "pnl_pct": -75.3286,
+        "avg_pnl_pct": -0.0267
       },
       "by_source": {
         "bot": {
@@ -3075,18 +3073,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2604,
+          "n": 2605,
           "tp": 758,
-          "sl": 1381,
+          "sl": 1382,
           "expired": 465,
-          "win_rate": 0.3543712014960262,
-          "neutral_win_rate": 0.3667,
-          "edge": -0.0123,
-          "pnl_pct": -69.4619,
+          "win_rate": 0.3542056074766355,
+          "neutral_win_rate": 0.3668,
+          "edge": -0.0126,
+          "pnl_pct": -69.6431,
           "avg_pnl_pct": -0.0267
         }
       },
       "last_trades": [
+        {
+          "id": "42f41b34cc",
+          "asset": "gold",
+          "asset_label": "Or (XAU/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 3660.5,
+          "take_profit": 3651.7,
+          "stop_loss": 3666.4,
+          "risk_reward": 1.49,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1812,
+          "pnl_gross_pct": -0.1612,
+          "duration_minutes": 5,
+          "close_price": 3666.4,
+          "created_at": "2026-12-21T09:36:06Z",
+          "closed_at": "2026-12-21T09:42:00Z",
+          "created_local": "21/12 10:36",
+          "expires_at": "2026-12-21T10:36:06Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 14.66 (0.40 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 48%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "09ef4a2ccb",
           "asset": "gold",
@@ -3328,42 +3360,6 @@
           "created_local": "21/12 05:51",
           "expires_at": "2026-12-21T05:51:24Z",
           "rationale": "Vente : tendance forte (ADX), niveau clé favorable, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 408.5 (0.89 %), TP = 57 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 68%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
-        },
-        {
-          "id": "6062bb93fb",
-          "asset": "ethereum",
-          "asset_label": "Ethereum (ETH/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 1506.0,
-          "take_profit": 1496.2,
-          "stop_loss": 1512.5,
-          "risk_reward": 1.51,
-          "confidence": "fort",
-          "score": 7.25,
-          "criteria": [
-            "adx",
-            "corr",
-            "level",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": -0.2221,
-          "pnl_gross_pct": -0.1421,
-          "duration_minutes": 65,
-          "close_price": 1508.14,
-          "created_at": "2026-12-21T04:26:22Z",
-          "closed_at": "2026-12-21T05:31:27Z",
-          "created_local": "21/12 05:26",
-          "expires_at": "2026-12-21T05:26:22Z",
-          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 16.36 (1.09 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 67%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
         }
@@ -3374,15 +3370,15 @@
       "label": "Tendance 1 h",
       "weight": 1.0,
       "stats": {
-        "n": 2795,
+        "n": 2796,
         "tp": 812,
-        "sl": 1483,
+        "sl": 1484,
         "expired": 500,
-        "win_rate": 0.35381263616557734,
+        "win_rate": 0.35365853658536583,
         "neutral_win_rate": 0.3663,
-        "edge": -0.0125,
-        "pnl_pct": -73.3272,
-        "avg_pnl_pct": -0.0262
+        "edge": -0.0126,
+        "pnl_pct": -73.5084,
+        "avg_pnl_pct": -0.0263
       },
       "by_source": {
         "bot": {
@@ -3419,18 +3415,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2578,
+          "n": 2579,
           "tp": 750,
-          "sl": 1369,
+          "sl": 1370,
           "expired": 459,
-          "win_rate": 0.3539405379896177,
+          "win_rate": 0.35377358490566035,
           "neutral_win_rate": 0.3666,
-          "edge": -0.0127,
-          "pnl_pct": -67.6417,
-          "avg_pnl_pct": -0.0262
+          "edge": -0.0128,
+          "pnl_pct": -67.8229,
+          "avg_pnl_pct": -0.0263
         }
       },
       "last_trades": [
+        {
+          "id": "42f41b34cc",
+          "asset": "gold",
+          "asset_label": "Or (XAU/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 3660.5,
+          "take_profit": 3651.7,
+          "stop_loss": 3666.4,
+          "risk_reward": 1.49,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1812,
+          "pnl_gross_pct": -0.1612,
+          "duration_minutes": 5,
+          "close_price": 3666.4,
+          "created_at": "2026-12-21T09:36:06Z",
+          "closed_at": "2026-12-21T09:42:00Z",
+          "created_local": "21/12 10:36",
+          "expires_at": "2026-12-21T10:36:06Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 14.66 (0.40 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 48%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "09ef4a2ccb",
           "asset": "gold",
@@ -3672,42 +3702,6 @@
           "created_local": "21/12 05:51",
           "expires_at": "2026-12-21T05:51:24Z",
           "rationale": "Vente : tendance forte (ADX), niveau clé favorable, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 408.5 (0.89 %), TP = 57 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 68%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
-        },
-        {
-          "id": "6062bb93fb",
-          "asset": "ethereum",
-          "asset_label": "Ethereum (ETH/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 1506.0,
-          "take_profit": 1496.2,
-          "stop_loss": 1512.5,
-          "risk_reward": 1.51,
-          "confidence": "fort",
-          "score": 7.25,
-          "criteria": [
-            "adx",
-            "corr",
-            "level",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": -0.2221,
-          "pnl_gross_pct": -0.1421,
-          "duration_minutes": 65,
-          "close_price": 1508.14,
-          "created_at": "2026-12-21T04:26:22Z",
-          "closed_at": "2026-12-21T05:31:27Z",
-          "created_local": "21/12 05:26",
-          "expires_at": "2026-12-21T05:26:22Z",
-          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 16.36 (1.09 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 67%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
         }
@@ -3718,15 +3712,15 @@
       "label": "Force de tendance (ADX)",
       "weight": 1.0,
       "stats": {
-        "n": 2821,
+        "n": 2822,
         "tp": 820,
-        "sl": 1495,
+        "sl": 1496,
         "expired": 506,
-        "win_rate": 0.3542116630669546,
+        "win_rate": 0.3540587219343696,
         "neutral_win_rate": 0.3664,
-        "edge": -0.0122,
-        "pnl_pct": -75.1474,
-        "avg_pnl_pct": -0.0266
+        "edge": -0.0123,
+        "pnl_pct": -75.3286,
+        "avg_pnl_pct": -0.0267
       },
       "by_source": {
         "bot": {
@@ -3763,18 +3757,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2604,
+          "n": 2605,
           "tp": 758,
-          "sl": 1381,
+          "sl": 1382,
           "expired": 465,
-          "win_rate": 0.3543712014960262,
-          "neutral_win_rate": 0.3667,
-          "edge": -0.0123,
-          "pnl_pct": -69.4619,
+          "win_rate": 0.3542056074766355,
+          "neutral_win_rate": 0.3668,
+          "edge": -0.0126,
+          "pnl_pct": -69.6431,
           "avg_pnl_pct": -0.0267
         }
       },
       "last_trades": [
+        {
+          "id": "42f41b34cc",
+          "asset": "gold",
+          "asset_label": "Or (XAU/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 3660.5,
+          "take_profit": 3651.7,
+          "stop_loss": 3666.4,
+          "risk_reward": 1.49,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1812,
+          "pnl_gross_pct": -0.1612,
+          "duration_minutes": 5,
+          "close_price": 3666.4,
+          "created_at": "2026-12-21T09:36:06Z",
+          "closed_at": "2026-12-21T09:42:00Z",
+          "created_local": "21/12 10:36",
+          "expires_at": "2026-12-21T10:36:06Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 14.66 (0.40 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 48%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "09ef4a2ccb",
           "asset": "gold",
@@ -4018,42 +4046,6 @@
           "rationale": "Vente : tendance forte (ADX), niveau clé favorable, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 408.5 (0.89 %), TP = 57 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 68%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
-        },
-        {
-          "id": "6062bb93fb",
-          "asset": "ethereum",
-          "asset_label": "Ethereum (ETH/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 1506.0,
-          "take_profit": 1496.2,
-          "stop_loss": 1512.5,
-          "risk_reward": 1.51,
-          "confidence": "fort",
-          "score": 7.25,
-          "criteria": [
-            "adx",
-            "corr",
-            "level",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": -0.2221,
-          "pnl_gross_pct": -0.1421,
-          "duration_minutes": 65,
-          "close_price": 1508.14,
-          "created_at": "2026-12-21T04:26:22Z",
-          "closed_at": "2026-12-21T05:31:27Z",
-          "created_local": "21/12 05:26",
-          "expires_at": "2026-12-21T05:26:22Z",
-          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 16.36 (1.09 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 67%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -4062,14 +4054,14 @@
       "label": "VWAP",
       "weight": 0.75,
       "stats": {
-        "n": 2760,
+        "n": 2761,
         "tp": 807,
-        "sl": 1461,
+        "sl": 1462,
         "expired": 492,
-        "win_rate": 0.3558201058201058,
+        "win_rate": 0.35566328779197887,
         "neutral_win_rate": 0.3654,
-        "edge": -0.0096,
-        "pnl_pct": -64.4766,
+        "edge": -0.0097,
+        "pnl_pct": -64.6578,
         "avg_pnl_pct": -0.0234
       },
       "by_source": {
@@ -4107,18 +4099,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2545,
+          "n": 2546,
           "tp": 745,
-          "sl": 1349,
+          "sl": 1350,
           "expired": 451,
-          "win_rate": 0.3557784145176695,
+          "win_rate": 0.3556085918854415,
           "neutral_win_rate": 0.3657,
-          "edge": -0.0099,
-          "pnl_pct": -59.4075,
-          "avg_pnl_pct": -0.0233
+          "edge": -0.0101,
+          "pnl_pct": -59.5887,
+          "avg_pnl_pct": -0.0234
         }
       },
       "last_trades": [
+        {
+          "id": "42f41b34cc",
+          "asset": "gold",
+          "asset_label": "Or (XAU/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 3660.5,
+          "take_profit": 3651.7,
+          "stop_loss": 3666.4,
+          "risk_reward": 1.49,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1812,
+          "pnl_gross_pct": -0.1612,
+          "duration_minutes": 5,
+          "close_price": 3666.4,
+          "created_at": "2026-12-21T09:36:06Z",
+          "closed_at": "2026-12-21T09:42:00Z",
+          "created_local": "21/12 10:36",
+          "expires_at": "2026-12-21T10:36:06Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 14.66 (0.40 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 48%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "09ef4a2ccb",
           "asset": "gold",
@@ -4362,42 +4388,6 @@
           "rationale": "Vente : tendance forte (ADX), niveau clé favorable, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 408.5 (0.89 %), TP = 57 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 68%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
-        },
-        {
-          "id": "6062bb93fb",
-          "asset": "ethereum",
-          "asset_label": "Ethereum (ETH/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 1506.0,
-          "take_profit": 1496.2,
-          "stop_loss": 1512.5,
-          "risk_reward": 1.51,
-          "confidence": "fort",
-          "score": 7.25,
-          "criteria": [
-            "adx",
-            "corr",
-            "level",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": -0.2221,
-          "pnl_gross_pct": -0.1421,
-          "duration_minutes": 65,
-          "close_price": 1508.14,
-          "created_at": "2026-12-21T04:26:22Z",
-          "closed_at": "2026-12-21T05:31:27Z",
-          "created_local": "21/12 05:26",
-          "expires_at": "2026-12-21T05:26:22Z",
-          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 16.36 (1.09 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 67%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -4406,15 +4396,15 @@
       "label": "RSI",
       "weight": 1.0,
       "stats": {
-        "n": 2219,
+        "n": 2220,
         "tp": 661,
-        "sl": 1179,
+        "sl": 1180,
         "expired": 379,
-        "win_rate": 0.3592391304347826,
+        "win_rate": 0.3590439978272678,
         "neutral_win_rate": 0.365,
-        "edge": -0.0058,
-        "pnl_pct": -63.2153,
-        "avg_pnl_pct": -0.0285
+        "edge": -0.006,
+        "pnl_pct": -63.3965,
+        "avg_pnl_pct": -0.0286
       },
       "by_source": {
         "bot": {
@@ -4451,18 +4441,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2033,
+          "n": 2034,
           "tp": 606,
-          "sl": 1084,
+          "sl": 1085,
           "expired": 343,
-          "win_rate": 0.3585798816568047,
+          "win_rate": 0.358367829686576,
           "neutral_win_rate": 0.3653,
-          "edge": -0.0067,
-          "pnl_pct": -57.3367,
-          "avg_pnl_pct": -0.0282
+          "edge": -0.0069,
+          "pnl_pct": -57.5179,
+          "avg_pnl_pct": -0.0283
         }
       },
       "last_trades": [
+        {
+          "id": "42f41b34cc",
+          "asset": "gold",
+          "asset_label": "Or (XAU/USD)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 3660.5,
+          "take_profit": 3651.7,
+          "stop_loss": 3666.4,
+          "risk_reward": 1.49,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1812,
+          "pnl_gross_pct": -0.1612,
+          "duration_minutes": 5,
+          "close_price": 3666.4,
+          "created_at": "2026-12-21T09:36:06Z",
+          "closed_at": "2026-12-21T09:42:00Z",
+          "created_local": "21/12 10:36",
+          "expires_at": "2026-12-21T10:36:06Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 14.66 (0.40 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 48%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "09ef4a2ccb",
           "asset": "gold",
@@ -4712,42 +4736,6 @@
           "expires_at": "2026-12-21T03:11:33Z",
           "rationale": "Vente : tendance forte (ADX), marché meneur favorable, cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 15.48 (1.02 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 76%.",
           "news_context": "actualité à surveiller (score 2) : Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-          "manual_exit": null
-        },
-        {
-          "id": "7bc6ff1e4a",
-          "asset": "ethereum",
-          "asset_label": "Ethereum (ETH/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 1533.4,
-          "take_profit": 1524.4,
-          "stop_loss": 1539.7,
-          "risk_reward": 1.43,
-          "confidence": "fort",
-          "score": 7.07,
-          "criteria": [
-            "adx",
-            "corr",
-            "level",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "tp",
-          "pnl_pct": 0.5069,
-          "pnl_gross_pct": 0.5869,
-          "duration_minutes": 37,
-          "close_price": 1524.4,
-          "created_at": "2026-12-21T00:16:23Z",
-          "closed_at": "2026-12-21T00:54:00Z",
-          "created_local": "21/12 01:16",
-          "expires_at": "2026-12-21T01:16:23Z",
-          "rationale": "Vente : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 14.99 (0.98 %), TP = 60 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 77%.",
-          "news_context": "actualité à surveiller (score 1) : If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like",
           "manual_exit": null
         }
       ]
@@ -5802,40 +5790,6 @@
     }
   ],
   "open_signals": [
-    {
-      "id": "42f41b34cc",
-      "asset": "gold",
-      "asset_label": "Or (XAU/USD)",
-      "direction": "short",
-      "horizon": "1h",
-      "entry": 3660.5,
-      "take_profit": 3651.7,
-      "stop_loss": 3666.4,
-      "risk_reward": 1.49,
-      "confidence": "fort",
-      "score": 5.75,
-      "criteria": [
-        "adx",
-        "rsi",
-        "trend_15m",
-        "trend_1h",
-        "trend_5m",
-        "vwap"
-      ],
-      "source": "shadow",
-      "status": "open",
-      "pnl_pct": null,
-      "pnl_gross_pct": null,
-      "duration_minutes": null,
-      "close_price": null,
-      "created_at": "2026-12-21T09:36:06Z",
-      "closed_at": null,
-      "created_local": "21/12 10:36",
-      "expires_at": "2026-12-21T10:36:06Z",
-      "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 14.66 (0.40 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 48%.",
-      "news_context": "actualité calme sur les 2 dernières heures",
-      "manual_exit": null
-    },
     {
       "id": "9a3732eb25",
       "asset": "bitcoin",
@@ -7933,7 +7887,7 @@
       "trades réels : +0,04 R ± 0,18 R par trade avant frais sur 218 trades (0 R = hasard)",
       "orb : +0,35 R ± 0,19 R sur 235 trades éq. → poids ×1,40",
       "pdhl : +0,15 R ± 0,13 R sur 426 trades éq. → poids ×1,07",
-      "tranche 09h UTC : -0,20 R sur 184 trades éq. → évitée",
+      "tranche 09h UTC : -0,20 R sur 185 trades éq. → évitée",
       "tranche 12h UTC : -0,36 R sur 82 trades éq. → évitée",
       "tranche 18h UTC : -0,17 R sur 342 trades éq. → évitée",
       "tranche 19h UTC : -0,29 R sur 100 trades éq. → évitée",
@@ -7957,10 +7911,10 @@
       18,
       19
     ],
-    "sample": 4053,
+    "sample": 4054,
     "sample_by_source": {
       "bot": 217,
-      "shadow": 2604,
+      "shadow": 2605,
       "manual": 1,
       "backtest": 1231
     },
@@ -8065,12 +8019,12 @@
         "corr": 0.5
       },
       "sp500": {
-        "trend_5m": 0.969,
-        "trend_15m": 0.969,
-        "trend_1h": 0.969,
-        "adx": 0.969,
-        "vwap": 0.727,
-        "rsi": 0.971,
+        "trend_5m": 0.97,
+        "trend_15m": 0.97,
+        "trend_1h": 0.97,
+        "adx": 0.97,
+        "vwap": 0.728,
+        "rsi": 0.972,
         "macd": 1.0,
         "level": 1.0,
         "volume": 0.75,
@@ -8087,9 +8041,9 @@
           "trend_1h",
           "adx"
         ],
-        "n": 4052,
-        "n_eff": 3537.7,
-        "mean_r": 0.0263,
+        "n": 4053,
+        "n_eff": 3538.7,
+        "mean_r": 0.026,
         "margin_r": 0.0428,
         "multiplier": 1.0
       },
@@ -8097,9 +8051,9 @@
         "members": [
           "vwap"
         ],
-        "n": 3641,
-        "n_eff": 3245.8,
-        "mean_r": 0.0334,
+        "n": 3642,
+        "n_eff": 3246.8,
+        "mean_r": 0.0331,
         "margin_r": 0.0451,
         "multiplier": 1.0
       },
@@ -8107,9 +8061,9 @@
         "members": [
           "rsi"
         ],
-        "n": 3227,
-        "n_eff": 2801.9,
-        "mean_r": 0.0291,
+        "n": 3228,
+        "n_eff": 2802.9,
+        "mean_r": 0.0287,
         "margin_r": 0.0482,
         "multiplier": 1.0
       },
@@ -8181,8 +8135,8 @@
         "margin_r": 0.1769
       },
       "fantômes": {
-        "n": 2604,
-        "mean_r": 0.0339,
+        "n": 2605,
+        "mean_r": 0.0335,
         "margin_r": 0.0507
       },
       "backtest": {
@@ -8287,9 +8241,9 @@
     },
     "variants_z": 2.75,
     "promoted_variants": [],
-    "updated_at": "2026-12-21T09:51:13.376949+00:00",
+    "updated_at": "2026-12-21T09:56:06.835492+00:00",
     "context": {
-      "n": 3821,
+      "n": 3822,
       "features": {
         "adx": {
           "label": "force de tendance (ADX 15 min)",
@@ -8298,10 +8252,10 @@
               "label": "bas (< 27)",
               "lo": -1000000000.0,
               "hi": 27.15,
-              "n": 1272,
-              "n_eff": 1109.7,
-              "mean_r": -0.0948,
-              "margin_r": 0.0912,
+              "n": 1273,
+              "n_eff": 1110.7,
+              "mean_r": -0.0957,
+              "margin_r": 0.0911,
               "avoid": true
             },
             {
@@ -8332,16 +8286,16 @@
             {
               "label": "bas (< 59)",
               "lo": -1000000000.0,
-              "hi": 58.99,
-              "n": 1273,
-              "n_eff": 1143.2,
-              "mean_r": -0.0358,
+              "hi": 59.0,
+              "n": 1274,
+              "n_eff": 1144.2,
+              "mean_r": -0.0367,
               "margin_r": 0.0889,
               "avoid": false
             },
             {
               "label": "milieu (59 à 66)",
-              "lo": 58.99,
+              "lo": 59.0,
               "hi": 66.15,
               "n": 1274,
               "n_eff": 1111.4,
@@ -8367,21 +8321,21 @@
             {
               "label": "bas (< 0,85)",
               "lo": -1000000000.0,
-              "hi": 0.8499,
-              "n": 1164,
-              "n_eff": 1058.1,
-              "mean_r": -0.05,
-              "margin_r": 0.0941,
+              "hi": 0.85,
+              "n": 1165,
+              "n_eff": 1059.1,
+              "mean_r": -0.0488,
+              "margin_r": 0.094,
               "avoid": false
             },
             {
               "label": "milieu (0,85 à 1,48)",
-              "lo": 0.8499,
+              "lo": 0.85,
               "hi": 1.475,
               "n": 1165,
               "n_eff": 1034.7,
-              "mean_r": 0.0199,
-              "margin_r": 0.1039,
+              "mean_r": 0.0178,
+              "margin_r": 0.1038,
               "avoid": false
             },
             {
@@ -8403,10 +8357,10 @@
               "label": "bas (< 0,24)",
               "lo": -1000000000.0,
               "hi": 0.238,
-              "n": 1271,
-              "n_eff": 1136.9,
-              "mean_r": -0.0101,
-              "margin_r": 0.0885,
+              "n": 1272,
+              "n_eff": 1137.9,
+              "mean_r": -0.011,
+              "margin_r": 0.0884,
               "avoid": false
             },
             {
@@ -8438,10 +8392,10 @@
               "label": "bas (< 1,05)",
               "lo": -1000000000.0,
               "hi": 1.053,
-              "n": 1273,
-              "n_eff": 1150.7,
-              "mean_r": -0.0634,
-              "margin_r": 0.0857,
+              "n": 1274,
+              "n_eff": 1151.7,
+              "mean_r": -0.0642,
+              "margin_r": 0.0856,
               "avoid": false
             },
             {
@@ -8483,10 +8437,10 @@
               "label": "milieu (0,97 à 1,28)",
               "lo": 0.971,
               "hi": 1.282,
-              "n": 1110,
-              "n_eff": 951.3,
-              "mean_r": -0.0499,
-              "margin_r": 0.0995,
+              "n": 1111,
+              "n_eff": 952.3,
+              "mean_r": -0.051,
+              "margin_r": 0.0994,
               "avoid": false
             },
             {
@@ -8508,10 +8462,10 @@
               "label": "bas (< 0,45)",
               "lo": -1000000000.0,
               "hi": 0.4545,
-              "n": 1273,
-              "n_eff": 1110.3,
-              "mean_r": 0.0576,
-              "margin_r": 0.102,
+              "n": 1274,
+              "n_eff": 1111.3,
+              "mean_r": 0.0566,
+              "margin_r": 0.1019,
               "avoid": false
             },
             {
@@ -8553,10 +8507,10 @@
               "label": "milieu (0,07 à 0,12)",
               "lo": 0.0736,
               "hi": 0.1245,
-              "n": 1270,
-              "n_eff": 1124.5,
-              "mean_r": 0.0999,
-              "margin_r": 0.0908,
+              "n": 1271,
+              "n_eff": 1125.5,
+              "mean_r": 0.0989,
+              "margin_r": 0.0907,
               "avoid": false
             },
             {
@@ -8578,9 +8532,9 @@
               "label": "plus de 30 min avant l'ouverture US",
               "lo": -1000000000.0,
               "hi": -30.0,
-              "n": 1532,
-              "n_eff": 1364.0,
-              "mean_r": -0.0877,
+              "n": 1533,
+              "n_eff": 1365.0,
+              "mean_r": -0.0885,
               "margin_r": 0.0773,
               "avoid": true
             },
@@ -8613,10 +8567,10 @@
               "label": "lundi",
               "lo": 0,
               "hi": 1,
-              "n": 617,
-              "n_eff": 540.8,
-              "mean_r": -0.0845,
-              "margin_r": 0.1365,
+              "n": 618,
+              "n_eff": 541.8,
+              "mean_r": -0.0862,
+              "margin_r": 0.1363,
               "avoid": false
             },
             {
@@ -8688,16 +8642,16 @@
           "lo": -1000000000.0,
           "hi": 27.15,
           "label": "force de tendance (ADX 15 min) : bas (< 27)",
-          "mean_r": -0.0948,
-          "n": 1272
+          "mean_r": -0.0957,
+          "n": 1273
         },
         {
           "feature": "us_open_min",
           "lo": -1000000000.0,
           "hi": -30.0,
           "label": "minutes depuis l'ouverture américaine : plus de 30 min avant l'ouverture US",
-          "mean_r": -0.0877,
-          "n": 1532
+          "mean_r": -0.0885,
+          "n": 1533
         },
         {
           "feature": "weekday",
@@ -8711,30 +8665,30 @@
     },
     "exits": {
       "réels et en ombre": {
-        "n": 2591,
-        "current_net_r": -0.0579,
+        "n": 2592,
+        "current_net_r": -0.0584,
         "mfe_median": 0.874,
         "sl_reached": {
           "0.5": 545,
           "0.8": 318,
           "1.0": 222
         },
-        "n_sl": 1383,
+        "n_sl": 1384,
         "rules": {
           "0.5": {
-            "net_r": -0.0458,
+            "net_r": -0.0462,
             "diff_r": 0.0121,
             "margin_r": 0.0308,
             "better": false
           },
           "0.8": {
-            "net_r": -0.054,
+            "net_r": -0.0544,
             "diff_r": 0.004,
             "margin_r": 0.0243,
             "better": false
           },
           "1.0": {
-            "net_r": -0.0571,
+            "net_r": -0.0575,
             "diff_r": 0.0008,
             "margin_r": 0.0209,
             "better": false
@@ -8851,10 +8805,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-21T09:51:10Z",
+    "last_scan": "2026-12-21T09:56:04Z",
     "last_scan_note": "tranche évitée",
     "last_summary": "2026-12-20T23:06:37Z",
-    "last_track": "2026-12-21T09:51:10Z",
+    "last_track": "2026-12-21T09:56:04Z",
     "last_summary_day": "2026-12-20",
     "pc_down": 1794622543
   },
