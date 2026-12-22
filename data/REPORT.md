@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 22/12/2026 à 16:46 (Europe/Paris)._
+_Mis à jour le 22/12/2026 à 16:51 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 22/12/2026 à 16:46 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **35%** — hasard attendu 36%, avantage **-1%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-6.30 %** (brut -1.74 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2670** clôturés, 3 ouverts, taux de réussite 36% (hasard attendu 37%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2671** clôturés, 2 ouverts, taux de réussite 36% (hasard attendu 37%)
 
 ## Statistiques
 
@@ -114,18 +114,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2670 | 786 | 1413 | 471 | 36% | -0.024 % |
+| adx | 2671 | 787 | 1413 | 471 | 36% | -0.023 % |
 | corr | 316 | 98 | 168 | 50 | 37% | -0.005 % |
 | level | 277 | 78 | 133 | 66 | 37% | -0.047 % |
 | macd | 705 | 196 | 381 | 128 | 34% | +0.007 % |
-| orb | 170 | 58 | 70 | 42 | 45% | +0.144 % |
+| orb | 171 | 59 | 70 | 42 | 46% | +0.146 % |
 | pdhl | 316 | 106 | 150 | 60 | 41% | +0.062 % |
-| rsi | 2079 | 621 | 1113 | 345 | 36% | -0.027 % |
-| trend_15m | 2670 | 786 | 1413 | 471 | 36% | -0.024 % |
-| trend_1h | 2644 | 778 | 1401 | 465 | 36% | -0.023 % |
-| trend_5m | 2431 | 731 | 1297 | 403 | 36% | -0.019 % |
+| rsi | 2080 | 622 | 1113 | 345 | 36% | -0.027 % |
+| trend_15m | 2671 | 787 | 1413 | 471 | 36% | -0.023 % |
+| trend_1h | 2645 | 779 | 1401 | 465 | 36% | -0.023 % |
+| trend_5m | 2432 | 732 | 1297 | 403 | 36% | -0.019 % |
 | volume | 93 | 31 | 55 | 7 | 36% | -0.019 % |
-| vwap | 2611 | 773 | 1381 | 457 | 36% | -0.020 % |
+| vwap | 2612 | 774 | 1381 | 457 | 36% | -0.020 % |
 
 ### Fantômes par actif
 
@@ -136,7 +136,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | euro | 112 | 44 | 59 | 9 | 43% | -0.011 % |
 | gold | 844 | 261 | 367 | 216 | 42% | -0.010 % |
 | nasdaq | 867 | 220 | 538 | 109 | 29% | +0.012 % |
-| oil | 220 | 71 | 110 | 39 | 39% | -0.032 % |
+| oil | 221 | 72 | 110 | 39 | 40% | -0.030 % |
 | sp500 | 164 | 49 | 96 | 19 | 34% | -0.017 % |
 
 ## Derniers trades
@@ -187,7 +187,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | macd | 1.0 |
 | level | 1.0 |
 | volume | 0.75 |
-| orb | 1.391 |
+| orb | 1.404 |
 | pdhl | 1.259 |
 | corr | 0.5 |
 
@@ -196,9 +196,9 @@ Tranches horaires évitées (UTC) : [9, 10, 12, 18, 19]
 Corrections par actif :
 
 - bitcoin : {'macd': 0.763, 'pdhl': 0.982}
-- ethereum : {'trend_5m': 0.981, 'trend_15m': 0.981, 'trend_1h': 0.981, 'adx': 0.981, 'macd': 0.988, 'level': 0.972, 'pdhl': 0.629}
+- ethereum : {'trend_5m': 0.98, 'trend_15m': 0.98, 'trend_1h': 0.98, 'adx': 0.98, 'macd': 0.988, 'level': 0.972, 'pdhl': 0.629}
 - nasdaq : {'macd': 1.09, 'pdhl': 1.5}
-- sp500 : {'trend_5m': 0.938, 'trend_15m': 0.938, 'trend_1h': 0.938, 'adx': 0.938, 'vwap': 0.703, 'rsi': 0.954, 'pdhl': 0.943}
+- sp500 : {'trend_5m': 0.937, 'trend_15m': 0.937, 'trend_1h': 0.937, 'adx': 0.937, 'vwap': 0.702, 'rsi': 0.953, 'pdhl': 0.943}
 
 | Variante testée en fantôme | Trades | Gain net moyen | Statut |
 |---|---:|---:|---|
@@ -211,13 +211,13 @@ Corrections par actif :
 | nouvel actif : Bitcoin (BTC/USD) | 219 | -0.23 R | en test |
 | nouvel actif : Ethereum (ETH/USD) | 216 | -0.26 R | en test |
 | horizon ~3 h sur Or (XAU/USD) | 102 | +0.02 R | en test |
-| nouvel actif : Pétrole WTI (CL) | 220 | -0.08 R | en test |
+| nouvel actif : Pétrole WTI (CL) | 221 | -0.08 R | en test |
 | nouvel actif : Euro / dollar (6E) | 112 | -0.17 R | en test |
 
 Notes :
 
 - trades réels : +0,03 R ± 0,18 R par trade avant frais sur 220 trades (0 R = hasard)
-- orb : +0,35 R ± 0,19 R sur 236 trades éq. → poids ×1,39
+- orb : +0,35 R ± 0,19 R sur 237 trades éq. → poids ×1,40
 - pdhl : +0,23 R ± 0,13 R sur 441 trades éq. → poids ×1,26
 - tranche 09h UTC : -0,20 R sur 186 trades éq. → évitée
 - tranche 10h UTC : -0,24 R sur 129 trades éq. → évitée
