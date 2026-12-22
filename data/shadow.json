@@ -76,7 +76,7 @@
       "variant": "essai_ethereum",
       "exc": {
         "mfe": 1.1919,
-        "mae": 0.0758,
+        "mae": 0.4032,
         "armed": {
           "0.5": true,
           "0.8": true,
@@ -87,7 +87,7 @@
           "0.8": true,
           "1.0": true
         },
-        "last_ts": 1797924660
+        "last_ts": 1797924960
       }
     }
   },
@@ -177,7 +177,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797924060
+        "last_ts": 1797924360
       }
     }
   },
@@ -262,7 +262,7 @@
       "price_time": "2026-12-22T07:10:00Z",
       "variant": "hors_session",
       "exc": {
-        "mfe": 0.0544,
+        "mfe": 0.1004,
         "mae": 0.5983,
         "armed": {
           "0.5": false,
@@ -274,7 +274,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": 1797924060
+        "last_ts": 1797924360
       }
     }
   },
@@ -359,8 +359,8 @@
       "price_time": "2026-12-22T07:15:00Z",
       "variant": "hors_session",
       "exc": {
-        "mfe": 0.0795,
-        "mae": 0.0377,
+        "mfe": 0.1255,
+        "mae": 0.1297,
         "armed": {
           "0.5": false,
           "0.8": false,
@@ -371,7 +371,7 @@
           "0.8": false,
           "1.0": false
         },
-        "last_ts": null
+        "last_ts": 1797924360
       }
     }
   },
@@ -456,7 +456,7 @@
       "price_time": "2026-12-22T07:20:00Z",
       "variant": "hors_session",
       "exc": {
-        "mfe": 0.0,
+        "mfe": 0.021,
         "mae": 0.1008,
         "armed": {
           "0.5": false,
@@ -550,7 +550,22 @@
         "source": "essai 29"
       },
       "price_time": "2026-12-22T07:25:00Z",
-      "variant": "hors_session"
+      "variant": "hors_session",
+      "exc": {
+        "mfe": 0.1134,
+        "mae": 0.0,
+        "armed": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "be": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "last_ts": null
+      }
     }
   },
   {
@@ -623,7 +638,103 @@
         "us_open_min": -418.2,
         "weekday": 1
       },
-      "variant": "confiance_moyenne"
+      "variant": "confiance_moyenne",
+      "exc": {
+        "mfe": 0.5882,
+        "mae": 0.0,
+        "armed": {
+          "0.5": true,
+          "0.8": false,
+          "1.0": false
+        },
+        "be": {
+          "0.5": false,
+          "0.8": false,
+          "1.0": false
+        },
+        "last_ts": null
+      }
+    }
+  },
+  {
+    "id": "3aac54497a",
+    "asset": "nasdaq",
+    "asset_label": "Nasdaq 100 (NQ)",
+    "direction": "short",
+    "entry": 27939.75,
+    "take_profit": 27766.5,
+    "stop_loss": 27997.5,
+    "risk_reward": 3.0,
+    "confidence": "fort",
+    "score": 6.25,
+    "criteria": [
+      "adx",
+      "pdhl",
+      "trend_15m",
+      "trend_1h",
+      "trend_5m",
+      "vwap"
+    ],
+    "rationale": "Vente : tendance forte (ADX), cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 96.53 (0.35 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 43%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+    "news_context": "actualité à surveiller (score 1) : EU and UK suspend EV tariffs for two years to aid carmakers",
+    "created_at": "2026-12-22T07:36:25Z",
+    "expires_at": "2026-12-23T07:36:25Z",
+    "status": "open",
+    "closed_at": null,
+    "close_price": null,
+    "pnl_pct": null,
+    "pnl_gross_pct": null,
+    "duration_minutes": null,
+    "hourly_range": 96.53125,
+    "source": "shadow",
+    "horizon": "24h",
+    "horizon_minutes": 1440,
+    "meta": {
+      "tick": 0.25,
+      "details": {
+        "trend_5m": "EMA20 27991.51 / EMA50 28046.96 (5 min)",
+        "trend_15m": "EMA20 28055.03 / EMA50 28106.20",
+        "trend_1h": "prix vs EMA20 1 h 28100.20",
+        "adx": "ADX15 34.6 (+DI 8.3 / -DI 35.9)",
+        "vwap": "VWAP jour 28102.65",
+        "rsi": "RSI14 5 min 26.6",
+        "macd": "histogramme MACD -2.3924",
+        "level": "support - / résistance 28092.75",
+        "volume": "z-score volume -1.45",
+        "pdhl": "veille : haut 28342.25 / bas 27972.50",
+        "activity": "activité de l'heure 0.77× la moyenne"
+      },
+      "support": null,
+      "resistance": 28092.75,
+      "atr_5m": 23.195025942841482,
+      "atr_ratio": 0.8413693138657429,
+      "hourly_range_pct": 0.3455,
+      "adx_15m": 34.64423331286422,
+      "sigma_5m": 0.0004486891698295609,
+      "p_resolution": 0.43333333333333335,
+      "p_tp_neutral": 0.137,
+      "activity_ratio": 0.774,
+      "base_minutes": 5,
+      "ctx": {
+        "adx": 34.64,
+        "rsi_dir": 73.44,
+        "vwap_ext": 1.6875,
+        "ema_ext": 0.5362,
+        "atr_ratio": 0.841,
+        "activity": 0.774,
+        "range_pct": 0.3455,
+        "cost_r": 0.0726,
+        "us_open_min": -413.6,
+        "weekday": 1
+      },
+      "exit_override": {
+        "stop_x": 1.5,
+        "target_x": 3.0,
+        "minutes": 1440,
+        "source": "essai 29"
+      },
+      "price_time": "2026-12-22T07:30:00Z",
+      "variant": "hors_session"
     }
   }
 ]
