@@ -1,14 +1,14 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 24/12/2026 à 17:02 (Europe/Paris)._
+_Mis à jour le 24/12/2026 à 17:06 (Europe/Paris)._
 
 ## Vue d'ensemble
 
 - Trades clôturés : **224**
 - Taux de réussite cumulé (TP / (TP+SL)) : **34%** — hasard attendu 36%, avantage **-2%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-7.33 %** (brut -2.73 %)
-- Signaux ouverts : **3**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2703** clôturés, 10 ouverts, taux de réussite 36% (hasard attendu 37%)
+- Signaux ouverts : **4**
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2706** clôturés, 7 ouverts, taux de réussite 36% (hasard attendu 37%)
 
 ## Signaux ouverts
 
@@ -17,6 +17,7 @@ _Mis à jour le 24/12/2026 à 17:02 (Europe/Paris)._
 | 24/12 16:51 | Nasdaq 100 (NQ) | long | 28350.25 | 28582.0 | 28273.0 | fort | signaux du bot | 16:51 |
 | 24/12 16:56 | Nasdaq 100 (NQ) | long | 28355.75 | 28587.5 | 28278.5 | fort | signaux du bot | 16:56 |
 | 24/12 17:02 | Nasdaq 100 (NQ) | long | 28355.0 | 28565.5 | 28285.0 | fort | signaux du bot | 17:02 |
+| 24/12 17:06 | Nasdaq 100 (NQ) | long | 28349.0 | 28559.5 | 28279.0 | fort | signaux du bot | 17:06 |
 
 ## Statistiques
 
@@ -122,18 +123,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2703 | 797 | 1434 | 472 | 36% | -0.024 % |
-| corr | 318 | 99 | 169 | 50 | 37% | -0.004 % |
+| adx | 2706 | 797 | 1437 | 472 | 36% | -0.024 % |
+| corr | 319 | 99 | 170 | 50 | 37% | -0.004 % |
 | level | 277 | 78 | 133 | 66 | 37% | -0.047 % |
 | macd | 715 | 200 | 387 | 128 | 34% | +0.006 % |
 | orb | 172 | 59 | 71 | 42 | 45% | +0.144 % |
 | pdhl | 321 | 107 | 154 | 60 | 41% | +0.059 % |
-| rsi | 2106 | 628 | 1132 | 346 | 36% | -0.029 % |
-| trend_15m | 2703 | 797 | 1434 | 472 | 36% | -0.024 % |
-| trend_1h | 2677 | 789 | 1422 | 466 | 36% | -0.024 % |
-| trend_5m | 2463 | 741 | 1318 | 404 | 36% | -0.020 % |
+| rsi | 2109 | 628 | 1135 | 346 | 36% | -0.029 % |
+| trend_15m | 2706 | 797 | 1437 | 472 | 36% | -0.024 % |
+| trend_1h | 2680 | 789 | 1425 | 466 | 36% | -0.024 % |
+| trend_5m | 2466 | 741 | 1321 | 404 | 36% | -0.020 % |
 | volume | 99 | 35 | 57 | 7 | 38% | -0.009 % |
-| vwap | 2644 | 784 | 1402 | 458 | 36% | -0.021 % |
+| vwap | 2647 | 784 | 1405 | 458 | 36% | -0.021 % |
 
 ### Fantômes par actif
 
@@ -142,7 +143,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | bitcoin | 253 | 83 | 124 | 46 | 40% | -0.072 % |
 | ethereum | 224 | 67 | 124 | 33 | 35% | -0.152 % |
 | euro | 112 | 44 | 59 | 9 | 43% | -0.011 % |
-| gold | 846 | 261 | 368 | 217 | 41% | -0.010 % |
+| gold | 849 | 261 | 371 | 217 | 41% | -0.011 % |
 | nasdaq | 877 | 220 | 548 | 109 | 29% | +0.008 % |
 | oil | 226 | 73 | 114 | 39 | 39% | -0.033 % |
 | sp500 | 165 | 49 | 97 | 19 | 34% | -0.018 % |
@@ -206,7 +207,7 @@ Corrections par actif :
 - bitcoin : {'macd': 0.795, 'pdhl': 1.022}
 - ethereum : {'pdhl': 0.62}
 - nasdaq : {'macd': 1.021, 'pdhl': 1.5}
-- sp500 : {'trend_5m': 0.938, 'trend_15m': 0.938, 'trend_1h': 0.938, 'adx': 0.938, 'vwap': 0.703, 'rsi': 0.958, 'pdhl': 0.873}
+- sp500 : {'trend_5m': 0.94, 'trend_15m': 0.94, 'trend_1h': 0.94, 'adx': 0.94, 'vwap': 0.705, 'rsi': 0.961, 'pdhl': 0.873}
 
 | Variante testée en fantôme | Trades | Gain net moyen | Statut |
 |---|---:|---:|---|
@@ -240,7 +241,7 @@ Notes :
 - nasdaq, pdhl : +0,84 R contre +0,23 R en global sur 123 trades éq. → poids ×1,50 sur cet actif
 - sp500, tendance (trend_5m, trend_15m, trend_1h, adx) : -0,12 R contre +0,03 R en global sur 304 trades éq. → poids ×0,94 sur cet actif
 - sp500, vwap : -0,12 R contre +0,04 R en global sur 299 trades éq. → poids ×0,94 sur cet actif
-- sp500, rsi : -0,13 R contre +0,03 R en global sur 252 trades éq. → poids ×0,96 sur cet actif
+- sp500, rsi : -0,13 R contre +0,02 R en global sur 252 trades éq. → poids ×0,96 sur cet actif
 - sp500, pdhl : -0,22 R contre +0,23 R en global sur 40 trades éq. → poids ×0,70 sur cet actif
 - variante « indices le matin européen » en test : 218 trades, -0,25 R net, pas meilleure que les signaux réels
 - variante « horizon ~3 h » en test : 437 trades, -0,11 R net, pas meilleure que les signaux réels
