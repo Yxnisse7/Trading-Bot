@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:56:43.330149+01:00",
+  "updated_at": "2026-12-24T17:02:27.891589+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2356,7 +2356,7 @@
       "pnl_pct": -65.2423,
       "avg_pnl_pct": -0.0241
     },
-    "open": 2,
+    "open": 3,
     "open_shadow": 10
   },
   "by_source": {
@@ -2471,7 +2471,7 @@
         "pnl_pct": 6.9676,
         "avg_pnl_pct": 0.0079
       },
-      "open": 2,
+      "open": 3,
       "session_utc": [
         13,
         20
@@ -5814,6 +5814,40 @@
   ],
   "open_signals": [
     {
+      "id": "944208d64a",
+      "asset": "nasdaq",
+      "asset_label": "Nasdaq 100 (NQ)",
+      "direction": "long",
+      "horizon": "24h",
+      "entry": 28355.0,
+      "take_profit": 28565.5,
+      "stop_loss": 28285.0,
+      "risk_reward": 3.01,
+      "confidence": "fort",
+      "score": 5.75,
+      "criteria": [
+        "adx",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "bot",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-24T16:02:09Z",
+      "closed_at": null,
+      "created_local": "24/12 17:02",
+      "expires_at": "2026-12-25T16:02:09Z",
+      "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 117.00 (0.41 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 72%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+      "news_context": "actualité calme sur les 2 dernières heures",
+      "manual_exit": null
+    },
+    {
       "id": "38e0395ba1",
       "asset": "nasdaq",
       "asset_label": "Nasdaq 100 (NQ)",
@@ -8748,10 +8782,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-24T15:56:29Z",
+    "last_scan": "2026-12-24T16:02:09Z",
     "last_scan_note": "1 signal(aux)",
     "last_summary": "2026-12-23T23:06:32Z",
-    "last_track": "2026-12-24T15:56:29Z",
+    "last_track": "2026-12-24T16:02:09Z",
     "last_summary_day": "2026-12-23",
     "pc_down": 1794622543
   },
@@ -8777,7 +8811,7 @@
     "avg_win": 14.4,
     "avg_loss": -81.08,
     "open_positions": 0,
-    "skipped": 33,
+    "skipped": 34,
     "risky": 4
   },
   "stress": {
@@ -22494,23 +22528,18 @@
           "reason": null,
           "exit_ts": null,
           "exit": null,
-          "last": 3650.5,
+          "last": 3649.60009765625,
           "r_topstep": null,
           "r_bot": null
         }
       ],
-      "checked_hour": "2026-12-24T15:00:00Z",
+      "checked_hour": "2026-12-24T16:00:00Z",
       "n": 42,
       "mean_r": -0.0866,
       "live": false,
       "levels": {
         "kind": "channel",
         "points": [
-          [
-            1797912000,
-            3673.7,
-            3620.3
-          ],
           [
             1797915600,
             3669.3999,
@@ -22743,6 +22772,11 @@
           ],
           [
             1798120800,
+            3658.1001,
+            3581.6001
+          ],
+          [
+            1798124400,
             3658.1001,
             3581.6001
           ]
@@ -28931,7 +28965,7 @@
       "since": "2026-10-26T12:00:00Z",
       "trades": [],
       "live": true,
-      "checked_hour": "2026-12-24T15:45:00Z",
+      "checked_hour": "2026-12-24T16:00:00Z",
       "n": 0,
       "mean_r": null
     },
@@ -28987,7 +29021,7 @@
         }
       ],
       "live": false,
-      "checked_hour": "2026-12-24T15:00:00Z",
+      "checked_hour": "2026-12-24T16:00:00Z",
       "n": 3,
       "mean_r": 0.5712
     },
@@ -29232,7 +29266,7 @@
           "reason": null,
           "exit_ts": null,
           "exit": null,
-          "last": 1573.010009765625,
+          "last": 1577.0400390625,
           "r_topstep": null,
           "r_bot": null
         }
@@ -29246,7 +29280,7 @@
         "stop": 1524.33,
         "range": 65.61
       },
-      "checked_hour": "2026-12-24T15:00:00Z",
+      "checked_hour": "2026-12-24T16:00:00Z",
       "n": 15,
       "mean_r": -0.5205
     }
