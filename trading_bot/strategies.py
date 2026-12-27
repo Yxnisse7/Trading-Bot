@@ -59,6 +59,9 @@ SHADOW = {("donchian_1h", "bitcoin"): "2026-10-05T19:00:00Z",
           ("cassure_williams", "bitcoin"): "2026-10-14T14:00:00Z",  # prouvée à l'essai 30
           ("double7", "nasdaq"): "2026-10-26T12:00:00Z",      # essai 52 (seule cellule qui passe, de justesse)
           ("crabel_nr4", "gold"): "2026-11-09T00:00:00Z",     # essai 72 (robuste, non prouvé), choix de Yanisse
+          # essai 82 (28/12/2026) : les deux cellules qui passent, suivies en silence
+          ("donchian_1h_tendance", "bitcoin"): "2026-12-28T00:00:00Z",
+          ("williams_renfort", "bitcoin"): "2026-12-28T00:00:00Z",
           ("cassure_williams", "ethereum"): "2026-11-11T00:00:00Z"}  # essai 78 (passe, mais copie surtout le Bitcoin), choix de Yanisse
 # Envoyées en signaux réels sur Telegram (entrée, stop, sortie), en plus du suivi : (stratégie, actif) → date de début.
 # Le 14/10/2026, choix de Yanisse : les 4 stratégies prouvées à l'essai 24 (2014-2026, tous les contrôles, singes
@@ -90,9 +93,9 @@ LIVE_END = {("donchian_day", "gold"): "2026-10-13T19:30:00Z",
 # Jours de bougies rechargés pour le suivi, quand il en faut plus que les 8 jours habituels
 LAB_DAYS = {"noise_area": 30, "noise_area_v2": 30, "swing_w3": 45, "double7": 300, "crabel_nr4": 25}
 # Stratégies jour (moyenne 200 jours) : sur GitHub, bougies 1 h Yahoo sur 2 ans au lieu des bougies 5 min (60 jours max)
-DAILY_1H = {"double7"}
+DAILY_1H = {"double7", "donchian_1h_tendance"}
 # Positions gardées la nuit (pas de sortie forcée en fin de séance) : durée maximale en secondes, None si aucune
-OVERNIGHT = {"donchian_1h": None, "swing_w3": 5 * 86400, "nuit_asie": 9 * 3600, "cassure_williams": 86400,
+OVERNIGHT = {"donchian_1h": None, "donchian_1h_tendance": None, "williams_renfort": 86400, "swing_w3": 5 * 86400, "nuit_asie": 9 * 3600, "cassure_williams": 86400,
              "double7": 15 * 86400, "crabel_nr4": 23 * 3600}
 MIN_TRADES = {"news_breakout": 20}
 
@@ -517,6 +520,20 @@ def donchian_1h(candles: list[Candle], asset: str, entry_n: int = 20, exit_n: in
     return out
 
 
+def donchian_1h_tendance(candles: list[Candle], asset: str, days: int = 50) -> list[Trade]:
+    """Essai 82, D : `donchian_1h` gardé seulement dans le sens de la tendance : achat si la clôture de la veille
+    (00:00 UTC) est au-dessus de la moyenne des `days` dernières clôtures, vente si elle est en dessous."""
+    d = ind.resample(candles, 1440)
+    up = {d[i].ts: d[i - 1].close > sum(x.close for x in d[i - days:i]) / days for i in range(days, len(d))}
+    out = []
+    for t in donchian_1h(candles, asset):
+        trend = up.get(t.entry_ts // 86400 * 86400)
+        if trend is not None and trend == (t.direction == "long"):
+            t.strategy = "donchian_1h_tendance"
+            out.append(t)
+    return out
+
+
 def rsi2_1h(candles: list[Candle], asset: str) -> list[Trade]:
     h = ind.resample(candles, 60)
     closes = [x.close for x in h]
@@ -719,10 +736,30 @@ def crabel_nr4(s: _Series, asset: str, stretch_n: int = 10) -> list[Trade]:
     return out
 
 
+def williams_renfort(s: _Series, asset: str) -> list[Trade]:
+    """Essai 82, P : 2e unité ajoutée à une cassure Williams qui a touché +1 R. Entrée à l'ouverture de la bougie
+    suivante, stop au prix d'entrée d'origine, même sortie que le trade d'origine."""
+    out = []
+    for t in cassure_williams(s, asset):
+        i, j = bisect_left(s.ts, t.entry_ts), bisect_left(s.ts, t.exit_ts)
+        k = next((m + 1 for m in range(i, j) if s.c[m].high >= t.entry + t.risk), None)
+        if k is None or k >= j or s.c[k].open <= t.entry:
+            continue
+        e2 = s.c[k].open
+        px, end, why = max(t.exit, t.entry), t.exit_ts, t.reason
+        for m in range(k, j):
+            if s.c[m].low <= t.entry:
+                px, end, why = min(t.entry, s.c[m].open), s.ts[m], "stop"
+                break
+        out.append(Trade("williams_renfort", asset, "long", s.ts[k], end, e2, px, e2 - t.entry, why))
+    return out
+
+
 RUNNERS_5M = {"orb5": orb5, "orb30": orb30, "intraday_mom": intraday_mom, "noise_area": noise_area,
               "gap_fade": gap_fade, "london_breakout": london_breakout, "news_breakout": news_breakout,
               "noise_area_v2": noise_area_v2, "comex_orb": comex_orb, "nuit_asie": nuit_asie,
-              "cassure_williams": cassure_williams, "crabel_nr4": crabel_nr4}
+              "cassure_williams": cassure_williams, "crabel_nr4": crabel_nr4,
+              "williams_renfort": williams_renfort}
 def creux_repris_15m(candles: list[Candle], asset: str) -> list[Trade]:
     """Essai 15, S25 : creux cassé puis repris en 2 bougies 15 min, dans la tendance 1 h (règle de essai15.py)."""
     from . import essai15
@@ -744,7 +781,8 @@ def swing_w3(candles: list[Candle], asset: str) -> list[Trade]:
 
 RUNNERS_1H = {"donchian_1h": donchian_1h, "rsi2_1h": rsi2_1h, "pre_fomc": pre_fomc, "donchian_day": donchian_day,
               "donchian_15m_day": donchian_15m_day, "donchian_30m_day": donchian_30m_day, "creux_repris_15m": creux_repris_15m,
-              "swing_w3": swing_w3, "double7": double7}
+              "swing_w3": swing_w3, "double7": double7,
+              "donchian_1h_tendance": donchian_1h_tendance}
 
 
 def run_all(asset: str, candles: list[Candle], only: list[str] | None = None) -> list[Trade]:
