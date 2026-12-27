@@ -24,6 +24,9 @@ dépôt privé `Yxnisse7/trading-agent` : il n'est pas traité ici.
   « tu enlèves mon identifiant mais sans le truc avec l'historique git, je veux pas casser le truc,
   enlève juste ce qu'il y a en surface, fais pas de bêtise, le bot marche bien et c'est pas grave s'il
   reste dans l'historique ».
+- **Commits signés au nom de Yanisse** : avant tout commit, `git config user.name "Yxnisse7"` et
+  `git config user.email "216918451+Yxnisse7@users.noreply.github.com"` (adresse noreply GitHub,
+  jamais son vrai e-mail). Claude reste seulement en co-auteur (`Co-Authored-By`).
 - **Aucun vrai identifiant de chat Telegram** dans les fichiers publics (les tests utilisent des
   identifiants fictifs ; l'état stocke des empreintes).
 - **Personne d'autre ne doit pouvoir modifier la balance** (commandes réservées au propriétaire).
