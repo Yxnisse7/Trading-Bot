@@ -38,6 +38,11 @@ def horizon_label(minutes: int) -> str:
     return f"{minutes // 60} h" if minutes % 60 == 0 else f"{minutes} min"
 
 
+def short_horizon(minutes: int) -> str:
+    """Étiquette gardée dans `Signal.horizon` : « 24h »."""
+    return "".join(horizon_label(minutes).split())
+
+
 def round_to_tick(value: float, tick: float) -> float:
     if tick <= 0:
         return value
@@ -201,7 +206,7 @@ def widen_exits(sig: Signal, stop_x: float, target_x: float, minutes: int, tick:
     sig.take_profit = round_to_tick(sig.entry + sign * sl_dist * target_x, tick)
     sig.risk_reward = round(abs(sig.take_profit - sig.entry) / abs(sig.entry - sig.stop_loss), 2)
     sig.expires_at = iso(parse_iso(sig.created_at) + timedelta(minutes=minutes))
-    sig.horizon, sig.horizon_minutes = horizon_label(minutes).replace(" ", ""), minutes
+    sig.horizon, sig.horizon_minutes = short_horizon(minutes), minutes
     sig.meta["exit_override"] = {"stop_x": stop_x, "target_x": target_x, "minutes": minutes, "source": "essai 29"}
     sig.rationale += (f" Sortie élargie (essai 29) : stop {stop_x:g} fois plus large, objectif à {target_x:g} fois "
                       f"le stop, au plus tard {horizon_label(minutes)}.")

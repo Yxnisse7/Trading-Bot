@@ -28,11 +28,28 @@ def level(strategy: str, rs: list[float]) -> dict[str, Any] | None:
             "shadow": shadow, "state": state}
 
 
-def from_lab(lab: dict[str, Any]) -> list[dict[str, Any]]:
+def from_history(signals: list[Any]) -> dict[str, Any] | None:
+    """État du bot classique Nasdaq d'après data/history.json (sorties 24 h, frais compris). Les limites ont été
+    calculées avec un trade à la fois : les signaux émis alors qu'un autre était encore ouvert ne comptent pas."""
+    rs, free_at = [], ""
+    for s in sorted(signals, key=lambda s: s.created_at):
+        if s.source != "bot" or s.asset != "nasdaq" or s.horizon != "24h" or s.pnl_pct is None or not s.closed_at:
+            continue
+        risk = abs(s.entry - s.stop_loss) / s.entry * 100
+        if risk <= 0 or s.created_at < free_at:
+            continue
+        rs.append(s.pnl_pct / risk)
+        free_at = s.closed_at
+    return level("bot", rs) if rs else None
+
+
+def from_lab(lab: dict[str, Any], live_only: bool = False) -> list[dict[str, Any]]:
     """États des stratégies annoncées en réel, lus dans data/lab_shadow.json (trades clos et annoncés)."""
     out = []
     for rec in (lab or {}).values():
         strat = rec.get("strategy")
+        if live_only and not rec.get("live"):
+            continue
         rs = [t.get("r_bot") for t in sorted(rec.get("trades") or [], key=lambda t: t.get("entry_ts") or 0)
               if t.get("status") == "closed" and t.get("notified_entry") and t.get("r_bot") is not None]
         row = level(strat, rs) if rs else None

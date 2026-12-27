@@ -18,6 +18,7 @@ def _engine(tmp_path):
     eng.store = Store(tmp_path / "data", tmp_path / "docs")
     eng.agent_accounts({})                                   # crée la Simulation sur le nouveau magasin
     eng.portfolio.data["started_at"] = "2026-10-01T00:00:00Z"
+    eng.portfolio.data["balance"] = 100000.0                 # assez pour le lot minimal de chaque marché
     return eng
 
 

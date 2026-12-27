@@ -506,7 +506,7 @@
   document.querySelectorAll(".presets button").forEach((b) => b.addEventListener("click", () => applyPreset(b.dataset.p)));
   for (const id of ["#m-tp", "#m-sl"]) $(id).addEventListener("input", () => { preset = "custom"; document.querySelectorAll(".presets button").forEach((b) => b.setAttribute("aria-pressed", "false")); update(); });
 
-  // Même règle que portfolio.size_position : risque fixe au stop, plafond de levier, lot minimal imposé si besoin
+  // Même règle que portfolio.size_position : risque fixe au stop, plafond de levier, trade non pris si le lot minimal est trop gros
   function sizing(entry, stop) {
     const a = assetInfo(), pf = data && data.portfolio;
     if (!a || !pf || !a.lot_multiplier) return null;
@@ -581,7 +581,7 @@
       const why = [];
       if (sz.riskEff > sz.riskPct + 1e-9) why.push(`le lot minimal fait risquer ${Y.num(sz.riskEff, 1)}${Y.NB}% de la balance au lieu de ${Y.num(sz.riskPct, 0)}${Y.NB}%`);
       if (sz.overLev) why.push(`${Y.num(sz.lots, sz.lots % 1 ? 3 : 0)} ${esc(sz.label)} représente un levier de ×${Y.num(sz.lev, 1)}, au-delà du plafond de ×${Y.num(sz.maxLev, 0)}`);
-      warn.innerHTML = `<div class="note-box warn">${Y.I.warn}<span>Trade risqué, pris quand même : ${why.join(" ; ") || "lot minimal imposé"}.</span></div>`;
+      warn.innerHTML = `<div class="note-box warn">${Y.I.warn}<span>Trade trop gros pour la Simulation, qui ne le prendra pas : ${why.join(" ; ") || "lot minimal trop gros"}.</span></div>`;
     }
   }
 

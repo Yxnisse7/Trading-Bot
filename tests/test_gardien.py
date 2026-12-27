@@ -58,3 +58,10 @@ def test_annonce_proche_previent_sans_bloquer():
     assert "il y a 1 min" in gardien.news(ev, "gold", at + 60)
     assert gardien.news(ev, "gold", at - 3600) == ""
     assert gardien.news(ev, "bitcoin", at - 60) == ""
+
+
+def test_position_sans_sl_previent_sans_bloquer():
+    nu = NS(symbol="X", type=0, volume=0.05, price_open=4000.0, sl=0.0)
+    assert "1 position ouverte sans SL" in gardien.unprotected(MT5([nu]))
+    assert gardien.unprotected(MT5()) == ""
+    assert gardien.check(MT5([nu]), "X", tick(), INFO, 8.0, 0.01, 1000.0, NOW) == ""

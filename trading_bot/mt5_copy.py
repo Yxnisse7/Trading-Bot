@@ -3,7 +3,7 @@
 Le pont lit, toutes les 30 s, les signaux ouverts publiés par le bot sur le site (docs/live/<actif>.json) et les
 signaux réels du laboratoire (data/lab_shadow.json : creux repris sur le Nasdaq). Les prix du bot sont ceux des
 contrats à terme (Yahoo), un peu différents de ceux du CFD : on garde donc les **distances** du stop et de l'objectif,
-appliquées au prix du CFD au moment de la copie. Taille : 5 % du solde démo au stop (choix de Yanisse le 15/10/2026, 1 % avant). Un signal publié il y a plus de
+appliquées au prix du CFD au moment de la copie. Taille : RISK_PCT du solde démo au stop (2 % depuis le 26/10/2026, choix de Yanisse). Un signal publié il y a plus de
 15 min n'est plus copié. Sortie : stop et objectif chez le courtier, ou fermeture à l'expiration du signal, ou quand
 le bot le ferme. Compte démo seulement, magic 200001, règles d'arrêt de demo_rules.
 """
@@ -480,7 +480,8 @@ class Copier:
             self.journal("copie bloquée par le gardien", sens="achat" if long else "vente", prix=px, lot=lot,
                          note=f"{sym} {s['key']} : {blocked}")
             return {"status": f"gardien : {blocked}"}
-        warn = gardien.news(gardien.events(self.root), s["asset"], self.clock())
+        warn = " ; ".join(x for x in (gardien.news(gardien.events(self.root), s["asset"], self.clock()),
+                                      gardien.unprotected(self.mt5)) if x)
         req = {"action": self.mt5.TRADE_ACTION_DEAL, "symbol": sym, "volume": lot,
                "type": self.mt5.ORDER_TYPE_BUY if long else self.mt5.ORDER_TYPE_SELL, "price": px, "sl": sl, "tp": tp,
                "deviation": 50, "magic": MAGIC, "comment": s["key"][:COMMENT_MAX], "type_time": self.mt5.ORDER_TIME_GTC,

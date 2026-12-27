@@ -4,8 +4,8 @@ Règles :
 - la balance ne prend en compte que les trades ouverts APRÈS sa définition (aucune rétroactivité) ;
 - taille de position par risque fixe : perte au stop = `risk_pct` % de la balance courante,
   plafonnée par le levier maximal de l'actif ; lots arrondis au pas de l'actif ;
-- aucun trade n'est refusé : si la balance ne permet pas le lot minimal au risque demandé, le lot
-  minimal est pris quand même et le trade est marqué « risqué » (risque effectif et levier affichés) ;
+- si la balance ne permet pas le lot minimal au risque demandé (ou au levier maximal), le trade n'est pas pris et la
+  raison est gardée (audit du 27/12/2026 : le lot minimal imposé risquait jusqu'à 1 179 % du solde) ;
 - au dénouement : P&L = sens × (sortie − entrée) × multiplicateur × lots − coûts estimés (cost_pct × notionnel,
   plus deux fois les frais fixes par ordre de l'actif s'il en a) ;
 - mode comptant (`cash_only`, mode halal) : jamais plus que les liquidités disponibles (balance moins les
@@ -36,7 +36,9 @@ def size_position(balance: float, risk_pct: float, asset: AssetConfig, entry: fl
 
     `cash` (mode comptant) : liquidités disponibles, que la position ne peut pas dépasser."""
     stop_dist = abs(entry - stop)
-    if balance <= 0 or stop_dist <= 0 or asset.lot_multiplier <= 0:
+    if balance <= 0:
+        return {"lots": 0.0, "reason": "solde épuisé, nouvelle simulation à lancer avec /balance"}
+    if stop_dist <= 0 or asset.lot_multiplier <= 0:
         return {"lots": 0.0, "reason": "paramètres invalides"}
     risk_amount = balance * risk_pct / 100.0
     loss_per_lot = stop_dist * asset.lot_multiplier
@@ -53,22 +55,20 @@ def size_position(balance: float, risk_pct: float, asset: AssetConfig, entry: fl
     if lots > max_lots:
         lots = max_lots
         capped = True
-    warnings: list[str] = []
     if lots < asset.lot_min:
-        # Simulation : on prend toujours le trade, au lot minimal, en signalant le dépassement de risque.
-        lots = asset.lot_min
-        warnings.append(f"lot minimal {asset.lot_min:g} {asset.lot_label} imposé : risque au stop "
-                        f"{lots * loss_per_lot:.2f} au lieu de {risk_amount:.2f} visé")
-        if lots > max_lots:
-            warnings.append(f"levier ×{lots * notional_per_lot / balance:.1f} au-delà du plafond ×{asset.max_leverage:g}")
+        from .messages import num
+        if asset.lot_min * loss_per_lot > risk_amount:
+            why = f"risque {num(asset.lot_min * loss_per_lot)} au stop pour {num(risk_amount)} prévus"
+        else:
+            why = f"levier au-delà du plafond ×{asset.max_leverage:g}"
+        return {"lots": 0.0, "reason": f"lot minimal {asset.lot_min:g} {asset.lot_label} trop gros ({why})"}
     risk_eff = lots * loss_per_lot / balance * 100.0
-    risky = bool(warnings)
     notional = lots * notional_per_lot
     return {
         "lots": lots, "lot_label": asset.lot_label, "risk_amount": round(lots * loss_per_lot, 2),
         "risk_pct_effective": round(risk_eff, 3),
         "notional": round(notional, 2), "leverage": round(notional / balance, 2), "capped_by_leverage": capped,
-        "balance_at_open": round(balance, 2), "risky": risky, "warnings": warnings,
+        "balance_at_open": round(balance, 2), "risky": False, "warnings": [],
     }
 
 
@@ -89,7 +89,7 @@ class Portfolio:
             "risk_pct": risk_pct, "started_at": iso(when), "is_default": default,
             "open": {},        # id du signal → dimensionnement
             "history": [],     # trades clôturés appliqués à la balance
-            "skipped": [],     # trades impossibles à dimensionner (paramètres invalides uniquement)
+            "skipped": [],     # trades non pris, avec la raison (lot minimal trop gros, solde épuisé)
             "archives": [],    # simulations précédentes
             "updated_at": iso(when),
         }
@@ -226,7 +226,6 @@ class Portfolio:
             f"Risque par trade : {num(s['risk_pct'], 1)} % · positions ouvertes : {s['open_positions']} · trades risqués : {s['risky']}",
         ]
         if s["risky"]:
-            lines.append("⚠️ Trades risqués : avec cette balance, un seul micro-contrat dépasse souvent le levier maximal "
-                         "ou le risque visé. Le trade est pris quand même et signalé ; seule une balance plus grande "
-                         "les ferait disparaître.")
+            lines.append("⚠️ Trades risqués : anciens trades pris au lot minimal malgré un risque trop grand. "
+                         "Depuis le 27/12/2026, ces trades ne sont plus pris.")
         return "\n".join(lines)

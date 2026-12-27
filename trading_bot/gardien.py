@@ -10,6 +10,7 @@ Bloque (pas d'ordre) :
 - écart du courtier anormal : écart achat/vente supérieur à SPREAD_MAX fois la distance du stop ;
 - risque total ouvert sur le compte (toutes les positions, tous les robots) + ce trade au-dessus de RISK_MAX du solde.
 Prévient sans bloquer (ligne dans l'annonce Telegram) :
+- position ouverte sans SL (souvent un trade à la main) : son risque est inconnu et ne compte pas dans RISK_MAX ;
 - annonce économique forte pour ce marché dans les NEWS_BEFORE minutes qui viennent ou tombée depuis moins de
   NEWS_AFTER minutes. Essai 33 : éviter les annonces n'améliore pas les stratégies, mais l'ordre peut glisser ;
   si l'écart s'ouvre vraiment, c'est la règle de l'écart qui bloque.
@@ -50,6 +51,12 @@ def open_risk(mt5) -> float:
     for p in mt5.positions_get() or []:
         total += position_risk(p, mt5.symbol_info(p.symbol))
     return total
+
+
+def unprotected(mt5) -> str:
+    """Positions ouvertes sans SL : texte d'avertissement, ou ""."""
+    n = sum(1 for p in mt5.positions_get() or [] if float(getattr(p, "sl", 0) or 0) <= 0)
+    return f"{n} position{'s' if n > 1 else ''} ouverte{'s' if n > 1 else ''} sans SL, risque non compté" if n else ""
 
 
 def events(root: Path) -> list[dict[str, Any]]:

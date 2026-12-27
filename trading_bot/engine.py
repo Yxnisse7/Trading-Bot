@@ -29,8 +29,11 @@ from . import context as ctxmod
 from . import drift
 from .providers.http import ProviderError
 from .report import build_dashboard, build_report
+from . import signals
 from .signals import build_signal, round_to_tick
+from . import arret
 from . import bot_model
+from . import mt5_copy
 from . import pc_link
 from . import vix
 from . import taille
@@ -422,13 +425,22 @@ class Engine:
             return self._variant_block(asset.key, variant, horizon, all_sigs, now)
         return self._policy_block(asset.key, all_sigs, now, horizon=horizon)
 
+    @staticmethod
+    def _same_horizon(s: Signal, horizon: str) -> bool:
+        """Le signal vient-il du scan de cet horizon ? Les sorties élargies (signals.EXIT_OVERRIDE) changent l'étiquette
+        (« 24h » sur le Nasdaq) : sans cette équivalence, « un seul signal ouvert », le plafond du jour et le délai entre
+        deux signaux ne s'appliquaient plus au Nasdaq (14/10 au 27/12/2026, audit)."""
+        label = s.horizon or "1h"
+        wide = signals.EXIT_OVERRIDE.get(s.asset)
+        return label == horizon or bool(wide and label == signals.short_horizon(wide[2]))
+
     def _variant_block(self, asset_key: str, variant: str, horizon: str, all_sigs: list[Signal],
                        now: datetime) -> list[str]:
         """Contraintes d'une variante en test : les mêmes que pour un signal réel, sur ses propres fantômes."""
         today = now.astimezone(self.tz).date()
         # compteurs propres à la variante : les fantômes « faibles » ne doivent pas l'évincer
         mine = sorted((s for s in all_sigs if s.asset == asset_key and s.source == "shadow"
-                       and (s.meta or {}).get("variant") == variant and (s.horizon or "1h") == horizon),
+                       and (s.meta or {}).get("variant") == variant and self._same_horizon(s, horizon)),
                       key=lambda s: s.created_at)
         reasons = []
         if sum(1 for s in mine if parse_iso(s.created_at).astimezone(self.tz).date() == today) >= self.cfg.shadow_max_per_asset_per_day:
@@ -485,7 +497,7 @@ class Engine:
         visible = [s for s in all_sigs if s.asset == asset_key and s.source != "shadow"]
         # un trade arrêté à la main n'est plus qu'un suivi silencieux : il ne bloque pas un nouveau signal
         live = lambda s: s.status == "open" and not (s.meta or {}).get("manual_exit")  # noqa: E731
-        mine = sorted((s for s in visible if (s.horizon or "1h") == horizon), key=lambda s: s.created_at)
+        mine = sorted((s for s in visible if self._same_horizon(s, horizon)), key=lambda s: s.created_at)
         todays = [s for s in mine if parse_iso(s.created_at).astimezone(self.tz).date() == today]
         cap = self.cfg.max_signals_per_asset_per_day if horizon == "1h" else self.cfg.max_long_signals_per_asset_per_day
         if len(todays) >= cap:
@@ -1673,7 +1685,7 @@ class Engine:
                     if taille.line(t["taille_x"]):
                         lines.append(taille.line(t["taille_x"]))
                 lines.append("MT5 démo : copié tout seul par le pont du PC"
-                             + (" (au moins 0,05 lot)" if strat == "nuit_asie" else " (5 % du solde au SL)"))
+                             + (" (au moins 0,05 lot)" if strat == "nuit_asie" else f" ({msg.num(mt5_copy.RISK_PCT * 100, 0)} % du solde au SL)"))
                 lines.append(f"<i>{msg.esc(note)} Le bot ne passe aucun ordre réel.</i>")
                 if owner == "pc":
                     t["pc"] = True
@@ -1974,12 +1986,16 @@ class Engine:
         """Prévient sur Telegram quand le PC (pont MT5) ne donne plus signe de vie, puis quand il revient."""
         raw = os.environ.get(pc_link.VAR)
         st = self.store.state()
-        event, down = pc_link.watch(raw, now.timestamp(), st.get("pc_down"))
-        if down != st.get("pc_down"):
-            st["pc_down"] = down
+        event, down = pc_link.watch(raw, now.timestamp(), st.get("pc_down"),
+                                    st.get("pc_down_told"))
+        told = int(now.timestamp()) if event == "down" else st.get("pc_down_told") if down else None
+        if (down, told) != (st.get("pc_down"), st.get("pc_down_told")):
+            st["pc_down"], st["pc_down_told"] = down, told
             self.store.save_state(st)
         if event == "down":
-            since = datetime.fromtimestamp(down, ZoneInfo("Europe/Paris")).strftime("%H:%M")
+            at = datetime.fromtimestamp(down, ZoneInfo("Europe/Paris"))
+            long_ago = now.timestamp() - down >= 86400
+            since = at.strftime("le %d/%m à %H:%M" if long_ago else "%H:%M")
             notify(f"⚠️ <b>Le PC ne répond plus</b> depuis {since} (heure de Paris).\n"
                    "Le pont MT5 est arrêté : les trades démo ne sont plus copiés ni fermés par les règles. "
                    "Telegram, Topstep et la Simulation continuent depuis GitHub.\n"
@@ -1987,6 +2003,26 @@ class Engine:
         elif event == "up":
             notify("✅ <b>Le PC est revenu</b> : le pont MT5 tourne de nouveau.", html=True, silent=True)
         return event
+
+    def check_stop_rules(self, now: datetime) -> list[str]:
+        """Règles d'arrêt (arret.py) des stratégies en réel, bot classique compris, sans dépendre du PC : prévient sur
+        Telegram quand une stratégie passe à « surveiller » ou « ombre ». Rien n'est coupé tout seul."""
+        rows = arret.from_lab(self.store.lab_shadow(), live_only=True)
+        bot = arret.from_history(self.store.history())
+        if bot:
+            rows.append(bot)
+        st = self.store.state()
+        before = st.get("stop_rules") or {}
+        after = {r["strategy"]: r["state"] for r in rows}
+        rank = {"ok": 0, "surveiller": 1, "ombre": 2}
+        worse = [r for r in rows if rank[r["state"]] > rank.get(before.get(r["strategy"], "ok"), 0)]
+        if after != before:
+            st["stop_rules"] = after
+            self.store.save_state(st)
+        out = arret.lines(worse)
+        if out:
+            notify("<b>Règles d'arrêt</b>\n" + "\n".join(msg.esc(x) for x in out), html=True)
+        return out
 
     def tick(self, now: datetime | None = None) -> dict[str, Any]:
         """Un passage complet : commandes reçues, suivi des signaux ouverts, puis scan si l'intervalle est écoulé."""
@@ -2020,6 +2056,10 @@ class Engine:
             self.check_pc(now)
         except Exception:  # noqa: BLE001 — l'alerte de panne du PC ne doit jamais casser un passage
             log.exception("alerte de panne du PC")
+        try:
+            self.check_stop_rules(now)
+        except Exception:  # noqa: BLE001 — les règles d'arrêt ne doivent jamais casser un passage
+            log.exception("règles d'arrêt")
         st = self.store.state()
         last_scan = parse_iso(st["last_scan"]) if st.get("last_scan") else None
         new: list[Signal] = []
