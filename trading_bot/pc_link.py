@@ -26,7 +26,7 @@ WAIT = 15 * 60       # s après la bougie d'entrée : délai laissé au PC avant
 DOWN = 15 * 60       # s sans nouvelle du PC avant l'alerte « le PC ne répond plus » (11/11/2026 : mise à jour Windows
                      # la nuit, pont coupé 9 h sans que personne le sache)
 REPEAT = 86400       # s entre deux rappels tant que le PC reste arrêté (pont coupé 43 jours après une seule alerte)
-REPEAT_LONG = 7 * 86400   # s : un rappel par semaine seulement après une semaine d'arrêt
+REPEAT_END = 7 * 86400    # s : plus de rappel ensuite, l'arrêt est voulu (Yanisse, 27/12/2026 : PC laissé de côté pour l'instant)
 KEEP = 2 * 86400     # s : durée de vie des clés annoncées dans la variable
 # /propose : PC allumé, l'agent IA (Claude) du PC répond pour ces marchés (mt5_ask.py) et GitHub se tait (29/10/2026)
 PROPOSE_ASSETS = ("gold", "nasdaq", "bitcoin", "sp500", "ethereum")
@@ -90,7 +90,7 @@ def trades(raw: str | None) -> list[dict[str, Any]] | None:
 def watch(raw: str | None, now: float, down: int | None, told: int | None = None) -> tuple[str | None, int | None]:
     """Alerte de panne. `down` = heure du dernier signe de vie pour laquelle on a déjà prévenu (ou None).
     `told` = heure de la dernière alerte. Renvoie (événement, nouveau down) : « down » au début de la coupure puis en
-    rappel (chaque jour la 1re semaine, ensuite chaque semaine), « up » au retour, sinon None."""
+    rappel (chaque jour, la 1re semaine seulement), « up » au retour, sinon None."""
     ts, _ = decode(raw)
     if not ts:
         return None, down
@@ -99,6 +99,6 @@ def watch(raw: str | None, now: float, down: int | None, told: int | None = None
         return ("up", None) if down else (None, None)
     if DOWN <= age <= KEEP and down != ts:
         return "down", ts
-    if down == ts and now - (told or ts) >= (REPEAT if age <= REPEAT_LONG else REPEAT_LONG):
+    if down == ts and age <= REPEAT_END and now - (told or ts) >= REPEAT:
         return "down", ts
     return None, down
