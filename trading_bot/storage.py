@@ -136,6 +136,13 @@ class Store:
     def save_lab_shadow(self, data: dict[str, Any]) -> None:
         self._write(self.dir / "lab_shadow.json", data)
 
+    def tendance_longue(self) -> dict[str, Any]:
+        """Tendance longue Bitcoin et Ethereum suivie en silence (essai 82) : une ligne par jour."""
+        return self._read(self.dir / "tendance_longue.json", {})
+
+    def save_tendance_longue(self, data: dict[str, Any]) -> None:
+        self._write(self.dir / "tendance_longue.json", data)
+
     def trend_shadow(self) -> dict[str, Any]:
         """Momentum 12 mois suivi en ombre (essai 11) : poids annoncés chaque mois et résultat réel."""
         return self._read(self.dir / "trend_shadow.json", {})

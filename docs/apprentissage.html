@@ -50,6 +50,9 @@
   <h2 id="filtres" data-hint="testés sur les nouveaux trades avant d'être appliqués">Filtres testés</h2>
   <div class="card" id="filters"></div>
 
+  <h2 id="tendance" data-hint="Bitcoin et Ethereum, compte fictif de 1 000 $, aucun signal envoyé">Tendance longue en test</h2>
+  <div class="card" id="long-trend"></div>
+
   <h2 id="contexte" data-closed data-hint="résultat moyen par tranche de chaque mesure">Contexte des trades</h2>
   <div class="card" id="context"></div>
 
@@ -161,7 +164,17 @@
       : `<tr><td colspan="8" class="empty">Aucun backtest pour l'instant.</td></tr>`;
     renderStress(d.stress || {});
     renderSetups(d.setups || {}, d.assets || []);
+    renderLongTrend(d.tendance_longue || {});
     renderLab(d.strategies || {}, d.assets || [], d.lab_shadow || {}, d.drift || {});
+  }
+  // Essai 82 : tendance longue Bitcoin et Ethereum, notée une fois par jour
+  function renderLongTrend(t) {
+    const part = (k) => Y.num(((t.pos || {})[k] || 0) * 100, 0) + " %";
+    $("#long-trend").innerHTML = t.day ? `<div class="tbl"><table><thead><tr><th>Depuis le ${esc(new Date(t.since).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }))}</th><th class="num">Résultat</th><th class="num">Pire baisse</th></tr></thead><tbody>
+      <tr><td>Tendance longue</td><td class="num ${Y.tone(t.pct)}">${Y.pctv(t.pct, 2)}</td><td class="num">${Y.pctv(t.worst_pct, 2)}</td></tr>
+      <tr><td>Acheter et garder</td><td class="num ${Y.tone(t.hold_pct)}">${Y.pctv(t.hold_pct, 2)}</td><td class="num">${Y.pctv(t.hold_worst_pct, 2)}</td></tr></tbody></table></div>
+      <div class="muted" style="margin-top:10px">Position actuelle : <b>${part("bitcoin")}</b> de la moitié Bitcoin et <b>${part("ethereum")}</b> de la moitié Ethereum sont investis, le reste attend en dollars. Mise à jour une fois par jour, après minuit UTC. En test 2018-2026 : environ +14 % par an, pire baisse de 15 %, mais pas encore prouvé.</div>`
+      : `<div class="muted">La première position sera notée après minuit UTC.</div>`;
   }
   // Laboratoire : stratégie × actif, découverte (12 derniers mois) puis confirmation (année d'avant, jamais vue)
   function renderLab(lab, assets, shadow, drift) {

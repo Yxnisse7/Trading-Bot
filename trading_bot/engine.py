@@ -25,6 +25,7 @@ from .portfolio import Portfolio
 from .providers import calendar as calmod
 from .providers import market
 from .providers import news as newsmod
+from .providers import yahoo
 from . import context as ctxmod
 from . import drift
 from .providers.http import ProviderError
@@ -36,6 +37,7 @@ from . import bot_filters
 from . import bot_model
 from . import mt5_copy
 from . import pc_link
+from . import tendance_longue
 from . import vix
 from . import taille
 from .storage import Store
@@ -794,7 +796,6 @@ class Engine:
     # ------------------------------------------------------------ arrêt manuel
     def eur_rate(self) -> float | None:
         """Dollars par euro (EUR/USD), pour les montants en euros ; None si indisponible."""
-        from .providers import yahoo
         try:
             return yahoo.fetch_price("EURUSD=X")
         except ProviderError:
@@ -972,6 +973,7 @@ class Engine:
         dash["setups"] = self.store.setups()       # évaluation des setups (sans le détail des trades)
         dash["strategies"] = self.store.strategies()
         dash["lab_shadow"] = self.store.lab_shadow()
+        dash["tendance_longue"] = tendance_longue.summary(self.store.tendance_longue())
         dash["drift"] = self.store.drift()
         try:
             dash["agenda"] = self.agenda()
@@ -1456,6 +1458,16 @@ class Engine:
         if state is not None:
             self.store.save_drift(state)
         return state
+
+    def long_trend(self, now: datetime) -> bool:
+        """Essai 82 : une fois par jour, note la position de la tendance longue Bitcoin et Ethereum. Aucun message."""
+        data = self.store.tendance_longue()
+        if not all(k in self.cfg.assets for k in tendance_longue.ASSETS) or not tendance_longue.due(data, now.timestamp()):
+            return False
+        candles = {k: yahoo.fetch_candles(self.cfg.assets[k].yahoo_symbol, "1d", "10y") for k in tendance_longue.ASSETS}
+        fee = self.cfg.assets["bitcoin"].cost_pct / 100 / 2
+        self.store.save_tendance_longue(tendance_longue.update(data, candles, fee, now.timestamp()))
+        return True
 
     def lab_shadow(self, now: datetime | None = None) -> dict[str, Any]:
         """Rejoue, une fois par heure, les stratégies du laboratoire suivies en ombre (strategies.SHADOW) sur
@@ -2060,6 +2072,10 @@ class Engine:
             self.lab_shadow(now)
         except Exception:  # noqa: BLE001 — le suivi en ombre ne doit jamais casser un passage
             log.exception("laboratoire en ombre")
+        try:
+            self.long_trend(now)
+        except Exception:  # noqa: BLE001 — suivi en silence : ne doit jamais casser un passage
+            log.exception("tendance longue Bitcoin et Ethereum")
         try:
             self.agent_accounts()
         except Exception:  # noqa: BLE001 — les trades de l'agent ne doivent jamais casser un passage
