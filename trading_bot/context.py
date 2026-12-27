@@ -241,7 +241,13 @@ FILTERS = {
     "limites_jour_or": "or : 3 trades par jour au plus, arrêt après 2 pertes (essai 15)",
     "modele_arbres": "or et Nasdaq : bot appris (arbres), R prévu ≤ 0 (essai 25)",
     "vix_bond": "Nasdaq : pas de trade du bot le lendemain d'un bond du VIX de 10 % ou plus (essai 81)",
+    "contre_sens_jour": "Nasdaq : seulement dans le sens de la journée (essai 83, prouvé sur 2014-2026)",
+    "contre_tendance_50j": "Nasdaq : seulement dans le sens de la moyenne 50 jours (essai 83, piste)",
+    "vente_nasdaq": "Nasdaq : achats seulement (essai 83, piste)",
+    "sans_zone_de_bruit": "Nasdaq : seulement si la zone de bruit v2 est d'accord (essai 82, piste)",
 }
+# Jamais appliqués tout seuls : proposés à Yanisse. Seuls les signaux notés pour ce filtre (meta « filters_known ») comptent.
+ASK_FIRST = {"contre_sens_jour", "contre_tendance_50j", "vente_nasdaq", "sans_zone_de_bruit"}
 
 
 def day_limit_hit(asset_key: str, sigs: list[Signal], now: datetime, max_trades: int = 3, max_losses: int = 2) -> bool:
@@ -275,8 +281,9 @@ def filter_report(closed: list[Signal], cfg: Config, z: float | None = None) -> 
     base = [(s, r) for s, r in base if r is not None]
     out: dict[str, Any] = {}
     for key, label in FILTERS.items():
-        out_r = [r for s, r in base if key in (s.meta.get("filters") or [])]
-        kept = [r for s, r in base if key not in (s.meta.get("filters") or [])]
+        rows = [(s, r) for s, r in base if key not in ASK_FIRST or key in (s.meta.get("filters_known") or [])]
+        out_r = [r for s, r in rows if key in (s.meta.get("filters") or [])]
+        kept = [r for s, r in rows if key not in (s.meta.get("filters") or [])]
         mo = sum(out_r) / len(out_r) if out_r else None
         mk = sum(kept) / len(kept) if kept else None
         promoted = False
@@ -287,7 +294,8 @@ def filter_report(closed: list[Signal], cfg: Config, z: float | None = None) -> 
         out[key] = {"label": label, "n": len(kept) + len(out_r), "n_out": len(out_r), "n_kept": len(kept),
                     "mean_out_r": round(mo, 4) if mo is not None else None,
                     "mean_kept_r": round(mk, 4) if mk is not None else None,
-                    "missing": max(0, cfg.variant_min_trades - len(kept)), "promoted": promoted}
+                    "missing": max(0, cfg.variant_min_trades - len(kept)),
+                    "promoted": promoted and key not in ASK_FIRST, "ready": promoted and key in ASK_FIRST}
     return out
 
 

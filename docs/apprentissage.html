@@ -267,7 +267,7 @@
         const need = 100, prog = Math.min(100, v.n_kept / need * 100);
         return `<tr><td>${esc(v.label)}</td><td class="nowrap"><span class="var-bar"><i style="width:${prog.toFixed(0)}%"></i></span><span class="mono muted" style="font-size:12px">${v.n_kept} / ${need}</span></td>
           <td class="num ${Y.tone(v.mean_out_r)}">${v.n_out ? `${r2(v.mean_out_r)} <span class="muted">(${v.n_out})</span>` : '<span class="faint">aucun</span>'}</td><td class="num ${Y.tone(v.mean_kept_r)}">${v.n_kept ? r2(v.mean_kept_r) : '<span class="faint">n/a</span>'}</td>
-          <td>${v.promoted ? `<span class="pill up">appliqué</span>` : `<span class="pill">en test</span>`}</td></tr>`; }).join("")}</tbody></table></div>
+          <td>${v.promoted ? `<span class="pill up">appliqué</span>` : v.ready ? `<span class="pill up">prouvé, à décider</span>` : `<span class="pill">en test</span>`}</td></tr>`; }).join("")}</tbody></table></div>
       <div class="muted" style="margin-top:10px">Chaque signal réel qui tomberait sous un filtre est quand même envoyé, mais marqué. Le filtre ne s'applique que si, sur les trades marqués depuis sa mise en place (au moins 100 gardés et 20 écartés), les trades écartés font nettement pire (gain net après frais).</div>
       ${[hist("réels", "Trades réels passés"), hist("backtest", "Backtest")].filter(Boolean).map((t) => `<div class="muted" style="margin-top:6px">Ouverture US, pour information · ${t}.</div>`).join("")}`
       : `<div class="muted">Les filtres apparaissent au prochain passage du bot.</div>`;

@@ -88,7 +88,7 @@ def test_scan_marks_signals_and_applies_a_proven_filter(tmp_path, monkeypatch):
     eng = _engine(tmp_path, monkeypatch, now)
     real = eng.scan(now)
     nq = next(s for s in real if s.asset == "nasdaq")
-    assert nq.meta["filters"] == ["sans_ouverture_us"] and nq.meta["filters_checked"]
+    assert [k for k in nq.meta["filters"] if k not in ctxmod.ASK_FIRST] == ["sans_ouverture_us"] and nq.meta["filters_checked"]
     assert {"adx", "rsi_dir", "cost_r", "us_open_min", "weekday"} & set(nq.meta["ctx"])
     btc = next(s for s in real if s.asset == "bitcoin")
     assert btc.meta["filters"] == []

@@ -32,6 +32,7 @@ from .report import build_dashboard, build_report
 from . import signals
 from .signals import build_signal, round_to_tick
 from . import arret
+from . import bot_filters
 from . import bot_model
 from . import mt5_copy
 from . import pc_link
@@ -292,6 +293,9 @@ class Engine:
                         flags.append("bot_en_ombre")
                     if asset.key == "nasdaq" and vix.blocked(self.store.dir, now):
                         flags.append(vix.FLAG)     # essai 81 : lendemain d'un bond du VIX ≥ 10 %
+                    if asset.key == "nasdaq":
+                        hit, sig.meta["filters_known"] = self._bot_filters(asset, sig, candles, now)
+                        flags += hit               # essais 82 et 83 : notés seulement, jamais appliqués seuls
                     sig.meta["filters"] = flags
                     sig.meta["filters_checked"] = True
                     applied = [f for f in flags if f in promoted]
@@ -489,6 +493,18 @@ class Engine:
         self._record_shadow(sig, variant, all_sigs)
         log.info("%s : signal fantôme %s %s (id %s, %d critères)", asset.label, sig.direction, sig.entry, sig.id, sig.score and a.n_criteria)
         return sig
+
+    def _bot_filters(self, asset, sig: Signal, candles: list, now: datetime) -> tuple[list[str], list[str]]:
+        try:
+            hours = market.fetch_candles_1h_long(asset)
+        except (ProviderError, ValueError):
+            hours = []
+        zone = self.store.lab_shadow().get("noise_area_v2:nasdaq", {}).get("trades")
+        try:
+            return bot_filters.flags(sig.direction, sig.entry, now.timestamp(), candles, hours, zone)
+        except Exception:                                   # une mesure ratée ne doit jamais bloquer un signal
+            log.exception("filtres du bot Nasdaq non notés")
+            return [], []
 
     def _policy_block(self, asset_key: str, all_sigs: list[Signal], now: datetime, horizon: str = "1h") -> list[str]:
         """Raisons de ne pas chercher de signal sur cet actif pour cet horizon (liste vide = autorisé)."""

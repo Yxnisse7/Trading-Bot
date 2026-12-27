@@ -324,6 +324,9 @@ def learn(history: list[Signal], cfg: Config, current: dict[str, Any] | None = N
         if f["promoted"]:
             notes.append(f"filtre « {f['label']} » appliqué : trades écartés {_fmt_r(f['mean_out_r'])} net, "
                          f"gardés {_fmt_r(f['mean_kept_r'])}")
+        elif f.get("ready"):
+            notes.append(f"filtre « {f['label']} » prouvé en direct, à décider : trades écartés {_fmt_r(f['mean_out_r'])} "
+                         f"net, gardés {_fmt_r(f['mean_kept_r'])}")
     for gname, e in exits.items():
         for x, rule in e["rules"].items():
             if rule["better"]:
