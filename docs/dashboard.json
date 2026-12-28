@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T03:16:59.147776+01:00",
+  "updated_at": "2026-12-28T03:21:45.529022+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2393,7 +2393,7 @@
       "avg_pnl_pct": -0.0262
     },
     "open": 0,
-    "open_shadow": 0
+    "open_shadow": 1
   },
   "by_source": {
     "bot": {
@@ -5839,7 +5839,42 @@
       ]
     }
   ],
-  "open_signals": [],
+  "open_signals": [
+    {
+      "id": "b6157da48c",
+      "asset": "bitcoin",
+      "asset_label": "Bitcoin (BTC/USD)",
+      "direction": "short",
+      "horizon": "1h",
+      "entry": 48607.0,
+      "take_profit": 48377.0,
+      "stop_loss": 48760.0,
+      "risk_reward": 1.5,
+      "confidence": "fort",
+      "score": 5.75,
+      "criteria": [
+        "adx",
+        "level",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-28T02:21:36Z",
+      "closed_at": null,
+      "created_local": "28/12 03:21",
+      "expires_at": "2026-12-28T03:21:36Z",
+      "rationale": "Vente : tendance forte (ADX), niveau clé favorable, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 383.6 (0.79 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 87%.",
+      "news_context": "actualité à surveiller (score 2) : Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "manual_exit": null
+    }
+  ],
   "recent_trades": [
     {
       "id": "1728d0a87c",
@@ -8393,7 +8428,7 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-28T02:16:49Z",
+    "last_scan": "2026-12-28T02:21:36Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-27T23:06:22Z",
     "last_track": "2026-12-26T07:51:24Z",
@@ -28623,16 +28658,16 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-12-28T02:00:00Z",
+      "checked_hour": "2026-12-28T02:15:00Z",
       "n": 28,
       "mean_r": -0.199,
       "levels": {
         "kind": "level",
         "from": 1798416000,
         "to": 1798502400,
-        "level": 49826.7598,
+        "level": 49926.3477,
         "stop": 49229.9414,
-        "range": 1193.6367
+        "range": 1392.8125
       }
     },
     "double7:nasdaq": {
