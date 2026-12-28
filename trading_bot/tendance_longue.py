@@ -59,6 +59,15 @@ def _day(ts: int) -> str:
     return datetime.fromtimestamp(ts, timezone.utc).date().isoformat()
 
 
+def fill(daily: list[Candle], hourly: list[Candle]) -> list[Candle]:
+    """Yahoo laisse la journée qui vient de finir vide pendant plusieurs heures (vu le 28/12/2026) : elle est
+    complétée avec la bougie 1 h de 23:00 UTC, qui finit à la même minute."""
+    known = {c.ts for c in daily}
+    extra = [Candle(c.ts // DAY * DAY, c.close, c.close, c.close, c.close, 0.0) for c in hourly
+             if c.ts % DAY == DAY - 3600 and c.ts // DAY * DAY not in known]
+    return sorted(daily + extra, key=lambda c: c.ts)
+
+
 def due(data: dict[str, Any], now: float) -> bool:
     """La dernière journée finie n'est pas encore notée."""
     last = _day(int(now - WAIT) // DAY * DAY - DAY)

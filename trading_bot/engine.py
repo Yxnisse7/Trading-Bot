@@ -1464,7 +1464,11 @@ class Engine:
         data = self.store.tendance_longue()
         if not all(k in self.cfg.assets for k in tendance_longue.ASSETS) or not tendance_longue.due(data, now.timestamp()):
             return False
-        candles = {k: yahoo.fetch_candles(self.cfg.assets[k].yahoo_symbol, "1d", "10y") for k in tendance_longue.ASSETS}
+        candles = {}
+        for k in tendance_longue.ASSETS:
+            symbol = self.cfg.assets[k].yahoo_symbol
+            candles[k] = tendance_longue.fill(yahoo.fetch_candles(symbol, "1d", "10y"),
+                                              yahoo.fetch_candles(symbol, "1h", "1mo"))
         fee = self.cfg.assets["bitcoin"].cost_pct / 100 / 2
         self.store.save_tendance_longue(tendance_longue.update(data, candles, fee, now.timestamp()))
         return True

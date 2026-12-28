@@ -43,3 +43,11 @@ def test_compte_fictif_jour_par_jour():
     assert b["value"] == pytest.approx(1000 * (1 + net), abs=1e-3)
     s = tl.summary(once)
     assert s["days"] == 39 and s["worst_pct"] <= 0 and tl.summary({}) == {}
+
+
+def test_journee_vide_chez_yahoo():
+    full = walk(1, 5)
+    hours = [Candle(full[3].ts + h * 3600, 50.0 + h, 50.0 + h, 50.0 + h, 50.0 + h, 0.0) for h in range(24)]
+    got = tl.fill(full[:3] + full[4:], hours)
+    assert [c.ts for c in got] == [c.ts for c in full] and got[3].close == 73.0
+    assert tl.fill(full, hours) == full                                # la bougie du jour garde la priorité
