@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:06:20.750548+01:00",
+  "updated_at": "2026-12-28T09:11:59.331301+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2382,18 +2382,18 @@
       "avg_pnl_pct": -0.0369
     },
     "shadow": {
-      "n": 2750,
+      "n": 2751,
       "tp": 802,
-      "sl": 1463,
+      "sl": 1464,
       "expired": 485,
-      "win_rate": 0.354083885209713,
+      "win_rate": 0.353927625772286,
       "neutral_win_rate": 0.366,
-      "edge": -0.0119,
-      "pnl_pct": -73.2936,
-      "avg_pnl_pct": -0.0267
+      "edge": -0.0121,
+      "pnl_pct": -74.0206,
+      "avg_pnl_pct": -0.0269
     },
     "open": 0,
-    "open_shadow": 2
+    "open_shadow": 1
   },
   "by_source": {
     "bot": {
@@ -2430,15 +2430,15 @@
       "avg_pnl_pct": 0.0
     },
     "shadow": {
-      "n": 2750,
+      "n": 2751,
       "tp": 802,
-      "sl": 1463,
+      "sl": 1464,
       "expired": 485,
-      "win_rate": 0.354083885209713,
+      "win_rate": 0.353927625772286,
       "neutral_win_rate": 0.366,
-      "edge": -0.0119,
-      "pnl_pct": -73.2936,
-      "avg_pnl_pct": -0.0267
+      "edge": -0.0121,
+      "pnl_pct": -74.0206,
+      "avg_pnl_pct": -0.0269
     }
   },
   "by_horizon": {
@@ -2696,15 +2696,15 @@
         "avg_pnl_pct": 0.0
       },
       "shadow": {
-        "n": 226,
+        "n": 227,
         "tp": 73,
-        "sl": 114,
+        "sl": 115,
         "expired": 39,
-        "win_rate": 0.39037433155080214,
-        "neutral_win_rate": 0.4179,
-        "edge": -0.0275,
-        "pnl_pct": -7.4612,
-        "avg_pnl_pct": -0.033
+        "win_rate": 0.3882978723404255,
+        "neutral_win_rate": 0.4178,
+        "edge": -0.0295,
+        "pnl_pct": -8.1882,
+        "avg_pnl_pct": -0.0361
       },
       "open": 0,
       "session_utc": [
@@ -2770,15 +2770,15 @@
       "label": "Tendance 5 min",
       "weight": 1.0,
       "stats": {
-        "n": 2716,
+        "n": 2717,
         "tp": 804,
-        "sl": 1459,
+        "sl": 1460,
         "expired": 453,
-        "win_rate": 0.35528060097216085,
+        "win_rate": 0.3551236749116608,
         "neutral_win_rate": 0.3621,
-        "edge": -0.0068,
-        "pnl_pct": -63.1601,
-        "avg_pnl_pct": -0.0233
+        "edge": -0.007,
+        "pnl_pct": -63.8871,
+        "avg_pnl_pct": -0.0235
       },
       "by_source": {
         "bot": {
@@ -2815,18 +2815,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2507,
+          "n": 2508,
           "tp": 746,
-          "sl": 1346,
+          "sl": 1347,
           "expired": 415,
-          "win_rate": 0.3565965583173996,
+          "win_rate": 0.356426182513139,
           "neutral_win_rate": 0.3628,
-          "edge": -0.0062,
-          "pnl_pct": -56.7854,
-          "avg_pnl_pct": -0.0227
+          "edge": -0.0064,
+          "pnl_pct": -57.5124,
+          "avg_pnl_pct": -0.0229
         }
       },
       "last_trades": [
+        {
+          "id": "492305e2bb",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 81.78,
+          "take_profit": 82.09,
+          "stop_loss": 81.58,
+          "risk_reward": 1.55,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.727,
+          "pnl_gross_pct": -0.697,
+          "duration_minutes": 5,
+          "close_price": 81.21,
+          "created_at": "2026-12-28T08:06:07Z",
+          "closed_at": "2026-12-28T08:11:41Z",
+          "created_local": "28/12 09:06",
+          "expires_at": "2026-12-28T09:06:07Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.51 (0.62 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "6d078a92d1",
           "asset": "bitcoin",
@@ -3068,41 +3102,6 @@
           "created_local": "26/12 07:01",
           "expires_at": "2026-12-26T07:01:58Z",
           "rationale": "Vente : tendance forte (ADX), cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 427.9 (0.87 %), TP = 55 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 72%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
-        },
-        {
-          "id": "d9630fd7a9",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 49048.0,
-          "take_profit": 48783.0,
-          "stop_loss": 49225.0,
-          "risk_reward": 1.5,
-          "confidence": "fort",
-          "score": 6.69,
-          "criteria": [
-            "adx",
-            "pdhl",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": -0.0223,
-          "pnl_gross_pct": 0.0377,
-          "duration_minutes": 60,
-          "close_price": 49029.52,
-          "created_at": "2026-12-26T05:01:41Z",
-          "closed_at": "2026-12-26T06:01:58Z",
-          "created_local": "26/12 06:01",
-          "expires_at": "2026-12-26T06:01:41Z",
-          "rationale": "Vente : tendance forte (ADX), cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 442.2 (0.90 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 66%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
         }
@@ -3113,15 +3112,15 @@
       "label": "Tendance 15 min",
       "weight": 1.0,
       "stats": {
-        "n": 2977,
+        "n": 2978,
         "tp": 864,
-        "sl": 1587,
+        "sl": 1588,
         "expired": 526,
-        "win_rate": 0.3525091799265606,
+        "win_rate": 0.3523654159869494,
         "neutral_win_rate": 0.3653,
-        "edge": -0.0128,
-        "pnl_pct": -81.5446,
-        "avg_pnl_pct": -0.0274
+        "edge": -0.0129,
+        "pnl_pct": -82.2716,
+        "avg_pnl_pct": -0.0276
       },
       "by_source": {
         "bot": {
@@ -3158,18 +3157,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2750,
+          "n": 2751,
           "tp": 802,
-          "sl": 1463,
+          "sl": 1464,
           "expired": 485,
-          "win_rate": 0.354083885209713,
+          "win_rate": 0.353927625772286,
           "neutral_win_rate": 0.366,
-          "edge": -0.0119,
-          "pnl_pct": -73.2936,
-          "avg_pnl_pct": -0.0267
+          "edge": -0.0121,
+          "pnl_pct": -74.0206,
+          "avg_pnl_pct": -0.0269
         }
       },
       "last_trades": [
+        {
+          "id": "492305e2bb",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 81.78,
+          "take_profit": 82.09,
+          "stop_loss": 81.58,
+          "risk_reward": 1.55,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.727,
+          "pnl_gross_pct": -0.697,
+          "duration_minutes": 5,
+          "close_price": 81.21,
+          "created_at": "2026-12-28T08:06:07Z",
+          "closed_at": "2026-12-28T08:11:41Z",
+          "created_local": "28/12 09:06",
+          "expires_at": "2026-12-28T09:06:07Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.51 (0.62 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "6d078a92d1",
           "asset": "bitcoin",
@@ -3410,41 +3443,6 @@
           "created_local": "26/12 08:16",
           "expires_at": "2026-12-26T08:16:32Z",
           "rationale": "Vente : tendance forte (ADX), niveau clé favorable, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 411.4 (0.84 %), TP = 56 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 57%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
-        },
-        {
-          "id": "a68ec1d886",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 48966.0,
-          "take_profit": 48732.0,
-          "stop_loss": 49137.0,
-          "risk_reward": 1.37,
-          "confidence": "fort",
-          "score": 6.69,
-          "criteria": [
-            "adx",
-            "pdhl",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.0017,
-          "pnl_gross_pct": 0.0617,
-          "duration_minutes": 64,
-          "close_price": 48935.81,
-          "created_at": "2026-12-26T06:01:58Z",
-          "closed_at": "2026-12-26T07:06:43Z",
-          "created_local": "26/12 07:01",
-          "expires_at": "2026-12-26T07:01:58Z",
-          "rationale": "Vente : tendance forte (ADX), cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 427.9 (0.87 %), TP = 55 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 72%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
         }
@@ -3455,15 +3453,15 @@
       "label": "Tendance 1 h",
       "weight": 1.0,
       "stats": {
-        "n": 2951,
+        "n": 2952,
         "tp": 856,
-        "sl": 1575,
+        "sl": 1576,
         "expired": 520,
-        "win_rate": 0.3521184697655286,
+        "win_rate": 0.3519736842105263,
         "neutral_win_rate": 0.3652,
-        "edge": -0.0131,
-        "pnl_pct": -79.7244,
-        "avg_pnl_pct": -0.027
+        "edge": -0.0132,
+        "pnl_pct": -80.4514,
+        "avg_pnl_pct": -0.0273
       },
       "by_source": {
         "bot": {
@@ -3500,18 +3498,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2724,
+          "n": 2725,
           "tp": 794,
-          "sl": 1451,
+          "sl": 1452,
           "expired": 479,
-          "win_rate": 0.3536748329621381,
-          "neutral_win_rate": 0.3658,
-          "edge": -0.0121,
-          "pnl_pct": -71.4734,
-          "avg_pnl_pct": -0.0262
+          "win_rate": 0.3535173642030276,
+          "neutral_win_rate": 0.3659,
+          "edge": -0.0124,
+          "pnl_pct": -72.2004,
+          "avg_pnl_pct": -0.0265
         }
       },
       "last_trades": [
+        {
+          "id": "492305e2bb",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 81.78,
+          "take_profit": 82.09,
+          "stop_loss": 81.58,
+          "risk_reward": 1.55,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.727,
+          "pnl_gross_pct": -0.697,
+          "duration_minutes": 5,
+          "close_price": 81.21,
+          "created_at": "2026-12-28T08:06:07Z",
+          "closed_at": "2026-12-28T08:11:41Z",
+          "created_local": "28/12 09:06",
+          "expires_at": "2026-12-28T09:06:07Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.51 (0.62 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "6d078a92d1",
           "asset": "bitcoin",
@@ -3752,41 +3784,6 @@
           "created_local": "26/12 08:16",
           "expires_at": "2026-12-26T08:16:32Z",
           "rationale": "Vente : tendance forte (ADX), niveau clé favorable, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 411.4 (0.84 %), TP = 56 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 57%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
-        },
-        {
-          "id": "a68ec1d886",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 48966.0,
-          "take_profit": 48732.0,
-          "stop_loss": 49137.0,
-          "risk_reward": 1.37,
-          "confidence": "fort",
-          "score": 6.69,
-          "criteria": [
-            "adx",
-            "pdhl",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.0017,
-          "pnl_gross_pct": 0.0617,
-          "duration_minutes": 64,
-          "close_price": 48935.81,
-          "created_at": "2026-12-26T06:01:58Z",
-          "closed_at": "2026-12-26T07:06:43Z",
-          "created_local": "26/12 07:01",
-          "expires_at": "2026-12-26T07:01:58Z",
-          "rationale": "Vente : tendance forte (ADX), cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 427.9 (0.87 %), TP = 55 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 72%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
         }
@@ -3797,15 +3794,15 @@
       "label": "Force de tendance (ADX)",
       "weight": 1.0,
       "stats": {
-        "n": 2977,
+        "n": 2978,
         "tp": 864,
-        "sl": 1587,
+        "sl": 1588,
         "expired": 526,
-        "win_rate": 0.3525091799265606,
+        "win_rate": 0.3523654159869494,
         "neutral_win_rate": 0.3653,
-        "edge": -0.0128,
-        "pnl_pct": -81.5446,
-        "avg_pnl_pct": -0.0274
+        "edge": -0.0129,
+        "pnl_pct": -82.2716,
+        "avg_pnl_pct": -0.0276
       },
       "by_source": {
         "bot": {
@@ -3842,18 +3839,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2750,
+          "n": 2751,
           "tp": 802,
-          "sl": 1463,
+          "sl": 1464,
           "expired": 485,
-          "win_rate": 0.354083885209713,
+          "win_rate": 0.353927625772286,
           "neutral_win_rate": 0.366,
-          "edge": -0.0119,
-          "pnl_pct": -73.2936,
-          "avg_pnl_pct": -0.0267
+          "edge": -0.0121,
+          "pnl_pct": -74.0206,
+          "avg_pnl_pct": -0.0269
         }
       },
       "last_trades": [
+        {
+          "id": "492305e2bb",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 81.78,
+          "take_profit": 82.09,
+          "stop_loss": 81.58,
+          "risk_reward": 1.55,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.727,
+          "pnl_gross_pct": -0.697,
+          "duration_minutes": 5,
+          "close_price": 81.21,
+          "created_at": "2026-12-28T08:06:07Z",
+          "closed_at": "2026-12-28T08:11:41Z",
+          "created_local": "28/12 09:06",
+          "expires_at": "2026-12-28T09:06:07Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.51 (0.62 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "6d078a92d1",
           "asset": "bitcoin",
@@ -4096,41 +4127,6 @@
           "rationale": "Vente : tendance forte (ADX), niveau clé favorable, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 411.4 (0.84 %), TP = 56 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 57%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
-        },
-        {
-          "id": "a68ec1d886",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 48966.0,
-          "take_profit": 48732.0,
-          "stop_loss": 49137.0,
-          "risk_reward": 1.37,
-          "confidence": "fort",
-          "score": 6.69,
-          "criteria": [
-            "adx",
-            "pdhl",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.0017,
-          "pnl_gross_pct": 0.0617,
-          "duration_minutes": 64,
-          "close_price": 48935.81,
-          "created_at": "2026-12-26T06:01:58Z",
-          "closed_at": "2026-12-26T07:06:43Z",
-          "created_local": "26/12 07:01",
-          "expires_at": "2026-12-26T07:01:58Z",
-          "rationale": "Vente : tendance forte (ADX), cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 427.9 (0.87 %), TP = 55 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 72%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -4139,15 +4135,15 @@
       "label": "VWAP",
       "weight": 0.75,
       "stats": {
-        "n": 2915,
+        "n": 2916,
         "tp": 850,
-        "sl": 1553,
+        "sl": 1554,
         "expired": 512,
-        "win_rate": 0.3537245110278818,
+        "win_rate": 0.35357737104825293,
         "neutral_win_rate": 0.3643,
-        "edge": -0.0106,
-        "pnl_pct": -71.3836,
-        "avg_pnl_pct": -0.0245
+        "edge": -0.0107,
+        "pnl_pct": -72.1106,
+        "avg_pnl_pct": -0.0247
       },
       "by_source": {
         "bot": {
@@ -4184,18 +4180,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2690,
+          "n": 2691,
           "tp": 788,
-          "sl": 1431,
+          "sl": 1432,
           "expired": 471,
-          "win_rate": 0.3551149166291122,
+          "win_rate": 0.35495495495495494,
           "neutral_win_rate": 0.365,
-          "edge": -0.0099,
-          "pnl_pct": -63.749,
-          "avg_pnl_pct": -0.0237
+          "edge": -0.01,
+          "pnl_pct": -64.476,
+          "avg_pnl_pct": -0.024
         }
       },
       "last_trades": [
+        {
+          "id": "492305e2bb",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 81.78,
+          "take_profit": 82.09,
+          "stop_loss": 81.58,
+          "risk_reward": 1.55,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.727,
+          "pnl_gross_pct": -0.697,
+          "duration_minutes": 5,
+          "close_price": 81.21,
+          "created_at": "2026-12-28T08:06:07Z",
+          "closed_at": "2026-12-28T08:11:41Z",
+          "created_local": "28/12 09:06",
+          "expires_at": "2026-12-28T09:06:07Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.51 (0.62 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "6d078a92d1",
           "asset": "bitcoin",
@@ -4438,41 +4468,6 @@
           "rationale": "Vente : tendance forte (ADX), niveau clé favorable, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 411.4 (0.84 %), TP = 56 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 57%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
-        },
-        {
-          "id": "a68ec1d886",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 48966.0,
-          "take_profit": 48732.0,
-          "stop_loss": 49137.0,
-          "risk_reward": 1.37,
-          "confidence": "fort",
-          "score": 6.69,
-          "criteria": [
-            "adx",
-            "pdhl",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.0017,
-          "pnl_gross_pct": 0.0617,
-          "duration_minutes": 64,
-          "close_price": 48935.81,
-          "created_at": "2026-12-26T06:01:58Z",
-          "closed_at": "2026-12-26T07:06:43Z",
-          "created_local": "26/12 07:01",
-          "expires_at": "2026-12-26T07:01:58Z",
-          "rationale": "Vente : tendance forte (ADX), cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 427.9 (0.87 %), TP = 55 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 72%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -4481,15 +4476,15 @@
       "label": "RSI",
       "weight": 1.0,
       "stats": {
-        "n": 2330,
+        "n": 2331,
         "tp": 688,
-        "sl": 1250,
+        "sl": 1251,
         "expired": 392,
-        "win_rate": 0.35500515995872034,
+        "win_rate": 0.3548220732336256,
         "neutral_win_rate": 0.3642,
-        "edge": -0.0092,
-        "pnl_pct": -70.9326,
-        "avg_pnl_pct": -0.0304
+        "edge": -0.0094,
+        "pnl_pct": -71.6596,
+        "avg_pnl_pct": -0.0307
       },
       "by_source": {
         "bot": {
@@ -4526,18 +4521,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2136,
+          "n": 2137,
           "tp": 633,
-          "sl": 1147,
+          "sl": 1148,
           "expired": 356,
-          "win_rate": 0.3556179775280899,
+          "win_rate": 0.3554183043234138,
           "neutral_win_rate": 0.3648,
-          "edge": -0.0092,
-          "pnl_pct": -62.9485,
-          "avg_pnl_pct": -0.0295
+          "edge": -0.0094,
+          "pnl_pct": -63.6755,
+          "avg_pnl_pct": -0.0298
         }
       },
       "last_trades": [
+        {
+          "id": "492305e2bb",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "long",
+          "horizon": "1h",
+          "entry": 81.78,
+          "take_profit": 82.09,
+          "stop_loss": 81.58,
+          "risk_reward": 1.55,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.727,
+          "pnl_gross_pct": -0.697,
+          "duration_minutes": 5,
+          "close_price": 81.21,
+          "created_at": "2026-12-28T08:06:07Z",
+          "closed_at": "2026-12-28T08:11:41Z",
+          "created_local": "28/12 09:06",
+          "expires_at": "2026-12-28T09:06:07Z",
+          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.51 (0.62 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
+          "news_context": "actualité calme sur les 2 dernières heures",
+          "manual_exit": null
+        },
         {
           "id": "6d078a92d1",
           "asset": "bitcoin",
@@ -4778,41 +4807,6 @@
           "created_local": "26/12 02:41",
           "expires_at": "2026-12-26T02:41:40Z",
           "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 13.82 (0.87 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 78%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
-        },
-        {
-          "id": "bca6f58a4e",
-          "asset": "bitcoin",
-          "asset_label": "Bitcoin (BTC/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 49978.0,
-          "take_profit": 50164.0,
-          "stop_loss": 49823.0,
-          "risk_reward": 1.2,
-          "confidence": "fort",
-          "score": 6.54,
-          "criteria": [
-            "adx",
-            "macd",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.149,
-          "pnl_gross_pct": 0.209,
-          "duration_minutes": 60,
-          "close_price": 50082.44,
-          "created_at": "2026-12-26T01:26:31Z",
-          "closed_at": "2026-12-26T02:26:32Z",
-          "created_local": "26/12 02:26",
-          "expires_at": "2026-12-26T02:26:31Z",
-          "rationale": "Achat : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 406.2 (0.81 %), TP = 46 % du range, SL = 38 % du range, probabilité de résolution sous 1 h ≈ 92%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
         }
@@ -5855,40 +5849,6 @@
     }
   ],
   "open_signals": [
-    {
-      "id": "492305e2bb",
-      "asset": "oil",
-      "asset_label": "Pétrole WTI (CL)",
-      "direction": "long",
-      "horizon": "1h",
-      "entry": 81.78,
-      "take_profit": 82.09,
-      "stop_loss": 81.58,
-      "risk_reward": 1.55,
-      "confidence": "fort",
-      "score": 5.75,
-      "criteria": [
-        "adx",
-        "rsi",
-        "trend_15m",
-        "trend_1h",
-        "trend_5m",
-        "vwap"
-      ],
-      "source": "shadow",
-      "status": "open",
-      "pnl_pct": null,
-      "pnl_gross_pct": null,
-      "duration_minutes": null,
-      "close_price": null,
-      "created_at": "2026-12-28T08:06:07Z",
-      "closed_at": null,
-      "created_local": "28/12 09:06",
-      "expires_at": "2026-12-28T09:06:07Z",
-      "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.51 (0.62 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 86%.",
-      "news_context": "actualité calme sur les 2 dernières heures",
-      "manual_exit": null
-    },
     {
       "id": "3a66ea12f8",
       "asset": "nasdaq",
@@ -7560,10 +7520,10 @@
       18,
       19
     ],
-    "sample": 4264,
+    "sample": 4265,
     "sample_by_source": {
       "bot": 227,
-      "shadow": 2750,
+      "shadow": 2751,
       "manual": 1,
       "backtest": 1286
     },
@@ -7668,12 +7628,12 @@
         "corr": 0.5
       },
       "sp500": {
-        "trend_5m": 0.92,
-        "trend_15m": 0.92,
-        "trend_1h": 0.92,
-        "adx": 0.92,
-        "vwap": 0.694,
-        "rsi": 0.939,
+        "trend_5m": 0.922,
+        "trend_15m": 0.922,
+        "trend_1h": 0.922,
+        "adx": 0.922,
+        "vwap": 0.696,
+        "rsi": 0.942,
         "macd": 1.0,
         "level": 1.0,
         "volume": 0.75,
@@ -7690,19 +7650,19 @@
           "trend_1h",
           "adx"
         ],
-        "n": 4263,
-        "n_eff": 3725.5,
-        "mean_r": 0.0262,
-        "margin_r": 0.0418,
+        "n": 4264,
+        "n_eff": 3726.5,
+        "mean_r": 0.0254,
+        "margin_r": 0.0419,
         "multiplier": 1.0
       },
       "vwap": {
         "members": [
           "vwap"
         ],
-        "n": 3814,
-        "n_eff": 3408.4,
-        "mean_r": 0.0309,
+        "n": 3815,
+        "n_eff": 3409.4,
+        "mean_r": 0.03,
         "margin_r": 0.0442,
         "multiplier": 1.0
       },
@@ -7710,9 +7670,9 @@
         "members": [
           "rsi"
         ],
-        "n": 3373,
-        "n_eff": 2932.4,
-        "mean_r": 0.0229,
+        "n": 3374,
+        "n_eff": 2933.4,
+        "mean_r": 0.0219,
         "margin_r": 0.0472,
         "multiplier": 1.0
       },
@@ -7784,8 +7744,8 @@
         "margin_r": 0.1714
       },
       "fantômes": {
-        "n": 2750,
-        "mean_r": 0.0378,
+        "n": 2751,
+        "mean_r": 0.0367,
         "margin_r": 0.0496
       },
       "backtest": {
@@ -7869,9 +7829,9 @@
       },
       "essai_oil": {
         "label": "nouvel actif : Pétrole WTI (CL)",
-        "n": 226,
-        "mean_net_r": -0.0883,
-        "lower_r": -0.3141,
+        "n": 227,
+        "mean_net_r": -0.101,
+        "lower_r": -0.3286,
         "promoted": false,
         "missing": 0
       },
@@ -7890,9 +7850,9 @@
     },
     "variants_z": 2.82,
     "promoted_variants": [],
-    "updated_at": "2026-12-28T07:51:46.105065+00:00",
+    "updated_at": "2026-12-28T08:11:45.638180+00:00",
     "context": {
-      "n": 4032,
+      "n": 4033,
       "features": {
         "adx": {
           "label": "force de tendance (ADX 15 min)",
@@ -7901,30 +7861,30 @@
               "label": "bas (< 27)",
               "lo": -1000000000.0,
               "hi": 27.37,
-              "n": 1343,
-              "n_eff": 1171.6,
-              "mean_r": -0.085,
-              "margin_r": 0.0896,
+              "n": 1344,
+              "n_eff": 1172.6,
+              "mean_r": -0.0875,
+              "margin_r": 0.0897,
               "avoid": false
             },
             {
               "label": "milieu (27 à 37)",
               "lo": 27.37,
-              "hi": 37.01,
-              "n": 1345,
-              "n_eff": 1182.7,
-              "mean_r": 0.0118,
-              "margin_r": 0.0946,
+              "hi": 37.0,
+              "n": 1343,
+              "n_eff": 1181.6,
+              "mean_r": 0.0099,
+              "margin_r": 0.0947,
               "avoid": false
             },
             {
               "label": "haut (≥ 37)",
-              "lo": 37.01,
+              "lo": 37.0,
               "hi": 1000000000.0,
-              "n": 1344,
-              "n_eff": 1186.5,
-              "mean_r": 0.1503,
-              "margin_r": 0.1013,
+              "n": 1346,
+              "n_eff": 1187.7,
+              "mean_r": 0.152,
+              "margin_r": 0.1012,
               "avoid": false
             }
           ]
@@ -7945,21 +7905,21 @@
             {
               "label": "milieu (59 à 66)",
               "lo": 58.89,
-              "hi": 66.2,
-              "n": 1344,
-              "n_eff": 1174.8,
-              "mean_r": 0.054,
-              "margin_r": 0.1007,
+              "hi": 66.19,
+              "n": 1338,
+              "n_eff": 1169.5,
+              "mean_r": 0.0521,
+              "margin_r": 0.1011,
               "avoid": false
             },
             {
               "label": "haut (≥ 66)",
-              "lo": 66.2,
+              "lo": 66.19,
               "hi": 1000000000.0,
-              "n": 1344,
-              "n_eff": 1161.1,
-              "mean_r": 0.0654,
-              "margin_r": 0.0997,
+              "n": 1351,
+              "n_eff": 1167.5,
+              "mean_r": 0.0646,
+              "margin_r": 0.0995,
               "avoid": false
             }
           ]
@@ -7970,31 +7930,31 @@
             {
               "label": "bas (< 0,85)",
               "lo": -1000000000.0,
-              "hi": 0.853,
-              "n": 1222,
-              "n_eff": 1112.1,
-              "mean_r": -0.0681,
-              "margin_r": 0.0911,
+              "hi": 0.8535,
+              "n": 1223,
+              "n_eff": 1113.1,
+              "mean_r": -0.0686,
+              "margin_r": 0.091,
               "avoid": false
             },
             {
               "label": "milieu (0,85 à 1,47)",
-              "lo": 0.853,
-              "hi": 1.4712,
+              "lo": 0.8535,
+              "hi": 1.4721,
               "n": 1223,
               "n_eff": 1090.7,
-              "mean_r": -0.0037,
+              "mean_r": -0.002,
               "margin_r": 0.1006,
               "avoid": false
             },
             {
               "label": "haut (≥ 1,47)",
-              "lo": 1.4712,
+              "lo": 1.4721,
               "hi": 1000000000.0,
               "n": 1223,
               "n_eff": 1090.7,
-              "mean_r": 0.1579,
-              "margin_r": 0.1068,
+              "mean_r": 0.154,
+              "margin_r": 0.107,
               "avoid": false
             }
           ]
@@ -8026,10 +7986,10 @@
               "label": "haut (≥ 0,53)",
               "lo": 0.5305,
               "hi": 1000000000.0,
-              "n": 1344,
-              "n_eff": 1162.3,
-              "mean_r": 0.0783,
-              "margin_r": 0.1042,
+              "n": 1345,
+              "n_eff": 1163.3,
+              "mean_r": 0.0756,
+              "margin_r": 0.1044,
               "avoid": false
             }
           ]
@@ -8061,10 +8021,10 @@
               "label": "haut (≥ 1,39)",
               "lo": 1.392,
               "hi": 1000000000.0,
-              "n": 1346,
-              "n_eff": 1155.3,
-              "mean_r": 0.0736,
-              "margin_r": 0.1079,
+              "n": 1347,
+              "n_eff": 1156.3,
+              "mean_r": 0.0709,
+              "margin_r": 0.108,
               "avoid": false
             }
           ]
@@ -8096,10 +8056,10 @@
               "label": "haut (≥ 1,27)",
               "lo": 1.274,
               "hi": 1000000000.0,
-              "n": 1171,
-              "n_eff": 961.5,
-              "mean_r": 0.1609,
-              "margin_r": 0.1162,
+              "n": 1172,
+              "n_eff": 962.5,
+              "mean_r": 0.1577,
+              "margin_r": 0.1163,
               "avoid": false
             }
           ]
@@ -8120,20 +8080,20 @@
             {
               "label": "milieu (0,45 à 0,84)",
               "lo": 0.4545,
-              "hi": 0.8358,
-              "n": 1345,
-              "n_eff": 1197.7,
-              "mean_r": 0.0228,
-              "margin_r": 0.0923,
+              "hi": 0.8357,
+              "n": 1344,
+              "n_eff": 1197.0,
+              "mean_r": 0.0207,
+              "margin_r": 0.0925,
               "avoid": false
             },
             {
               "label": "haut (≥ 0,84)",
-              "lo": 0.8358,
+              "lo": 0.8357,
               "hi": 1000000000.0,
-              "n": 1344,
-              "n_eff": 1174.9,
-              "mean_r": -0.0112,
+              "n": 1346,
+              "n_eff": 1176.6,
+              "mean_r": -0.0115,
               "margin_r": 0.0928,
               "avoid": false
             }
@@ -8156,10 +8116,10 @@
               "label": "milieu (0,07 à 0,13)",
               "lo": 0.0736,
               "hi": 0.1274,
-              "n": 1345,
-              "n_eff": 1191.2,
-              "mean_r": 0.0996,
-              "margin_r": 0.0878,
+              "n": 1346,
+              "n_eff": 1192.2,
+              "mean_r": 0.0969,
+              "margin_r": 0.088,
               "avoid": false
             },
             {
@@ -8181,10 +8141,10 @@
               "label": "plus de 30 min avant l'ouverture US",
               "lo": -1000000000.0,
               "hi": -30.0,
-              "n": 1665,
-              "n_eff": 1482.1,
-              "mean_r": -0.0449,
-              "margin_r": 0.0771,
+              "n": 1666,
+              "n_eff": 1483.1,
+              "mean_r": -0.047,
+              "margin_r": 0.0772,
               "avoid": false
             },
             {
@@ -8216,10 +8176,10 @@
               "label": "lundi",
               "lo": 0,
               "hi": 1,
-              "n": 670,
-              "n_eff": 587.6,
-              "mean_r": -0.1004,
-              "margin_r": 0.1291,
+              "n": 671,
+              "n_eff": 588.6,
+              "mean_r": -0.1052,
+              "margin_r": 0.1294,
               "avoid": false
             },
             {
@@ -8289,30 +8249,30 @@
     },
     "exits": {
       "réels et en ombre": {
-        "n": 2747,
-        "current_net_r": -0.0589,
+        "n": 2748,
+        "current_net_r": -0.06,
         "mfe_median": 0.85,
         "sl_reached": {
           "0.5": 577,
           "0.8": 332,
           "1.0": 232
         },
-        "n_sl": 1475,
+        "n_sl": 1476,
         "rules": {
           "0.5": {
-            "net_r": -0.0575,
+            "net_r": -0.0586,
             "diff_r": 0.0014,
             "margin_r": 0.0307,
             "better": false
           },
           "0.8": {
-            "net_r": -0.067,
+            "net_r": -0.068,
             "diff_r": -0.008,
             "margin_r": 0.0244,
             "better": false
           },
           "1.0": {
-            "net_r": -0.0698,
+            "net_r": -0.0709,
             "diff_r": -0.0109,
             "margin_r": 0.0214,
             "better": false
@@ -8479,10 +8439,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-28T08:06:07Z",
+    "last_scan": "2026-12-28T08:11:41Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-27T23:06:22Z",
-    "last_track": "2026-12-28T08:06:07Z",
+    "last_track": "2026-12-28T08:11:41Z",
     "last_summary_day": "2026-12-27",
     "pc_down": 1794622543,
     "pc_down_told": 1798410980,
@@ -23389,9 +23349,24 @@
           "last": null,
           "r_topstep": -0.147,
           "r_bot": -0.1627
+        },
+        {
+          "entry_ts": 1798430400,
+          "entry_at": "2026-12-28T04:00:00Z",
+          "direction": "short",
+          "entry": 3599.39990234375,
+          "risk": 32.007671,
+          "stop": 3631.407573,
+          "status": "open",
+          "reason": null,
+          "exit_ts": null,
+          "exit": null,
+          "last": 3610.800048828125,
+          "r_topstep": null,
+          "r_bot": null
         }
       ],
-      "checked_hour": "2026-12-28T07:00:00Z",
+      "checked_hour": "2026-12-28T08:00:00Z",
       "n": 55,
       "mean_r": 0.0961,
       "live": false
@@ -24502,7 +24477,7 @@
         }
       ],
       "live": false,
-      "checked_hour": "2026-12-28T07:00:00Z",
+      "checked_hour": "2026-12-28T08:00:00Z",
       "n": 73,
       "mean_r": 0.024
     },
@@ -25260,7 +25235,7 @@
         }
       ],
       "live": false,
-      "checked_hour": "2026-12-28T07:00:00Z",
+      "checked_hour": "2026-12-28T08:00:00Z",
       "n": 49,
       "mean_r": -0.0042,
       "levels": {
@@ -26682,404 +26657,404 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-12-28T07:30:00Z",
+      "checked_hour": "2026-12-28T08:00:00Z",
       "n": 52,
       "mean_r": 0.1935,
       "levels": {
         "kind": "bands",
         "open_ts": 1798122600,
-        "open": 28207.5,
-        "prev_close": 28143.5,
+        "open": 28208.5,
+        "prev_close": 28142.5,
         "points": [
           [
             1798122900,
-            28282.0976,
-            28069.0717
+            28283.1854,
+            28067.9894
           ],
           [
             1798123200,
-            28325.8424,
-            28025.4261
+            28327.3249,
+            28023.9531
           ],
           [
             1798123500,
-            28349.1554,
-            28002.166
+            28350.4212,
+            28000.9109
           ],
           [
             1798123800,
-            28390.7899,
-            27960.6259
+            28391.7389,
+            27959.6899
           ],
           [
             1798124100,
-            28385.6397,
-            27965.7644
+            28386.7101,
+            27964.7068
           ],
           [
             1798124400,
-            28380.4388,
-            27970.9536
+            28381.1082,
+            27970.2956
           ],
           [
             1798124700,
-            28371.9816,
-            27979.3916
+            28372.5725,
+            27978.8114
           ],
           [
             1798125000,
-            28382.5603,
-            27968.8369
+            28383.8377,
+            27967.5726
           ],
           [
             1798125300,
-            28372.8821,
-            27978.4931
+            28373.828,
+            27977.5588
           ],
           [
             1798125600,
-            28348.1881,
-            28003.1312
+            28349.2462,
+            28002.0831
           ],
           [
             1798125900,
-            28369.877,
-            27981.4914
+            28370.695,
+            27980.6845
           ],
           [
             1798126200,
-            28368.7602,
-            27982.6057
+            28369.6425,
+            27981.7345
           ],
           [
             1798126500,
-            28376.4346,
-            27974.9487
+            28377.2786,
+            27974.1162
           ],
           [
             1798126800,
-            28374.5657,
-            27976.8133
+            28375.4035,
+            27975.987
           ],
           [
             1798127100,
-            28380.4372,
-            27970.9552
+            28381.5868,
+            27969.8181
           ],
           [
             1798127400,
-            28385.9156,
-            27965.4892
+            28386.4573,
+            27964.959
           ],
           [
             1798127700,
-            28388.3244,
-            27963.0859
+            28388.9168,
+            27962.5053
           ],
           [
             1798128000,
-            28418.1951,
-            27933.2829
+            28419.0514,
+            27932.4412
           ],
           [
             1798128300,
-            28421.8418,
-            27929.6445
+            28422.3517,
+            27929.1486
           ],
           [
             1798128600,
-            28416.245,
-            27935.2287
+            28417.0122,
+            27934.4756
           ],
           [
             1798128900,
-            28418.7603,
-            27932.719
+            28419.571,
+            27931.9228
           ],
           [
             1798129200,
-            28422.1052,
-            27929.3817
+            28423.1108,
+            27928.3914
           ],
           [
             1798129500,
-            28431.2114,
-            27920.2961
+            28432.4348,
+            27919.0891
           ],
           [
             1798129800,
-            28436.6197,
-            27914.9002
+            28437.5544,
+            27913.9815
           ],
           [
             1798130100,
-            28467.3457,
-            27884.2439
+            28468.3764,
+            27883.2316
           ],
           [
             1798130400,
-            28456.4872,
-            27895.0777
+            28457.2532,
+            27894.3288
           ],
           [
             1798130700,
-            28450.8973,
-            27900.6549
+            28452.0788,
+            27899.4911
           ],
           [
             1798131000,
-            28430.9883,
-            27920.5188
+            28431.7883,
+            27919.7341
           ],
           [
             1798131300,
-            28423.6956,
-            27927.7949
+            28424.5576,
+            27926.9479
           ],
           [
             1798131600,
-            28422.4266,
-            27929.0611
+            28423.2889,
+            27928.2137
           ],
           [
             1798131900,
-            28437.172,
-            27914.3491
+            28437.7294,
+            27913.807
           ],
           [
             1798132200,
-            28439.5493,
-            27911.9772
+            28440.3673,
+            27911.1752
           ],
           [
             1798132500,
-            28434.7146,
-            27916.801
+            28435.4637,
+            27916.0673
           ],
           [
             1798132800,
-            28434.3426,
-            27917.1721
+            28435.0502,
+            27916.4799
           ],
           [
             1798133100,
-            28439.212,
-            27912.3137
+            28440.6475,
+            27910.8957
           ],
           [
             1798133400,
-            28443.3198,
-            27908.2152
+            28444.107,
+            27907.4443
           ],
           [
             1798133700,
-            28450.767,
-            27900.7849
+            28451.6118,
+            27899.957
           ],
           [
             1798134000,
-            28454.7255,
-            27896.8354
+            28455.8509,
+            27895.7279
           ],
           [
             1798134300,
-            28449.5678,
-            27901.9814
+            28450.4271,
+            27901.1389
           ],
           [
             1798134600,
-            28455.6229,
-            27895.9401
+            28456.5044,
+            27895.0758
           ],
           [
             1798134900,
-            28458.2463,
-            27893.3226
+            28458.7501,
+            27892.8354
           ],
           [
             1798135200,
-            28461.7789,
-            27889.7981
+            28462.6205,
+            27888.9741
           ],
           [
             1798135500,
-            28462.3027,
-            27889.2754
+            28463.3168,
+            27888.2794
           ],
           [
             1798135800,
-            28459.9168,
-            27891.6559
+            28460.7968,
+            27890.7935
           ],
           [
             1798136100,
-            28465.1473,
-            27886.4373
+            28466.313,
+            27885.2902
           ],
           [
             1798136400,
-            28467.031,
-            27884.5578
+            28467.8742,
+            27883.7327
           ],
           [
             1798136700,
-            28457.3016,
-            27894.2652
+            28458.1819,
+            27893.4022
           ],
           [
             1798137000,
-            28472.6055,
-            27878.996
+            28473.4491,
+            27878.1708
           ],
           [
             1798137300,
-            28479.7409,
-            27871.8767
+            28480.6007,
+            27871.0359
           ],
           [
             1798137600,
-            28470.5209,
-            27881.0759
+            28471.2702,
+            27880.3446
           ],
           [
             1798137900,
-            28476.2087,
-            27875.401
+            28477.1485,
+            27874.48
           ],
           [
             1798138200,
-            28488.9526,
-            27862.686
+            28490.0989,
+            27861.56
           ],
           [
             1798138500,
-            28485.9531,
-            27865.6786
+            28487.1221,
+            27864.5298
           ],
           [
             1798138800,
-            28492.1918,
-            27859.4541
+            28493.1505,
+            27858.5155
           ],
           [
             1798139100,
-            28481.1778,
-            27870.4431
+            28482.264,
+            27869.3766
           ],
           [
             1798139400,
-            28465.7496,
-            27885.8363
+            28466.7167,
+            27884.8874
           ],
           [
             1798139700,
-            28461.826,
-            27889.751
+            28463.0315,
+            27888.5641
           ],
           [
             1798140000,
-            28453.1794,
-            27898.3781
+            28453.9087,
+            27897.6655
           ],
           [
             1798140300,
-            28444.9468,
-            27906.592
+            28446.0792,
+            27905.4766
           ],
           [
             1798140600,
-            28453.1287,
-            27898.4286
+            28454.0879,
+            27897.4867
           ],
           [
             1798140900,
-            28448.8228,
-            27902.7247
+            28449.8365,
+            27901.7282
           ],
           [
             1798141200,
-            28457.6534,
-            27893.9142
+            28458.6656,
+            27892.9197
           ],
           [
             1798141500,
-            28465.6901,
-            27885.8957
+            28466.5339,
+            27885.0699
           ],
           [
             1798141800,
-            28465.0104,
-            27886.5739
+            28465.7506,
+            27885.8512
           ],
           [
             1798142100,
-            28468.6124,
-            27882.98
+            28469.6677,
+            27881.9433
           ],
           [
             1798142400,
-            28489.8009,
-            27861.8396
+            28490.7053,
+            27860.9549
           ],
           [
             1798142700,
-            28484.689,
-            27866.9399
+            28485.6681,
+            27865.9804
           ],
           [
             1798143000,
-            28474.5599,
-            27877.0461
+            28475.5367,
+            27876.0881
           ],
           [
             1798143300,
-            28471.1274,
-            27880.4707
+            28472.1426,
+            27879.4743
           ],
           [
             1798143600,
-            28478.081,
-            27873.5329
+            28479.0951,
+            27872.538
           ],
           [
             1798143900,
-            28487.7873,
-            27863.8487
+            28489.0431,
+            27862.6133
           ],
           [
             1798144200,
-            28488.1609,
-            27863.4759
+            28489.1347,
+            27862.5219
           ],
           [
             1798144500,
-            28476.9335,
-            27874.6778
+            28477.8116,
+            27873.8185
           ],
           [
             1798144800,
-            28471.5068,
-            27880.0922
+            28472.3886,
+            27879.2288
           ],
           [
             1798145100,
-            28469.2023,
-            27882.3915
+            28470.1613,
+            27881.4509
           ],
           [
             1798145400,
-            28467.957,
-            27883.634
+            28469.2693,
+            27882.3408
           ],
           [
             1798145700,
-            28488.4598,
-            27863.1777
+            28489.3984,
+            27862.2588
           ],
           [
             1798146000,
-            28515.4627,
-            27836.236
+            28516.6886,
+            27835.0325
           ]
         ]
       }
@@ -28168,7 +28143,7 @@
         }
       ],
       "live": false,
-      "checked_hour": "2026-12-28T07:00:00Z",
+      "checked_hour": "2026-12-28T08:00:00Z",
       "n": 40,
       "mean_r": -0.3053,
       "levels": {
