@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:36:48.077397+01:00",
+  "updated_at": "2026-12-29T15:41:49.030240+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2382,18 +2382,18 @@
       "avg_pnl_pct": -0.0369
     },
     "shadow": {
-      "n": 2766,
+      "n": 2767,
       "tp": 803,
-      "sl": 1474,
+      "sl": 1475,
       "expired": 489,
-      "win_rate": 0.3526570048309179,
-      "neutral_win_rate": 0.366,
-      "edge": -0.0133,
-      "pnl_pct": -75.9226,
-      "avg_pnl_pct": -0.0274
+      "win_rate": 0.35250219490781387,
+      "neutral_win_rate": 0.3659,
+      "edge": -0.0134,
+      "pnl_pct": -76.1105,
+      "avg_pnl_pct": -0.0275
     },
     "open": 0,
-    "open_shadow": 1
+    "open_shadow": 0
   },
   "by_source": {
     "bot": {
@@ -2430,15 +2430,15 @@
       "avg_pnl_pct": 0.0
     },
     "shadow": {
-      "n": 2766,
+      "n": 2767,
       "tp": 803,
-      "sl": 1474,
+      "sl": 1475,
       "expired": 489,
-      "win_rate": 0.3526570048309179,
-      "neutral_win_rate": 0.366,
-      "edge": -0.0133,
-      "pnl_pct": -75.9226,
-      "avg_pnl_pct": -0.0274
+      "win_rate": 0.35250219490781387,
+      "neutral_win_rate": 0.3659,
+      "edge": -0.0134,
+      "pnl_pct": -76.1105,
+      "avg_pnl_pct": -0.0275
     }
   },
   "by_horizon": {
@@ -2497,15 +2497,15 @@
         "avg_pnl_pct": -0.0284
       },
       "shadow": {
-        "n": 891,
+        "n": 892,
         "tp": 220,
-        "sl": 562,
+        "sl": 563,
         "expired": 109,
-        "win_rate": 0.2813299232736573,
+        "win_rate": 0.280970625798212,
         "neutral_win_rate": 0.2688,
-        "edge": 0.0125,
-        "pnl_pct": 2.104,
-        "avg_pnl_pct": 0.0024
+        "edge": 0.0122,
+        "pnl_pct": 1.9161,
+        "avg_pnl_pct": 0.0021
       },
       "open": 0,
       "session_utc": [
@@ -2770,15 +2770,15 @@
       "label": "Tendance 5 min",
       "weight": 1.0,
       "stats": {
-        "n": 2729,
+        "n": 2730,
         "tp": 805,
-        "sl": 1469,
+        "sl": 1470,
         "expired": 455,
-        "win_rate": 0.3540017590149516,
+        "win_rate": 0.35384615384615387,
         "neutral_win_rate": 0.3621,
-        "edge": -0.0081,
-        "pnl_pct": -65.081,
-        "avg_pnl_pct": -0.0238
+        "edge": -0.0083,
+        "pnl_pct": -65.2689,
+        "avg_pnl_pct": -0.0239
       },
       "by_source": {
         "bot": {
@@ -2815,15 +2815,15 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2520,
+          "n": 2521,
           "tp": 747,
-          "sl": 1356,
+          "sl": 1357,
           "expired": 417,
-          "win_rate": 0.35520684736091296,
+          "win_rate": 0.35503802281368824,
           "neutral_win_rate": 0.3628,
-          "edge": -0.0076,
-          "pnl_pct": -58.7063,
-          "avg_pnl_pct": -0.0233
+          "edge": -0.0078,
+          "pnl_pct": -58.8942,
+          "avg_pnl_pct": -0.0234
         }
       },
       "last_trades": [
@@ -2860,6 +2860,40 @@
           "expires_at": "2026-12-30T13:51:40Z",
           "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 75.92 (0.27 %), TP = 45 % du range, SL = 37 % du range, probabilité de résolution sous 1 h ≈ 52%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
           "news_context": "actualité à surveiller (score 1) : UK says it cannot support U.S. military strikes on Cuba",
+          "manual_exit": null
+        },
+        {
+          "id": "9bd5840f9c",
+          "asset": "nasdaq",
+          "asset_label": "Nasdaq 100 (NQ)",
+          "direction": "short",
+          "horizon": "24h",
+          "entry": 28104.0,
+          "take_profit": 27954.5,
+          "stop_loss": 28154.0,
+          "risk_reward": 2.99,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1879,
+          "pnl_gross_pct": -0.1779,
+          "duration_minutes": 193,
+          "close_price": 28154.0,
+          "created_at": "2026-12-29T11:16:41Z",
+          "closed_at": "2026-12-29T14:30:00Z",
+          "created_local": "29/12 12:16",
+          "expires_at": "2026-12-30T11:16:41Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 78.32 (0.28 %), TP = 53 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 50%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+          "news_context": "actualité à surveiller (score 3) : U.S. strikes on Cuba disrupted flights. What travel insurance may cover | Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets",
           "manual_exit": null
         },
         {
@@ -3073,40 +3107,6 @@
           "rationale": "Achat : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 13.09 (0.84 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 54%.",
           "news_context": "actualité à surveiller (score 3) : World stocks under pressure, dollar gains after US strike on Cuba | U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
           "manual_exit": null
-        },
-        {
-          "id": "c404d24acd",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 79.67,
-          "take_profit": 79.38,
-          "stop_loss": 79.91,
-          "risk_reward": 1.21,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.1457,
-          "pnl_gross_pct": 0.1757,
-          "duration_minutes": 64,
-          "close_price": 79.53,
-          "created_at": "2026-12-28T16:51:46Z",
-          "closed_at": "2026-12-28T17:56:35Z",
-          "created_local": "28/12 17:51",
-          "expires_at": "2026-12-28T17:51:46Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.59 (0.74 %), TP = 49 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 80%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -3115,15 +3115,15 @@
       "label": "Tendance 15 min",
       "weight": 1.0,
       "stats": {
-        "n": 2993,
+        "n": 2994,
         "tp": 865,
-        "sl": 1598,
+        "sl": 1599,
         "expired": 530,
-        "win_rate": 0.3511977263499797,
+        "win_rate": 0.3510551948051948,
         "neutral_win_rate": 0.3653,
-        "edge": -0.0141,
-        "pnl_pct": -84.1736,
-        "avg_pnl_pct": -0.0281
+        "edge": -0.0142,
+        "pnl_pct": -84.3615,
+        "avg_pnl_pct": -0.0282
       },
       "by_source": {
         "bot": {
@@ -3160,15 +3160,15 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2766,
+          "n": 2767,
           "tp": 803,
-          "sl": 1474,
+          "sl": 1475,
           "expired": 489,
-          "win_rate": 0.3526570048309179,
-          "neutral_win_rate": 0.366,
-          "edge": -0.0133,
-          "pnl_pct": -75.9226,
-          "avg_pnl_pct": -0.0274
+          "win_rate": 0.35250219490781387,
+          "neutral_win_rate": 0.3659,
+          "edge": -0.0134,
+          "pnl_pct": -76.1105,
+          "avg_pnl_pct": -0.0275
         }
       },
       "last_trades": [
@@ -3205,6 +3205,40 @@
           "expires_at": "2026-12-30T13:51:40Z",
           "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 75.92 (0.27 %), TP = 45 % du range, SL = 37 % du range, probabilité de résolution sous 1 h ≈ 52%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
           "news_context": "actualité à surveiller (score 1) : UK says it cannot support U.S. military strikes on Cuba",
+          "manual_exit": null
+        },
+        {
+          "id": "9bd5840f9c",
+          "asset": "nasdaq",
+          "asset_label": "Nasdaq 100 (NQ)",
+          "direction": "short",
+          "horizon": "24h",
+          "entry": 28104.0,
+          "take_profit": 27954.5,
+          "stop_loss": 28154.0,
+          "risk_reward": 2.99,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1879,
+          "pnl_gross_pct": -0.1779,
+          "duration_minutes": 193,
+          "close_price": 28154.0,
+          "created_at": "2026-12-29T11:16:41Z",
+          "closed_at": "2026-12-29T14:30:00Z",
+          "created_local": "29/12 12:16",
+          "expires_at": "2026-12-30T11:16:41Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 78.32 (0.28 %), TP = 53 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 50%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+          "news_context": "actualité à surveiller (score 3) : U.S. strikes on Cuba disrupted flights. What travel insurance may cover | Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets",
           "manual_exit": null
         },
         {
@@ -3418,40 +3452,6 @@
           "rationale": "Achat : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 13.09 (0.84 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 54%.",
           "news_context": "actualité à surveiller (score 3) : World stocks under pressure, dollar gains after US strike on Cuba | U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
           "manual_exit": null
-        },
-        {
-          "id": "c404d24acd",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 79.67,
-          "take_profit": 79.38,
-          "stop_loss": 79.91,
-          "risk_reward": 1.21,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.1457,
-          "pnl_gross_pct": 0.1757,
-          "duration_minutes": 64,
-          "close_price": 79.53,
-          "created_at": "2026-12-28T16:51:46Z",
-          "closed_at": "2026-12-28T17:56:35Z",
-          "created_local": "28/12 17:51",
-          "expires_at": "2026-12-28T17:51:46Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.59 (0.74 %), TP = 49 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 80%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -3460,14 +3460,14 @@
       "label": "Tendance 1 h",
       "weight": 1.0,
       "stats": {
-        "n": 2967,
+        "n": 2968,
         "tp": 857,
-        "sl": 1586,
+        "sl": 1587,
         "expired": 524,
-        "win_rate": 0.3507981989357348,
-        "neutral_win_rate": 0.3652,
+        "win_rate": 0.3506546644844517,
+        "neutral_win_rate": 0.3651,
         "edge": -0.0144,
-        "pnl_pct": -82.3534,
+        "pnl_pct": -82.5413,
         "avg_pnl_pct": -0.0278
       },
       "by_source": {
@@ -3505,15 +3505,15 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2740,
+          "n": 2741,
           "tp": 795,
-          "sl": 1462,
+          "sl": 1463,
           "expired": 483,
-          "win_rate": 0.35223748338502436,
-          "neutral_win_rate": 0.3659,
+          "win_rate": 0.3520814880425155,
+          "neutral_win_rate": 0.3658,
           "edge": -0.0137,
-          "pnl_pct": -74.1024,
-          "avg_pnl_pct": -0.027
+          "pnl_pct": -74.2903,
+          "avg_pnl_pct": -0.0271
         }
       },
       "last_trades": [
@@ -3550,6 +3550,40 @@
           "expires_at": "2026-12-30T13:51:40Z",
           "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 75.92 (0.27 %), TP = 45 % du range, SL = 37 % du range, probabilité de résolution sous 1 h ≈ 52%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
           "news_context": "actualité à surveiller (score 1) : UK says it cannot support U.S. military strikes on Cuba",
+          "manual_exit": null
+        },
+        {
+          "id": "9bd5840f9c",
+          "asset": "nasdaq",
+          "asset_label": "Nasdaq 100 (NQ)",
+          "direction": "short",
+          "horizon": "24h",
+          "entry": 28104.0,
+          "take_profit": 27954.5,
+          "stop_loss": 28154.0,
+          "risk_reward": 2.99,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1879,
+          "pnl_gross_pct": -0.1779,
+          "duration_minutes": 193,
+          "close_price": 28154.0,
+          "created_at": "2026-12-29T11:16:41Z",
+          "closed_at": "2026-12-29T14:30:00Z",
+          "created_local": "29/12 12:16",
+          "expires_at": "2026-12-30T11:16:41Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 78.32 (0.28 %), TP = 53 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 50%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+          "news_context": "actualité à surveiller (score 3) : U.S. strikes on Cuba disrupted flights. What travel insurance may cover | Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets",
           "manual_exit": null
         },
         {
@@ -3763,40 +3797,6 @@
           "rationale": "Achat : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 13.09 (0.84 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 54%.",
           "news_context": "actualité à surveiller (score 3) : World stocks under pressure, dollar gains after US strike on Cuba | U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
           "manual_exit": null
-        },
-        {
-          "id": "c404d24acd",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 79.67,
-          "take_profit": 79.38,
-          "stop_loss": 79.91,
-          "risk_reward": 1.21,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.1457,
-          "pnl_gross_pct": 0.1757,
-          "duration_minutes": 64,
-          "close_price": 79.53,
-          "created_at": "2026-12-28T16:51:46Z",
-          "closed_at": "2026-12-28T17:56:35Z",
-          "created_local": "28/12 17:51",
-          "expires_at": "2026-12-28T17:51:46Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.59 (0.74 %), TP = 49 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 80%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -3805,15 +3805,15 @@
       "label": "Force de tendance (ADX)",
       "weight": 1.0,
       "stats": {
-        "n": 2993,
+        "n": 2994,
         "tp": 865,
-        "sl": 1598,
+        "sl": 1599,
         "expired": 530,
-        "win_rate": 0.3511977263499797,
+        "win_rate": 0.3510551948051948,
         "neutral_win_rate": 0.3653,
-        "edge": -0.0141,
-        "pnl_pct": -84.1736,
-        "avg_pnl_pct": -0.0281
+        "edge": -0.0142,
+        "pnl_pct": -84.3615,
+        "avg_pnl_pct": -0.0282
       },
       "by_source": {
         "bot": {
@@ -3850,15 +3850,15 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2766,
+          "n": 2767,
           "tp": 803,
-          "sl": 1474,
+          "sl": 1475,
           "expired": 489,
-          "win_rate": 0.3526570048309179,
-          "neutral_win_rate": 0.366,
-          "edge": -0.0133,
-          "pnl_pct": -75.9226,
-          "avg_pnl_pct": -0.0274
+          "win_rate": 0.35250219490781387,
+          "neutral_win_rate": 0.3659,
+          "edge": -0.0134,
+          "pnl_pct": -76.1105,
+          "avg_pnl_pct": -0.0275
         }
       },
       "last_trades": [
@@ -3895,6 +3895,40 @@
           "expires_at": "2026-12-30T13:51:40Z",
           "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 75.92 (0.27 %), TP = 45 % du range, SL = 37 % du range, probabilité de résolution sous 1 h ≈ 52%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
           "news_context": "actualité à surveiller (score 1) : UK says it cannot support U.S. military strikes on Cuba",
+          "manual_exit": null
+        },
+        {
+          "id": "9bd5840f9c",
+          "asset": "nasdaq",
+          "asset_label": "Nasdaq 100 (NQ)",
+          "direction": "short",
+          "horizon": "24h",
+          "entry": 28104.0,
+          "take_profit": 27954.5,
+          "stop_loss": 28154.0,
+          "risk_reward": 2.99,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1879,
+          "pnl_gross_pct": -0.1779,
+          "duration_minutes": 193,
+          "close_price": 28154.0,
+          "created_at": "2026-12-29T11:16:41Z",
+          "closed_at": "2026-12-29T14:30:00Z",
+          "created_local": "29/12 12:16",
+          "expires_at": "2026-12-30T11:16:41Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 78.32 (0.28 %), TP = 53 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 50%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+          "news_context": "actualité à surveiller (score 3) : U.S. strikes on Cuba disrupted flights. What travel insurance may cover | Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets",
           "manual_exit": null
         },
         {
@@ -4108,40 +4142,6 @@
           "rationale": "Achat : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 13.09 (0.84 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 54%.",
           "news_context": "actualité à surveiller (score 3) : World stocks under pressure, dollar gains after US strike on Cuba | U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
           "manual_exit": null
-        },
-        {
-          "id": "c404d24acd",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 79.67,
-          "take_profit": 79.38,
-          "stop_loss": 79.91,
-          "risk_reward": 1.21,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.1457,
-          "pnl_gross_pct": 0.1757,
-          "duration_minutes": 64,
-          "close_price": 79.53,
-          "created_at": "2026-12-28T16:51:46Z",
-          "closed_at": "2026-12-28T17:56:35Z",
-          "created_local": "28/12 17:51",
-          "expires_at": "2026-12-28T17:51:46Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.59 (0.74 %), TP = 49 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 80%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -4150,14 +4150,14 @@
       "label": "VWAP",
       "weight": 0.75,
       "stats": {
-        "n": 2931,
+        "n": 2932,
         "tp": 851,
-        "sl": 1564,
+        "sl": 1565,
         "expired": 516,
-        "win_rate": 0.3523809523809524,
+        "win_rate": 0.3522350993377483,
         "neutral_win_rate": 0.3643,
-        "edge": -0.0119,
-        "pnl_pct": -74.0126,
+        "edge": -0.0121,
+        "pnl_pct": -74.2005,
         "avg_pnl_pct": -0.0253
       },
       "by_source": {
@@ -4195,15 +4195,15 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2706,
+          "n": 2707,
           "tp": 789,
-          "sl": 1442,
+          "sl": 1443,
           "expired": 475,
-          "win_rate": 0.3536530703720305,
-          "neutral_win_rate": 0.365,
-          "edge": -0.0113,
-          "pnl_pct": -66.378,
-          "avg_pnl_pct": -0.0245
+          "win_rate": 0.353494623655914,
+          "neutral_win_rate": 0.3649,
+          "edge": -0.0114,
+          "pnl_pct": -66.5659,
+          "avg_pnl_pct": -0.0246
         }
       },
       "last_trades": [
@@ -4240,6 +4240,40 @@
           "expires_at": "2026-12-30T13:51:40Z",
           "rationale": "Vente : tendance forte (ADX), MACD en expansion, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 75.92 (0.27 %), TP = 45 % du range, SL = 37 % du range, probabilité de résolution sous 1 h ≈ 52%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
           "news_context": "actualité à surveiller (score 1) : UK says it cannot support U.S. military strikes on Cuba",
+          "manual_exit": null
+        },
+        {
+          "id": "9bd5840f9c",
+          "asset": "nasdaq",
+          "asset_label": "Nasdaq 100 (NQ)",
+          "direction": "short",
+          "horizon": "24h",
+          "entry": 28104.0,
+          "take_profit": 27954.5,
+          "stop_loss": 28154.0,
+          "risk_reward": 2.99,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1879,
+          "pnl_gross_pct": -0.1779,
+          "duration_minutes": 193,
+          "close_price": 28154.0,
+          "created_at": "2026-12-29T11:16:41Z",
+          "closed_at": "2026-12-29T14:30:00Z",
+          "created_local": "29/12 12:16",
+          "expires_at": "2026-12-30T11:16:41Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 78.32 (0.28 %), TP = 53 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 50%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+          "news_context": "actualité à surveiller (score 3) : U.S. strikes on Cuba disrupted flights. What travel insurance may cover | Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets",
           "manual_exit": null
         },
         {
@@ -4453,40 +4487,6 @@
           "rationale": "Achat : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 13.09 (0.84 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 54%.",
           "news_context": "actualité à surveiller (score 3) : World stocks under pressure, dollar gains after US strike on Cuba | U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
           "manual_exit": null
-        },
-        {
-          "id": "c404d24acd",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 79.67,
-          "take_profit": 79.38,
-          "stop_loss": 79.91,
-          "risk_reward": 1.21,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.1457,
-          "pnl_gross_pct": 0.1757,
-          "duration_minutes": 64,
-          "close_price": 79.53,
-          "created_at": "2026-12-28T16:51:46Z",
-          "closed_at": "2026-12-28T17:56:35Z",
-          "created_local": "28/12 17:51",
-          "expires_at": "2026-12-28T17:51:46Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.59 (0.74 %), TP = 49 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 80%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -4495,14 +4495,14 @@
       "label": "RSI",
       "weight": 1.0,
       "stats": {
-        "n": 2344,
+        "n": 2345,
         "tp": 689,
-        "sl": 1261,
+        "sl": 1262,
         "expired": 394,
-        "win_rate": 0.35333333333333333,
-        "neutral_win_rate": 0.3642,
+        "win_rate": 0.3531522296258329,
+        "neutral_win_rate": 0.3641,
         "edge": -0.0109,
-        "pnl_pct": -73.281,
+        "pnl_pct": -73.4689,
         "avg_pnl_pct": -0.0313
       },
       "by_source": {
@@ -4540,14 +4540,14 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2150,
+          "n": 2151,
           "tp": 634,
-          "sl": 1158,
+          "sl": 1159,
           "expired": 358,
-          "win_rate": 0.35379464285714285,
-          "neutral_win_rate": 0.3648,
-          "edge": -0.011,
-          "pnl_pct": -65.2969,
+          "win_rate": 0.3535973229224763,
+          "neutral_win_rate": 0.3647,
+          "edge": -0.0111,
+          "pnl_pct": -65.4848,
           "avg_pnl_pct": -0.0304
         }
       },
@@ -4588,6 +4588,40 @@
           "manual_exit": null
         },
         {
+          "id": "9bd5840f9c",
+          "asset": "nasdaq",
+          "asset_label": "Nasdaq 100 (NQ)",
+          "direction": "short",
+          "horizon": "24h",
+          "entry": 28104.0,
+          "take_profit": 27954.5,
+          "stop_loss": 28154.0,
+          "risk_reward": 2.99,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.1879,
+          "pnl_gross_pct": -0.1779,
+          "duration_minutes": 193,
+          "close_price": 28154.0,
+          "created_at": "2026-12-29T11:16:41Z",
+          "closed_at": "2026-12-29T14:30:00Z",
+          "created_local": "29/12 12:16",
+          "expires_at": "2026-12-30T11:16:41Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 78.32 (0.28 %), TP = 53 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 50%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+          "news_context": "actualité à surveiller (score 3) : U.S. strikes on Cuba disrupted flights. What travel insurance may cover | Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets",
+          "manual_exit": null
+        },
+        {
           "id": "a84febccbb",
           "asset": "gold",
           "asset_label": "Or (XAU/USD)",
@@ -4797,40 +4831,6 @@
           "expires_at": "2026-12-28T22:01:51Z",
           "rationale": "Achat : tendance forte (ADX), marché meneur favorable, niveau clé favorable, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 13.09 (0.84 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 54%.",
           "news_context": "actualité à surveiller (score 3) : World stocks under pressure, dollar gains after US strike on Cuba | U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-          "manual_exit": null
-        },
-        {
-          "id": "c404d24acd",
-          "asset": "oil",
-          "asset_label": "Pétrole WTI (CL)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 79.67,
-          "take_profit": 79.38,
-          "stop_loss": 79.91,
-          "risk_reward": 1.21,
-          "confidence": "fort",
-          "score": 5.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "expired",
-          "pnl_pct": 0.1457,
-          "pnl_gross_pct": 0.1757,
-          "duration_minutes": 64,
-          "close_price": 79.53,
-          "created_at": "2026-12-28T16:51:46Z",
-          "closed_at": "2026-12-28T17:56:35Z",
-          "created_local": "28/12 17:51",
-          "expires_at": "2026-12-28T17:51:46Z",
-          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.59 (0.74 %), TP = 49 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 80%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
         }
       ]
@@ -5879,42 +5879,7 @@
       ]
     }
   ],
-  "open_signals": [
-    {
-      "id": "9bd5840f9c",
-      "asset": "nasdaq",
-      "asset_label": "Nasdaq 100 (NQ)",
-      "direction": "short",
-      "horizon": "24h",
-      "entry": 28104.0,
-      "take_profit": 27954.5,
-      "stop_loss": 28154.0,
-      "risk_reward": 2.99,
-      "confidence": "fort",
-      "score": 5.75,
-      "criteria": [
-        "adx",
-        "rsi",
-        "trend_15m",
-        "trend_1h",
-        "trend_5m",
-        "vwap"
-      ],
-      "source": "shadow",
-      "status": "open",
-      "pnl_pct": null,
-      "pnl_gross_pct": null,
-      "duration_minutes": null,
-      "close_price": null,
-      "created_at": "2026-12-29T11:16:41Z",
-      "closed_at": null,
-      "created_local": "29/12 12:16",
-      "expires_at": "2026-12-30T11:16:41Z",
-      "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 78.32 (0.28 %), TP = 53 % du range, SL = 42 % du range, probabilité de résolution sous 1 h ≈ 50%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
-      "news_context": "actualité à surveiller (score 3) : U.S. strikes on Cuba disrupted flights. What travel insurance may cover | Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets",
-      "manual_exit": null
-    }
-  ],
+  "open_signals": [],
   "recent_trades": [
     {
       "id": "1728d0a87c",
@@ -7538,7 +7503,7 @@
       "sp500, vwap : -0,13 R contre +0,03 R en global sur 301 trades éq. → poids ×0,93 sur cet actif",
       "sp500, rsi : -0,14 R contre +0,02 R en global sur 253 trades éq. → poids ×0,95 sur cet actif",
       "sp500, pdhl : -0,24 R contre +0,21 R en global sur 40 trades éq. → poids ×0,72 sur cet actif",
-      "variante « indices le matin européen » en test : 220 trades, -0,26 R net, pas meilleure que les signaux réels",
+      "variante « indices le matin européen » en test : 221 trades, -0,26 R net, pas meilleure que les signaux réels",
       "variante « horizon ~3 h » en test : 448 trades, -0,13 R net, pas meilleure que les signaux réels",
       "variante « confiance moyenne » en test : 109 trades, -0,06 R net, pas meilleure que les signaux réels"
     ],
@@ -7550,10 +7515,10 @@
       18,
       19
     ],
-    "sample": 4280,
+    "sample": 4281,
     "sample_by_source": {
       "bot": 227,
-      "shadow": 2766,
+      "shadow": 2767,
       "manual": 1,
       "backtest": 1286
     },
@@ -7658,12 +7623,12 @@
         "corr": 0.5
       },
       "sp500": {
-        "trend_5m": 0.928,
-        "trend_15m": 0.928,
-        "trend_1h": 0.928,
-        "adx": 0.928,
+        "trend_5m": 0.929,
+        "trend_15m": 0.929,
+        "trend_1h": 0.929,
+        "adx": 0.929,
         "vwap": 0.701,
-        "rsi": 0.949,
+        "rsi": 0.95,
         "macd": 1.0,
         "level": 1.0,
         "volume": 0.75,
@@ -7680,9 +7645,9 @@
           "trend_1h",
           "adx"
         ],
-        "n": 4279,
-        "n_eff": 3741.5,
-        "mean_r": 0.023,
+        "n": 4280,
+        "n_eff": 3742.5,
+        "mean_r": 0.0227,
         "margin_r": 0.0417,
         "multiplier": 1.0
       },
@@ -7690,9 +7655,9 @@
         "members": [
           "vwap"
         ],
-        "n": 3830,
-        "n_eff": 3424.4,
-        "mean_r": 0.0275,
+        "n": 3831,
+        "n_eff": 3425.4,
+        "mean_r": 0.0272,
         "margin_r": 0.044,
         "multiplier": 1.0
       },
@@ -7700,10 +7665,10 @@
         "members": [
           "rsi"
         ],
-        "n": 3387,
-        "n_eff": 2946.4,
-        "mean_r": 0.019,
-        "margin_r": 0.0471,
+        "n": 3388,
+        "n_eff": 2947.4,
+        "mean_r": 0.0186,
+        "margin_r": 0.047,
         "multiplier": 1.0
       },
       "macd": {
@@ -7774,8 +7739,8 @@
         "margin_r": 0.1714
       },
       "fantômes": {
-        "n": 2766,
-        "mean_r": 0.0335,
+        "n": 2767,
+        "mean_r": 0.0331,
         "margin_r": 0.0494
       },
       "backtest": {
@@ -7787,9 +7752,9 @@
     "variants": {
       "hors_session": {
         "label": "indices le matin européen",
-        "n": 220,
-        "mean_net_r": -0.2598,
-        "lower_r": -0.5291,
+        "n": 221,
+        "mean_net_r": -0.2634,
+        "lower_r": -0.5317,
         "promoted": false,
         "missing": 0
       },
@@ -7880,9 +7845,9 @@
     },
     "variants_z": 2.82,
     "promoted_variants": [],
-    "updated_at": "2026-12-29T14:16:29.637741+00:00",
+    "updated_at": "2026-12-29T14:41:40.826327+00:00",
     "context": {
-      "n": 4048,
+      "n": 4049,
       "features": {
         "adx": {
           "label": "force de tendance (ADX 15 min)",
@@ -7891,10 +7856,10 @@
               "label": "bas (< 27)",
               "lo": -1000000000.0,
               "hi": 27.3,
-              "n": 1346,
-              "n_eff": 1175.8,
-              "mean_r": -0.0943,
-              "margin_r": 0.0895,
+              "n": 1347,
+              "n_eff": 1176.7,
+              "mean_r": -0.0952,
+              "margin_r": 0.0894,
               "avoid": true
             },
             {
@@ -7946,10 +7911,10 @@
               "label": "haut (≥ 66)",
               "lo": 66.19,
               "hi": 1000000000.0,
-              "n": 1353,
-              "n_eff": 1169.5,
-              "mean_r": 0.0636,
-              "margin_r": 0.0994,
+              "n": 1354,
+              "n_eff": 1170.5,
+              "mean_r": 0.0627,
+              "margin_r": 0.0993,
               "avoid": false
             }
           ]
@@ -7970,21 +7935,21 @@
             {
               "label": "milieu (0,85 à 1,47)",
               "lo": 0.8528,
-              "hi": 1.4708,
+              "hi": 1.4705,
               "n": 1228,
               "n_eff": 1095.7,
-              "mean_r": -0.0088,
+              "mean_r": -0.0105,
               "margin_r": 0.1,
               "avoid": false
             },
             {
               "label": "haut (≥ 1,47)",
-              "lo": 1.4708,
+              "lo": 1.4705,
               "hi": 1000000000.0,
-              "n": 1228,
-              "n_eff": 1095.7,
-              "mean_r": 0.1569,
-              "margin_r": 0.1068,
+              "n": 1229,
+              "n_eff": 1096.7,
+              "mean_r": 0.1575,
+              "margin_r": 0.1067,
               "avoid": false
             }
           ]
@@ -8006,9 +7971,9 @@
               "label": "milieu (0,24 à 0,53)",
               "lo": 0.2354,
               "hi": 0.5295,
-              "n": 1349,
-              "n_eff": 1182.2,
-              "mean_r": 0.0014,
+              "n": 1350,
+              "n_eff": 1183.2,
+              "mean_r": 0.0005,
               "margin_r": 0.0957,
               "avoid": false
             },
@@ -8031,9 +7996,9 @@
               "label": "bas (< 1,04)",
               "lo": -1000000000.0,
               "hi": 1.044,
-              "n": 1347,
-              "n_eff": 1221.2,
-              "mean_r": -0.0364,
+              "n": 1348,
+              "n_eff": 1222.2,
+              "mean_r": -0.0372,
               "margin_r": 0.086,
               "avoid": false
             },
@@ -8065,21 +8030,21 @@
             {
               "label": "bas (< 0,96)",
               "lo": -1000000000.0,
-              "hi": 0.963,
-              "n": 1175,
-              "n_eff": 1061.0,
-              "mean_r": 0.0222,
-              "margin_r": 0.0941,
+              "hi": 0.962,
+              "n": 1168,
+              "n_eff": 1054.0,
+              "mean_r": 0.0223,
+              "margin_r": 0.0945,
               "avoid": false
             },
             {
               "label": "milieu (0,96 à 1,27)",
-              "lo": 0.963,
+              "lo": 0.962,
               "hi": 1.272,
-              "n": 1175,
-              "n_eff": 1010.1,
-              "mean_r": -0.065,
-              "margin_r": 0.0955,
+              "n": 1183,
+              "n_eff": 1018.0,
+              "mean_r": -0.0655,
+              "margin_r": 0.095,
               "avoid": false
             },
             {
@@ -8100,21 +8065,21 @@
             {
               "label": "bas (< 0,45)",
               "lo": -1000000000.0,
-              "hi": 0.4542,
-              "n": 1349,
-              "n_eff": 1178.6,
-              "mean_r": 0.0562,
+              "hi": 0.4541,
+              "n": 1347,
+              "n_eff": 1177.3,
+              "mean_r": 0.0561,
               "margin_r": 0.1008,
               "avoid": false
             },
             {
               "label": "milieu (0,45 à 0,84)",
-              "lo": 0.4542,
+              "lo": 0.4541,
               "hi": 0.8357,
-              "n": 1349,
-              "n_eff": 1202.0,
-              "mean_r": 0.0224,
-              "margin_r": 0.0923,
+              "n": 1352,
+              "n_eff": 1204.4,
+              "mean_r": 0.0217,
+              "margin_r": 0.0921,
               "avoid": false
             },
             {
@@ -8146,9 +8111,9 @@
               "label": "milieu (0,07 à 0,13)",
               "lo": 0.0737,
               "hi": 0.1275,
-              "n": 1349,
-              "n_eff": 1195.2,
-              "mean_r": 0.0903,
+              "n": 1350,
+              "n_eff": 1196.2,
+              "mean_r": 0.0893,
               "margin_r": 0.0877,
               "avoid": false
             },
@@ -8171,9 +8136,9 @@
               "label": "plus de 30 min avant l'ouverture US",
               "lo": -1000000000.0,
               "hi": -30.0,
-              "n": 1677,
-              "n_eff": 1494.0,
-              "mean_r": -0.0535,
+              "n": 1678,
+              "n_eff": 1495.0,
+              "mean_r": -0.0542,
               "margin_r": 0.0768,
               "avoid": false
             },
@@ -8216,10 +8181,10 @@
               "label": "mardi",
               "lo": 1,
               "hi": 2,
-              "n": 687,
-              "n_eff": 602.0,
-              "mean_r": -0.0954,
-              "margin_r": 0.1272,
+              "n": 688,
+              "n_eff": 603.0,
+              "mean_r": -0.097,
+              "margin_r": 0.1271,
               "avoid": false
             },
             {
@@ -8281,39 +8246,39 @@
           "lo": -1000000000.0,
           "hi": 27.3,
           "label": "force de tendance (ADX 15 min) : bas (< 27)",
-          "mean_r": -0.0943,
-          "n": 1346
+          "mean_r": -0.0952,
+          "n": 1347
         }
       ]
     },
     "exits": {
       "réels et en ombre": {
-        "n": 2763,
-        "current_net_r": -0.0634,
+        "n": 2764,
+        "current_net_r": -0.0638,
         "mfe_median": 0.845,
         "sl_reached": {
-          "0.5": 580,
+          "0.5": 581,
           "0.8": 334,
           "1.0": 233
         },
-        "n_sl": 1486,
+        "n_sl": 1487,
         "rules": {
           "0.5": {
             "net_r": -0.0611,
-            "diff_r": 0.0024,
+            "diff_r": 0.0027,
             "margin_r": 0.0305,
             "better": false
           },
           "0.8": {
-            "net_r": -0.0707,
+            "net_r": -0.0711,
             "diff_r": -0.0073,
-            "margin_r": 0.0243,
+            "margin_r": 0.0242,
             "better": false
           },
           "1.0": {
-            "net_r": -0.0739,
+            "net_r": -0.0743,
             "diff_r": -0.0105,
-            "margin_r": 0.0213,
+            "margin_r": 0.0212,
             "better": false
           }
         }
@@ -8478,10 +8443,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-29T14:36:38Z",
+    "last_scan": "2026-12-29T14:41:39Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-28T23:06:40Z",
-    "last_track": "2026-12-29T14:36:38Z",
+    "last_track": "2026-12-29T14:41:39Z",
     "last_summary_day": "2026-12-28",
     "pc_down": 1794622543,
     "pc_down_told": 1798410980,
@@ -26329,9 +26294,407 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-12-29T14:00:00Z",
+      "checked_hour": "2026-12-29T14:30:00Z",
       "n": 52,
-      "mean_r": 0.1935
+      "mean_r": 0.1935,
+      "levels": {
+        "kind": "bands",
+        "open_ts": 1798554600,
+        "open": 28091.75,
+        "prev_close": 28186.5,
+        "points": [
+          [
+            1798554900,
+            28253.8025,
+            28024.6737
+          ],
+          [
+            1798555200,
+            28308.9044,
+            27969.7571
+          ],
+          [
+            1798555500,
+            28341.2536,
+            27937.5166
+          ],
+          [
+            1798555800,
+            28368.3041,
+            27910.5571
+          ],
+          [
+            1798556100,
+            28371.4547,
+            27907.417
+          ],
+          [
+            1798556400,
+            28360.7719,
+            27918.0639
+          ],
+          [
+            1798556700,
+            28348.879,
+            27929.9169
+          ],
+          [
+            1798557000,
+            28352.8691,
+            27925.9401
+          ],
+          [
+            1798557300,
+            28346.9962,
+            27931.7933
+          ],
+          [
+            1798557600,
+            28322.0633,
+            27956.6424
+          ],
+          [
+            1798557900,
+            28338.5839,
+            27940.1773
+          ],
+          [
+            1798558200,
+            28339.3741,
+            27939.3898
+          ],
+          [
+            1798558500,
+            28347.7237,
+            27931.0683
+          ],
+          [
+            1798558800,
+            28350.2123,
+            27928.588
+          ],
+          [
+            1798559100,
+            28359.1475,
+            27919.6829
+          ],
+          [
+            1798559400,
+            28353.0723,
+            27925.7376
+          ],
+          [
+            1798559700,
+            28363.6962,
+            27915.1495
+          ],
+          [
+            1798560000,
+            28386.969,
+            27891.9549
+          ],
+          [
+            1798560300,
+            28391.8275,
+            27887.1127
+          ],
+          [
+            1798560600,
+            28392.004,
+            27886.9368
+          ],
+          [
+            1798560900,
+            28395.4516,
+            27883.5008
+          ],
+          [
+            1798561200,
+            28400.2115,
+            27878.7569
+          ],
+          [
+            1798561500,
+            28408.0744,
+            27870.9205
+          ],
+          [
+            1798561800,
+            28411.0375,
+            27867.9672
+          ],
+          [
+            1798562100,
+            28439.0368,
+            27840.0621
+          ],
+          [
+            1798562400,
+            28429.2023,
+            27849.8636
+          ],
+          [
+            1798562700,
+            28419.9828,
+            27859.0521
+          ],
+          [
+            1798563000,
+            28402.388,
+            27876.5877
+          ],
+          [
+            1798563300,
+            28401.3645,
+            27877.6078
+          ],
+          [
+            1798563600,
+            28399.2988,
+            27879.6666
+          ],
+          [
+            1798563900,
+            28410.9284,
+            27868.076
+          ],
+          [
+            1798564200,
+            28413.0589,
+            27865.9526
+          ],
+          [
+            1798564500,
+            28409.0606,
+            27869.9376
+          ],
+          [
+            1798564800,
+            28404.1678,
+            27874.8139
+          ],
+          [
+            1798565100,
+            28408.3624,
+            27870.6334
+          ],
+          [
+            1798565400,
+            28410.1218,
+            27868.88
+          ],
+          [
+            1798565700,
+            28411.6948,
+            27867.3122
+          ],
+          [
+            1798566000,
+            28409.5729,
+            27869.427
+          ],
+          [
+            1798566300,
+            28407.5652,
+            27871.4279
+          ],
+          [
+            1798566600,
+            28411.8173,
+            27867.1901
+          ],
+          [
+            1798566900,
+            28412.7885,
+            27866.2222
+          ],
+          [
+            1798567200,
+            28414.8797,
+            27864.138
+          ],
+          [
+            1798567500,
+            28414.9382,
+            27864.0798
+          ],
+          [
+            1798567800,
+            28424.2398,
+            27854.8093
+          ],
+          [
+            1798568100,
+            28435.6103,
+            27843.4771
+          ],
+          [
+            1798568400,
+            28435.47,
+            27843.6169
+          ],
+          [
+            1798568700,
+            28429.8452,
+            27849.2228
+          ],
+          [
+            1798569000,
+            28445.8458,
+            27833.276
+          ],
+          [
+            1798569300,
+            28458.1877,
+            27820.9756
+          ],
+          [
+            1798569600,
+            28451.452,
+            27827.6887
+          ],
+          [
+            1798569900,
+            28455.7206,
+            27823.4344
+          ],
+          [
+            1798570200,
+            28468.9739,
+            27810.2256
+          ],
+          [
+            1798570500,
+            28461.873,
+            27817.3027
+          ],
+          [
+            1798570800,
+            28464.9559,
+            27814.2302
+          ],
+          [
+            1798571100,
+            28456.0981,
+            27823.0582
+          ],
+          [
+            1798571400,
+            28443.4021,
+            27835.7114
+          ],
+          [
+            1798571700,
+            28443.201,
+            27835.9119
+          ],
+          [
+            1798572000,
+            28434.3981,
+            27844.6852
+          ],
+          [
+            1798572300,
+            28423.7523,
+            27855.2953
+          ],
+          [
+            1798572600,
+            28430.4619,
+            27848.6082
+          ],
+          [
+            1798572900,
+            28426.8497,
+            27852.2083
+          ],
+          [
+            1798573200,
+            28437.625,
+            27841.4691
+          ],
+          [
+            1798573500,
+            28442.7477,
+            27836.3637
+          ],
+          [
+            1798573800,
+            28438.8243,
+            27840.2739
+          ],
+          [
+            1798574100,
+            28443.9153,
+            27835.2
+          ],
+          [
+            1798574400,
+            28459.8851,
+            27819.2839
+          ],
+          [
+            1798574700,
+            28453.8221,
+            27825.3265
+          ],
+          [
+            1798575000,
+            28446.6204,
+            27832.504
+          ],
+          [
+            1798575300,
+            28445.6799,
+            27833.4414
+          ],
+          [
+            1798575600,
+            28452.7645,
+            27826.3806
+          ],
+          [
+            1798575900,
+            28456.4415,
+            27822.7159
+          ],
+          [
+            1798576200,
+            28456.1054,
+            27823.0509
+          ],
+          [
+            1798576500,
+            28447.4754,
+            27831.6518
+          ],
+          [
+            1798576800,
+            28445.9821,
+            27833.1402
+          ],
+          [
+            1798577100,
+            28439.7115,
+            27839.3897
+          ],
+          [
+            1798577400,
+            28443.0169,
+            27836.0953
+          ],
+          [
+            1798577700,
+            28463.2974,
+            27815.883
+          ],
+          [
+            1798578000,
+            28496.7016,
+            27782.5912
+          ]
+        ]
+      }
     },
     "swing_w3:bitcoin": {
       "strategy": "swing_w3",
