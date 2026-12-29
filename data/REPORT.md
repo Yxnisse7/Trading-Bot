@@ -1,6 +1,6 @@
 # Trading-Bot — rapport
 
-_Mis à jour le 29/12/2026 à 18:41 (Europe/Paris)._
+_Mis à jour le 29/12/2026 à 18:46 (Europe/Paris)._
 
 ## Vue d'ensemble
 
@@ -8,7 +8,7 @@ _Mis à jour le 29/12/2026 à 18:41 (Europe/Paris)._
 - Taux de réussite cumulé (TP / (TP+SL)) : **33%** — hasard attendu 36%, avantage **-2%**
 - P&L théorique cumulé, net des coûts estimés (somme des % par trade, sans levier) : **-8.41 %** (brut -3.77 %)
 - Signaux ouverts : **0**
-- Signaux fantômes (suivis en silence pour l'apprentissage) : **2784** clôturés, 5 ouverts, taux de réussite 35% (hasard attendu 37%)
+- Signaux fantômes (suivis en silence pour l'apprentissage) : **2786** clôturés, 3 ouverts, taux de réussite 35% (hasard attendu 37%)
 
 ## Statistiques
 
@@ -114,18 +114,18 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 
 | Segment | Trades | TP | SL | Expirés | Taux de réussite | P&L moyen |
 |---|---:|---:|---:|---:|---:|---:|
-| adx | 2784 | 814 | 1479 | 491 | 35% | -0.027 % |
-| corr | 333 | 104 | 173 | 56 | 38% | -0.003 % |
+| adx | 2786 | 814 | 1479 | 493 | 35% | -0.027 % |
+| corr | 335 | 104 | 173 | 58 | 38% | -0.003 % |
 | level | 294 | 80 | 142 | 72 | 36% | -0.050 % |
-| macd | 735 | 203 | 402 | 130 | 34% | +0.001 % |
+| macd | 736 | 203 | 402 | 131 | 34% | +0.001 % |
 | orb | 182 | 60 | 78 | 44 | 43% | +0.126 % |
 | pdhl | 332 | 109 | 160 | 63 | 41% | +0.051 % |
-| rsi | 2164 | 643 | 1162 | 359 | 36% | -0.030 % |
-| trend_15m | 2784 | 814 | 1479 | 491 | 35% | -0.027 % |
-| trend_1h | 2758 | 806 | 1467 | 485 | 35% | -0.026 % |
-| trend_5m | 2538 | 758 | 1361 | 419 | 36% | -0.023 % |
+| rsi | 2165 | 643 | 1162 | 360 | 36% | -0.030 % |
+| trend_15m | 2786 | 814 | 1479 | 493 | 35% | -0.027 % |
+| trend_1h | 2760 | 806 | 1467 | 487 | 35% | -0.026 % |
+| trend_5m | 2540 | 758 | 1361 | 421 | 36% | -0.023 % |
 | volume | 106 | 36 | 63 | 7 | 36% | -0.025 % |
-| vwap | 2724 | 800 | 1447 | 477 | 36% | -0.024 % |
+| vwap | 2726 | 800 | 1447 | 479 | 36% | -0.024 % |
 
 ### Fantômes par actif
 
@@ -134,7 +134,7 @@ Setups rejetés pour confiance insuffisante, suivis sans notification. Ils serve
 | bitcoin | 275 | 87 | 135 | 53 | 39% | -0.077 % |
 | ethereum | 239 | 69 | 130 | 40 | 35% | -0.148 % |
 | euro | 112 | 44 | 59 | 9 | 43% | -0.011 % |
-| gold | 868 | 271 | 379 | 218 | 42% | -0.010 % |
+| gold | 870 | 271 | 379 | 220 | 42% | -0.010 % |
 | nasdaq | 892 | 220 | 563 | 109 | 28% | +0.002 % |
 | oil | 230 | 74 | 115 | 41 | 39% | -0.034 % |
 | sp500 | 168 | 49 | 98 | 21 | 33% | -0.018 % |
@@ -198,7 +198,7 @@ Corrections par actif :
 - bitcoin : {'macd': 0.761, 'pdhl': 0.901}
 - ethereum : {'pdhl': 0.607}
 - nasdaq : {'pdhl': 1.5}
-- sp500 : {'trend_5m': 0.922, 'trend_15m': 0.922, 'trend_1h': 0.922, 'adx': 0.922, 'vwap': 0.696, 'rsi': 0.943, 'pdhl': 0.861}
+- sp500 : {'trend_5m': 0.921, 'trend_15m': 0.921, 'trend_1h': 0.921, 'adx': 0.921, 'vwap': 0.695, 'rsi': 0.942, 'pdhl': 0.861}
 
 | Variante testée en fantôme | Trades | Gain net moyen | Statut |
 |---|---:|---:|---|
