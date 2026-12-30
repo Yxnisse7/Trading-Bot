@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:11:28.783159+01:00",
+  "updated_at": "2026-12-30T07:16:54.256045+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2393,7 +2393,7 @@
       "avg_pnl_pct": -0.0266
     },
     "open": 0,
-    "open_shadow": 0
+    "open_shadow": 1
   },
   "by_source": {
     "bot": {
@@ -5870,7 +5870,42 @@
       ]
     }
   ],
-  "open_signals": [],
+  "open_signals": [
+    {
+      "id": "5b2910ae25",
+      "asset": "bitcoin",
+      "asset_label": "Bitcoin (BTC/USD)",
+      "direction": "long",
+      "horizon": "1h",
+      "entry": 48659.0,
+      "take_profit": 48841.0,
+      "stop_loss": 48510.0,
+      "risk_reward": 1.22,
+      "confidence": "fort",
+      "score": 5.75,
+      "criteria": [
+        "adx",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-30T06:16:42Z",
+      "closed_at": null,
+      "created_local": "30/12 07:16",
+      "expires_at": "2026-12-30T07:16:42Z",
+      "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 371.6 (0.76 %), TP = 49 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 97%.",
+      "news_context": "actualité calme sur les 2 dernières heures",
+      "manual_exit": null
+    }
+  ],
   "recent_trades": [
     {
       "id": "1728d0a87c",
@@ -8434,7 +8469,7 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-30T06:11:17Z",
+    "last_scan": "2026-12-30T06:16:42Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-29T23:06:33Z",
     "last_track": "2026-12-29T17:51:47Z",
@@ -28803,7 +28838,7 @@
       "since": "2026-10-26T12:00:00Z",
       "trades": [],
       "live": true,
-      "checked_hour": "2026-12-30T06:00:00Z",
+      "checked_hour": "2026-12-30T06:15:00Z",
       "n": 0,
       "mean_r": null
     },
