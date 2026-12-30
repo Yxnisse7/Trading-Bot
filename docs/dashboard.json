@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:16:29.944717+01:00",
+  "updated_at": "2026-12-30T14:21:49.295034+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2382,18 +2382,18 @@
       "avg_pnl_pct": -0.0369
     },
     "shadow": {
-      "n": 2802,
+      "n": 2803,
       "tp": 821,
-      "sl": 1486,
+      "sl": 1487,
       "expired": 495,
-      "win_rate": 0.3558734286952753,
+      "win_rate": 0.35571923743500866,
       "neutral_win_rate": 0.3665,
-      "edge": -0.0106,
-      "pnl_pct": -74.7259,
+      "edge": -0.0108,
+      "pnl_pct": -74.9382,
       "avg_pnl_pct": -0.0267
     },
-    "open": 0,
-    "open_shadow": 2
+    "open": 1,
+    "open_shadow": 1
   },
   "by_source": {
     "bot": {
@@ -2430,14 +2430,14 @@
       "avg_pnl_pct": 0.0
     },
     "shadow": {
-      "n": 2802,
+      "n": 2803,
       "tp": 821,
-      "sl": 1486,
+      "sl": 1487,
       "expired": 495,
-      "win_rate": 0.3558734286952753,
+      "win_rate": 0.35571923743500866,
       "neutral_win_rate": 0.3665,
-      "edge": -0.0106,
-      "pnl_pct": -74.7259,
+      "edge": -0.0108,
+      "pnl_pct": -74.9382,
       "avg_pnl_pct": -0.0267
     }
   },
@@ -2507,7 +2507,7 @@
         "pnl_pct": 1.9161,
         "avg_pnl_pct": 0.0021
       },
-      "open": 0,
+      "open": 1,
       "session_utc": [
         13,
         20
@@ -2696,15 +2696,15 @@
         "avg_pnl_pct": 0.0
       },
       "shadow": {
-        "n": 233,
+        "n": 234,
         "tp": 75,
-        "sl": 116,
+        "sl": 117,
         "expired": 42,
-        "win_rate": 0.39267015706806285,
-        "neutral_win_rate": 0.4178,
-        "edge": -0.0251,
-        "pnl_pct": -7.719,
-        "avg_pnl_pct": -0.0331
+        "win_rate": 0.390625,
+        "neutral_win_rate": 0.418,
+        "edge": -0.0274,
+        "pnl_pct": -7.9313,
+        "avg_pnl_pct": -0.0339
       },
       "open": 0,
       "session_utc": [
@@ -2770,14 +2770,14 @@
       "label": "Tendance 5 min",
       "weight": 1.0,
       "stats": {
-        "n": 2763,
+        "n": 2764,
         "tp": 822,
-        "sl": 1480,
+        "sl": 1481,
         "expired": 461,
-        "win_rate": 0.35708079930495223,
-        "neutral_win_rate": 0.3626,
-        "edge": -0.0055,
-        "pnl_pct": -64.0017,
+        "win_rate": 0.35692574902301344,
+        "neutral_win_rate": 0.3627,
+        "edge": -0.0058,
+        "pnl_pct": -64.214,
         "avg_pnl_pct": -0.0232
       },
       "by_source": {
@@ -2815,18 +2815,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2554,
+          "n": 2555,
           "tp": 764,
-          "sl": 1367,
+          "sl": 1368,
           "expired": 423,
-          "win_rate": 0.3585171281088691,
+          "win_rate": 0.35834896810506567,
           "neutral_win_rate": 0.3634,
-          "edge": -0.0049,
-          "pnl_pct": -57.627,
+          "edge": -0.0051,
+          "pnl_pct": -57.8393,
           "avg_pnl_pct": -0.0226
         }
       },
       "last_trades": [
+        {
+          "id": "e0badade6b",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 76.79,
+          "take_profit": 76.62,
+          "stop_loss": 76.93,
+          "risk_reward": 1.21,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.2123,
+          "pnl_gross_pct": -0.1823,
+          "duration_minutes": 1,
+          "close_price": 76.93,
+          "created_at": "2026-12-30T13:06:40Z",
+          "closed_at": "2026-12-30T13:08:00Z",
+          "created_local": "30/12 14:06",
+          "expires_at": "2026-12-30T14:06:40Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.45 (0.59 %), TP = 38 % du range, SL = 32 % du range, probabilité de résolution sous 1 h ≈ 95%.",
+          "news_context": "actualité à surveiller (score 1) : Stock Futures Rise Ahead of Fed Meeting Minutes",
+          "manual_exit": null
+        },
         {
           "id": "ecc4492fc5",
           "asset": "oil",
@@ -3064,39 +3098,6 @@
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 12.58 (0.35 %), TP = 45 % du range, SL = 38 % du range, probabilité de résolution sous 1 h ≈ 61%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
-        },
-        {
-          "id": "8a32723242",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 3576.3,
-          "take_profit": 3584.3,
-          "stop_loss": 3570.9,
-          "risk_reward": 1.48,
-          "confidence": "moyen",
-          "score": 4.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -0.171,
-          "pnl_gross_pct": -0.151,
-          "duration_minutes": 8,
-          "close_price": 3570.9,
-          "created_at": "2026-12-30T07:21:19Z",
-          "closed_at": "2026-12-30T07:30:00Z",
-          "created_local": "30/12 08:21",
-          "expires_at": "2026-12-30T08:21:19Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 13.40 (0.37 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 45%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -3105,15 +3106,15 @@
       "label": "Tendance 15 min",
       "weight": 1.0,
       "stats": {
-        "n": 3029,
+        "n": 3030,
         "tp": 883,
-        "sl": 1610,
+        "sl": 1611,
         "expired": 536,
-        "win_rate": 0.35419173686321703,
+        "win_rate": 0.3540497193263833,
         "neutral_win_rate": 0.3658,
-        "edge": -0.0116,
-        "pnl_pct": -82.9769,
-        "avg_pnl_pct": -0.0274
+        "edge": -0.0118,
+        "pnl_pct": -83.1892,
+        "avg_pnl_pct": -0.0275
       },
       "by_source": {
         "bot": {
@@ -3150,18 +3151,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2802,
+          "n": 2803,
           "tp": 821,
-          "sl": 1486,
+          "sl": 1487,
           "expired": 495,
-          "win_rate": 0.3558734286952753,
+          "win_rate": 0.35571923743500866,
           "neutral_win_rate": 0.3665,
-          "edge": -0.0106,
-          "pnl_pct": -74.7259,
+          "edge": -0.0108,
+          "pnl_pct": -74.9382,
           "avg_pnl_pct": -0.0267
         }
       },
       "last_trades": [
+        {
+          "id": "e0badade6b",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 76.79,
+          "take_profit": 76.62,
+          "stop_loss": 76.93,
+          "risk_reward": 1.21,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.2123,
+          "pnl_gross_pct": -0.1823,
+          "duration_minutes": 1,
+          "close_price": 76.93,
+          "created_at": "2026-12-30T13:06:40Z",
+          "closed_at": "2026-12-30T13:08:00Z",
+          "created_local": "30/12 14:06",
+          "expires_at": "2026-12-30T14:06:40Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.45 (0.59 %), TP = 38 % du range, SL = 32 % du range, probabilité de résolution sous 1 h ≈ 95%.",
+          "news_context": "actualité à surveiller (score 1) : Stock Futures Rise Ahead of Fed Meeting Minutes",
+          "manual_exit": null
+        },
         {
           "id": "ecc4492fc5",
           "asset": "oil",
@@ -3399,40 +3434,6 @@
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 12.58 (0.35 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 47%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
-        },
-        {
-          "id": "a97839313f",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 3576.7,
-          "take_profit": 3582.4,
-          "stop_loss": 3572.0,
-          "risk_reward": 1.21,
-          "confidence": "fort",
-          "score": 5.5,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_5m",
-            "volume",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -0.1905,
-          "pnl_gross_pct": -0.1705,
-          "duration_minutes": 9,
-          "close_price": 3570.6,
-          "created_at": "2026-12-30T08:11:44Z",
-          "closed_at": "2026-12-30T08:21:40Z",
-          "created_local": "30/12 09:11",
-          "expires_at": "2026-12-30T09:11:44Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 12.58 (0.35 %), TP = 45 % du range, SL = 38 % du range, probabilité de résolution sous 1 h ≈ 61%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -3441,15 +3442,15 @@
       "label": "Tendance 1 h",
       "weight": 1.0,
       "stats": {
-        "n": 2999,
+        "n": 3000,
         "tp": 875,
-        "sl": 1594,
+        "sl": 1595,
         "expired": 530,
-        "win_rate": 0.35439449169704335,
+        "win_rate": 0.354251012145749,
         "neutral_win_rate": 0.3656,
-        "edge": -0.0112,
-        "pnl_pct": -80.4559,
-        "avg_pnl_pct": -0.0268
+        "edge": -0.0113,
+        "pnl_pct": -80.6682,
+        "avg_pnl_pct": -0.0269
       },
       "by_source": {
         "bot": {
@@ -3486,18 +3487,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2772,
+          "n": 2773,
           "tp": 813,
-          "sl": 1470,
+          "sl": 1471,
           "expired": 489,
-          "win_rate": 0.35611038107752957,
+          "win_rate": 0.35595446584938706,
           "neutral_win_rate": 0.3663,
-          "edge": -0.0102,
-          "pnl_pct": -72.2049,
-          "avg_pnl_pct": -0.026
+          "edge": -0.0103,
+          "pnl_pct": -72.4172,
+          "avg_pnl_pct": -0.0261
         }
       },
       "last_trades": [
+        {
+          "id": "e0badade6b",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 76.79,
+          "take_profit": 76.62,
+          "stop_loss": 76.93,
+          "risk_reward": 1.21,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.2123,
+          "pnl_gross_pct": -0.1823,
+          "duration_minutes": 1,
+          "close_price": 76.93,
+          "created_at": "2026-12-30T13:06:40Z",
+          "closed_at": "2026-12-30T13:08:00Z",
+          "created_local": "30/12 14:06",
+          "expires_at": "2026-12-30T14:06:40Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.45 (0.59 %), TP = 38 % du range, SL = 32 % du range, probabilité de résolution sous 1 h ≈ 95%.",
+          "news_context": "actualité à surveiller (score 1) : Stock Futures Rise Ahead of Fed Meeting Minutes",
+          "manual_exit": null
+        },
         {
           "id": "ecc4492fc5",
           "asset": "oil",
@@ -3736,42 +3771,6 @@
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 15.00 (0.42 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 42%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
-        },
-        {
-          "id": "e1c05f4c75",
-          "asset": "euro",
-          "asset_label": "Euro / dollar (6E)",
-          "direction": "short",
-          "horizon": "1h",
-          "entry": 1.06535,
-          "take_profit": 1.0647,
-          "stop_loss": 1.0658,
-          "risk_reward": 1.44,
-          "confidence": "fort",
-          "score": 7.96,
-          "criteria": [
-            "adx",
-            "macd",
-            "pdhl",
-            "rsi",
-            "trend_15m",
-            "trend_1h",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -0.0522,
-          "pnl_gross_pct": -0.0422,
-          "duration_minutes": 14,
-          "close_price": 1.0658,
-          "created_at": "2026-12-30T07:02:09Z",
-          "closed_at": "2026-12-30T07:17:00Z",
-          "created_local": "30/12 08:02",
-          "expires_at": "2026-12-30T08:02:09Z",
-          "rationale": "Vente : tendance forte (ADX), MACD en expansion, cassure des extrêmes de la veille, RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.00109 (0.10 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 46%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -3780,15 +3779,15 @@
       "label": "Force de tendance (ADX)",
       "weight": 1.0,
       "stats": {
-        "n": 3029,
+        "n": 3030,
         "tp": 883,
-        "sl": 1610,
+        "sl": 1611,
         "expired": 536,
-        "win_rate": 0.35419173686321703,
+        "win_rate": 0.3540497193263833,
         "neutral_win_rate": 0.3658,
-        "edge": -0.0116,
-        "pnl_pct": -82.9769,
-        "avg_pnl_pct": -0.0274
+        "edge": -0.0118,
+        "pnl_pct": -83.1892,
+        "avg_pnl_pct": -0.0275
       },
       "by_source": {
         "bot": {
@@ -3825,18 +3824,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2802,
+          "n": 2803,
           "tp": 821,
-          "sl": 1486,
+          "sl": 1487,
           "expired": 495,
-          "win_rate": 0.3558734286952753,
+          "win_rate": 0.35571923743500866,
           "neutral_win_rate": 0.3665,
-          "edge": -0.0106,
-          "pnl_pct": -74.7259,
+          "edge": -0.0108,
+          "pnl_pct": -74.9382,
           "avg_pnl_pct": -0.0267
         }
       },
       "last_trades": [
+        {
+          "id": "e0badade6b",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 76.79,
+          "take_profit": 76.62,
+          "stop_loss": 76.93,
+          "risk_reward": 1.21,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.2123,
+          "pnl_gross_pct": -0.1823,
+          "duration_minutes": 1,
+          "close_price": 76.93,
+          "created_at": "2026-12-30T13:06:40Z",
+          "closed_at": "2026-12-30T13:08:00Z",
+          "created_local": "30/12 14:06",
+          "expires_at": "2026-12-30T14:06:40Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.45 (0.59 %), TP = 38 % du range, SL = 32 % du range, probabilité de résolution sous 1 h ≈ 95%.",
+          "news_context": "actualité à surveiller (score 1) : Stock Futures Rise Ahead of Fed Meeting Minutes",
+          "manual_exit": null
+        },
         {
           "id": "ecc4492fc5",
           "asset": "oil",
@@ -4074,40 +4107,6 @@
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 12.58 (0.35 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 47%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
-        },
-        {
-          "id": "a97839313f",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 3576.7,
-          "take_profit": 3582.4,
-          "stop_loss": 3572.0,
-          "risk_reward": 1.21,
-          "confidence": "fort",
-          "score": 5.5,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_5m",
-            "volume",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -0.1905,
-          "pnl_gross_pct": -0.1705,
-          "duration_minutes": 9,
-          "close_price": 3570.6,
-          "created_at": "2026-12-30T08:11:44Z",
-          "closed_at": "2026-12-30T08:21:40Z",
-          "created_local": "30/12 09:11",
-          "expires_at": "2026-12-30T09:11:44Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 12.58 (0.35 %), TP = 45 % du range, SL = 38 % du range, probabilité de résolution sous 1 h ≈ 61%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -4116,14 +4115,14 @@
       "label": "VWAP",
       "weight": 0.75,
       "stats": {
-        "n": 2966,
+        "n": 2967,
         "tp": 868,
-        "sl": 1576,
+        "sl": 1577,
         "expired": 522,
-        "win_rate": 0.35515548281505727,
+        "win_rate": 0.35501022494887524,
         "neutral_win_rate": 0.3648,
-        "edge": -0.0096,
-        "pnl_pct": -73.1127,
+        "edge": -0.0098,
+        "pnl_pct": -73.325,
         "avg_pnl_pct": -0.0247
       },
       "by_source": {
@@ -4161,18 +4160,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2741,
+          "n": 2742,
           "tp": 806,
-          "sl": 1454,
+          "sl": 1455,
           "expired": 481,
-          "win_rate": 0.3566371681415929,
+          "win_rate": 0.3564794338788147,
           "neutral_win_rate": 0.3655,
-          "edge": -0.0089,
-          "pnl_pct": -65.4781,
-          "avg_pnl_pct": -0.0239
+          "edge": -0.009,
+          "pnl_pct": -65.6904,
+          "avg_pnl_pct": -0.024
         }
       },
       "last_trades": [
+        {
+          "id": "e0badade6b",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 76.79,
+          "take_profit": 76.62,
+          "stop_loss": 76.93,
+          "risk_reward": 1.21,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.2123,
+          "pnl_gross_pct": -0.1823,
+          "duration_minutes": 1,
+          "close_price": 76.93,
+          "created_at": "2026-12-30T13:06:40Z",
+          "closed_at": "2026-12-30T13:08:00Z",
+          "created_local": "30/12 14:06",
+          "expires_at": "2026-12-30T14:06:40Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.45 (0.59 %), TP = 38 % du range, SL = 32 % du range, probabilité de résolution sous 1 h ≈ 95%.",
+          "news_context": "actualité à surveiller (score 1) : Stock Futures Rise Ahead of Fed Meeting Minutes",
+          "manual_exit": null
+        },
         {
           "id": "ecc4492fc5",
           "asset": "oil",
@@ -4410,39 +4443,6 @@
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 12.58 (0.35 %), TP = 45 % du range, SL = 38 % du range, probabilité de résolution sous 1 h ≈ 61%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
-        },
-        {
-          "id": "8a32723242",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 3576.3,
-          "take_profit": 3584.3,
-          "stop_loss": 3570.9,
-          "risk_reward": 1.48,
-          "confidence": "moyen",
-          "score": 4.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -0.171,
-          "pnl_gross_pct": -0.151,
-          "duration_minutes": 8,
-          "close_price": 3570.9,
-          "created_at": "2026-12-30T07:21:19Z",
-          "closed_at": "2026-12-30T07:30:00Z",
-          "created_local": "30/12 08:21",
-          "expires_at": "2026-12-30T08:21:19Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 13.40 (0.37 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 45%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
         }
       ]
     },
@@ -4451,15 +4451,15 @@
       "label": "RSI",
       "weight": 1.0,
       "stats": {
-        "n": 2373,
+        "n": 2374,
         "tp": 703,
-        "sl": 1272,
+        "sl": 1273,
         "expired": 398,
-        "win_rate": 0.3559493670886076,
+        "win_rate": 0.3557692307692308,
         "neutral_win_rate": 0.3647,
-        "edge": -0.0088,
-        "pnl_pct": -72.8073,
-        "avg_pnl_pct": -0.0307
+        "edge": -0.0089,
+        "pnl_pct": -73.0196,
+        "avg_pnl_pct": -0.0308
       },
       "by_source": {
         "bot": {
@@ -4496,18 +4496,52 @@
           "avg_pnl_pct": 0.0
         },
         "shadow": {
-          "n": 2179,
+          "n": 2180,
           "tp": 648,
-          "sl": 1169,
+          "sl": 1170,
           "expired": 362,
-          "win_rate": 0.35663181067694,
+          "win_rate": 0.3564356435643564,
           "neutral_win_rate": 0.3653,
-          "edge": -0.0087,
-          "pnl_pct": -64.8232,
-          "avg_pnl_pct": -0.0297
+          "edge": -0.0089,
+          "pnl_pct": -65.0355,
+          "avg_pnl_pct": -0.0298
         }
       },
       "last_trades": [
+        {
+          "id": "e0badade6b",
+          "asset": "oil",
+          "asset_label": "Pétrole WTI (CL)",
+          "direction": "short",
+          "horizon": "1h",
+          "entry": 76.79,
+          "take_profit": 76.62,
+          "stop_loss": 76.93,
+          "risk_reward": 1.21,
+          "confidence": "fort",
+          "score": 5.75,
+          "criteria": [
+            "adx",
+            "rsi",
+            "trend_15m",
+            "trend_1h",
+            "trend_5m",
+            "vwap"
+          ],
+          "source": "shadow",
+          "status": "sl",
+          "pnl_pct": -0.2123,
+          "pnl_gross_pct": -0.1823,
+          "duration_minutes": 1,
+          "close_price": 76.93,
+          "created_at": "2026-12-30T13:06:40Z",
+          "closed_at": "2026-12-30T13:08:00Z",
+          "created_local": "30/12 14:06",
+          "expires_at": "2026-12-30T14:06:40Z",
+          "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.45 (0.59 %), TP = 38 % du range, SL = 32 % du range, probabilité de résolution sous 1 h ≈ 95%.",
+          "news_context": "actualité à surveiller (score 1) : Stock Futures Rise Ahead of Fed Meeting Minutes",
+          "manual_exit": null
+        },
         {
           "id": "ecc4492fc5",
           "asset": "oil",
@@ -4743,39 +4777,6 @@
           "created_local": "30/12 09:11",
           "expires_at": "2026-12-30T09:11:44Z",
           "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 5 min, volume anormal, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 12.58 (0.35 %), TP = 45 % du range, SL = 38 % du range, probabilité de résolution sous 1 h ≈ 61%.",
-          "news_context": "actualité calme sur les 2 dernières heures",
-          "manual_exit": null
-        },
-        {
-          "id": "8a32723242",
-          "asset": "gold",
-          "asset_label": "Or (XAU/USD)",
-          "direction": "long",
-          "horizon": "1h",
-          "entry": 3576.3,
-          "take_profit": 3584.3,
-          "stop_loss": 3570.9,
-          "risk_reward": 1.48,
-          "confidence": "moyen",
-          "score": 4.75,
-          "criteria": [
-            "adx",
-            "rsi",
-            "trend_15m",
-            "trend_5m",
-            "vwap"
-          ],
-          "source": "shadow",
-          "status": "sl",
-          "pnl_pct": -0.171,
-          "pnl_gross_pct": -0.151,
-          "duration_minutes": 8,
-          "close_price": 3570.9,
-          "created_at": "2026-12-30T07:21:19Z",
-          "closed_at": "2026-12-30T07:30:00Z",
-          "created_local": "30/12 08:21",
-          "expires_at": "2026-12-30T08:21:19Z",
-          "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 13.40 (0.37 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 45%.",
           "news_context": "actualité calme sur les 2 dernières heures",
           "manual_exit": null
         }
@@ -5821,6 +5822,40 @@
   ],
   "open_signals": [
     {
+      "id": "5695ff6932",
+      "asset": "nasdaq",
+      "asset_label": "Nasdaq 100 (NQ)",
+      "direction": "long",
+      "horizon": "24h",
+      "entry": 28171.25,
+      "take_profit": 28292.75,
+      "stop_loss": 28130.75,
+      "risk_reward": 3.0,
+      "confidence": "fort",
+      "score": 5.75,
+      "criteria": [
+        "adx",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "bot",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-30T13:21:36Z",
+      "closed_at": null,
+      "created_local": "30/12 14:21",
+      "expires_at": "2026-12-31T13:21:36Z",
+      "rationale": "Achat : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 79.12 (0.28 %), TP = 41 % du range, SL = 34 % du range, probabilité de résolution sous 1 h ≈ 66%. Sortie élargie (essai 29) : stop 1.5 fois plus large, objectif à 3 fois le stop, au plus tard 24 h.",
+      "news_context": "actualité à surveiller (score 2) : Stock Futures Rise Ahead of Fed Meeting Minutes",
+      "manual_exit": null
+    },
+    {
       "id": "4242a7a235",
       "asset": "gold",
       "asset_label": "Or (XAU/USD)",
@@ -5851,40 +5886,6 @@
       "expires_at": "2026-12-30T14:16:14Z",
       "rationale": "Vente : tendance forte (ADX), tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 14.40 (0.41 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 40%.",
       "news_context": "actualité à surveiller (score 2) : Stock Futures Rise Ahead of Fed Meeting Minutes",
-      "manual_exit": null
-    },
-    {
-      "id": "e0badade6b",
-      "asset": "oil",
-      "asset_label": "Pétrole WTI (CL)",
-      "direction": "short",
-      "horizon": "1h",
-      "entry": 76.79,
-      "take_profit": 76.62,
-      "stop_loss": 76.93,
-      "risk_reward": 1.21,
-      "confidence": "fort",
-      "score": 5.75,
-      "criteria": [
-        "adx",
-        "rsi",
-        "trend_15m",
-        "trend_1h",
-        "trend_5m",
-        "vwap"
-      ],
-      "source": "shadow",
-      "status": "open",
-      "pnl_pct": null,
-      "pnl_gross_pct": null,
-      "duration_minutes": null,
-      "close_price": null,
-      "created_at": "2026-12-30T13:06:40Z",
-      "closed_at": null,
-      "created_local": "30/12 14:06",
-      "expires_at": "2026-12-30T14:06:40Z",
-      "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.45 (0.59 %), TP = 38 % du range, SL = 32 % du range, probabilité de résolution sous 1 h ≈ 95%.",
-      "news_context": "actualité à surveiller (score 1) : Stock Futures Rise Ahead of Fed Meeting Minutes",
       "manual_exit": null
     }
   ],
@@ -7523,10 +7524,10 @@
       18,
       19
     ],
-    "sample": 4316,
+    "sample": 4317,
     "sample_by_source": {
       "bot": 227,
-      "shadow": 2802,
+      "shadow": 2803,
       "manual": 1,
       "backtest": 1286
     },
@@ -7631,12 +7632,12 @@
         "corr": 0.5
       },
       "sp500": {
-        "trend_5m": 0.919,
-        "trend_15m": 0.919,
-        "trend_1h": 0.919,
-        "adx": 0.919,
+        "trend_5m": 0.92,
+        "trend_15m": 0.92,
+        "trend_1h": 0.92,
+        "adx": 0.92,
         "vwap": 0.695,
-        "rsi": 0.942,
+        "rsi": 0.943,
         "macd": 1.0,
         "level": 1.0,
         "volume": 0.75,
@@ -7653,9 +7654,9 @@
           "trend_1h",
           "adx"
         ],
-        "n": 4315,
-        "n_eff": 3777.5,
-        "mean_r": 0.0268,
+        "n": 4316,
+        "n_eff": 3778.5,
+        "mean_r": 0.0265,
         "margin_r": 0.0415,
         "multiplier": 1.0
       },
@@ -7663,9 +7664,9 @@
         "members": [
           "vwap"
         ],
-        "n": 3865,
-        "n_eff": 3459.4,
-        "mean_r": 0.031,
+        "n": 3866,
+        "n_eff": 3460.4,
+        "mean_r": 0.0307,
         "margin_r": 0.0438,
         "multiplier": 1.0
       },
@@ -7673,9 +7674,9 @@
         "members": [
           "rsi"
         ],
-        "n": 3416,
-        "n_eff": 2975.4,
-        "mean_r": 0.022,
+        "n": 3417,
+        "n_eff": 2976.4,
+        "mean_r": 0.0216,
         "margin_r": 0.0468,
         "multiplier": 1.0
       },
@@ -7747,8 +7748,8 @@
         "margin_r": 0.1714
       },
       "fantômes": {
-        "n": 2802,
-        "mean_r": 0.0383,
+        "n": 2803,
+        "mean_r": 0.0379,
         "margin_r": 0.0491
       },
       "backtest": {
@@ -7832,9 +7833,9 @@
       },
       "essai_oil": {
         "label": "nouvel actif : Pétrole WTI (CL)",
-        "n": 233,
-        "mean_net_r": -0.0911,
-        "lower_r": -0.3146,
+        "n": 234,
+        "mean_net_r": -0.0957,
+        "lower_r": -0.3186,
         "promoted": false,
         "missing": 0
       },
@@ -7853,9 +7854,9 @@
     },
     "variants_z": 2.82,
     "promoted_variants": [],
-    "updated_at": "2026-12-30T12:56:33.731928+00:00",
+    "updated_at": "2026-12-30T13:21:37.319842+00:00",
     "context": {
-      "n": 4084,
+      "n": 4085,
       "features": {
         "adx": {
           "label": "force de tendance (ADX 15 min)",
@@ -7874,9 +7875,9 @@
               "label": "milieu (27 à 37)",
               "lo": 27.3,
               "hi": 37.01,
-              "n": 1362,
-              "n_eff": 1198.4,
-              "mean_r": 0.0092,
+              "n": 1363,
+              "n_eff": 1199.4,
+              "mean_r": 0.0083,
               "margin_r": 0.0938,
               "avoid": false
             },
@@ -7909,9 +7910,9 @@
               "label": "milieu (59 à 66)",
               "lo": 58.91,
               "hi": 66.19,
-              "n": 1357,
-              "n_eff": 1188.4,
-              "mean_r": 0.0526,
+              "n": 1358,
+              "n_eff": 1189.4,
+              "mean_r": 0.0517,
               "margin_r": 0.0999,
               "avoid": false
             },
@@ -7954,10 +7955,10 @@
               "label": "haut (≥ 1,47)",
               "lo": 1.4739,
               "hi": 1000000000.0,
-              "n": 1240,
-              "n_eff": 1108.5,
-              "mean_r": 0.1644,
-              "margin_r": 0.1059,
+              "n": 1241,
+              "n_eff": 1109.5,
+              "mean_r": 0.1633,
+              "margin_r": 0.1058,
               "avoid": false
             }
           ]
@@ -7968,7 +7969,7 @@
             {
               "label": "bas (< 0,24)",
               "lo": -1000000000.0,
-              "hi": 0.2375,
+              "hi": 0.2374,
               "n": 1361,
               "n_eff": 1218.4,
               "mean_r": -0.0119,
@@ -7977,12 +7978,12 @@
             },
             {
               "label": "milieu (0,24 à 0,53)",
-              "lo": 0.2375,
+              "lo": 0.2374,
               "hi": 0.5305,
-              "n": 1361,
-              "n_eff": 1194.2,
-              "mean_r": 0.0172,
-              "margin_r": 0.0955,
+              "n": 1362,
+              "n_eff": 1195.2,
+              "mean_r": 0.0164,
+              "margin_r": 0.0954,
               "avoid": false
             },
             {
@@ -8004,10 +8005,10 @@
               "label": "bas (< 1,04)",
               "lo": -1000000000.0,
               "hi": 1.045,
-              "n": 1359,
-              "n_eff": 1232.2,
-              "mean_r": -0.0419,
-              "margin_r": 0.0856,
+              "n": 1360,
+              "n_eff": 1233.2,
+              "mean_r": -0.0427,
+              "margin_r": 0.0855,
               "avoid": false
             },
             {
@@ -8049,10 +8050,10 @@
               "label": "milieu (0,96 à 1,27)",
               "lo": 0.962,
               "hi": 1.271,
-              "n": 1190,
-              "n_eff": 1025.5,
-              "mean_r": -0.0689,
-              "margin_r": 0.0946,
+              "n": 1191,
+              "n_eff": 1026.5,
+              "mean_r": -0.0699,
+              "margin_r": 0.0945,
               "avoid": false
             },
             {
@@ -8084,10 +8085,10 @@
               "label": "milieu (0,45 à 0,83)",
               "lo": 0.4531,
               "hi": 0.8339,
-              "n": 1361,
-              "n_eff": 1212.7,
-              "mean_r": 0.0255,
-              "margin_r": 0.0918,
+              "n": 1362,
+              "n_eff": 1213.7,
+              "mean_r": 0.0247,
+              "margin_r": 0.0917,
               "avoid": false
             },
             {
@@ -8129,10 +8130,10 @@
               "label": "haut (≥ 0,13)",
               "lo": 0.1282,
               "hi": 1000000000.0,
-              "n": 1363,
-              "n_eff": 1172.2,
-              "mean_r": 0.0097,
-              "margin_r": 0.085,
+              "n": 1364,
+              "n_eff": 1173.2,
+              "mean_r": 0.0088,
+              "margin_r": 0.0849,
               "avoid": false
             }
           ]
@@ -8144,9 +8145,9 @@
               "label": "plus de 30 min avant l'ouverture US",
               "lo": -1000000000.0,
               "hi": -30.0,
-              "n": 1691,
-              "n_eff": 1507.9,
-              "mean_r": -0.0548,
+              "n": 1692,
+              "n_eff": 1508.8,
+              "mean_r": -0.0555,
               "margin_r": 0.0764,
               "avoid": false
             },
@@ -8199,10 +8200,10 @@
               "label": "mercredi",
               "lo": 2,
               "hi": 3,
-              "n": 752,
-              "n_eff": 670.3,
-              "mean_r": 0.0971,
-              "margin_r": 0.1374,
+              "n": 753,
+              "n_eff": 671.3,
+              "mean_r": 0.0954,
+              "margin_r": 0.1372,
               "avoid": false
             },
             {
@@ -8261,30 +8262,30 @@
     },
     "exits": {
       "réels et en ombre": {
-        "n": 2799,
-        "current_net_r": -0.0592,
+        "n": 2800,
+        "current_net_r": -0.0596,
         "mfe_median": 0.848,
         "sl_reached": {
           "0.5": 582,
           "0.8": 334,
           "1.0": 233
         },
-        "n_sl": 1498,
+        "n_sl": 1499,
         "rules": {
           "0.5": {
-            "net_r": -0.0592,
+            "net_r": -0.0595,
             "diff_r": 0.0,
-            "margin_r": 0.0303,
+            "margin_r": 0.0302,
             "better": false
           },
           "0.8": {
-            "net_r": -0.0683,
+            "net_r": -0.0687,
             "diff_r": -0.0091,
             "margin_r": 0.024,
             "better": false
           },
           "1.0": {
-            "net_r": -0.071,
+            "net_r": -0.0714,
             "diff_r": -0.0118,
             "margin_r": 0.021,
             "better": false
@@ -8451,10 +8452,10 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-30T13:16:14Z",
-    "last_scan_note": "0 signal(aux)",
+    "last_scan": "2026-12-30T13:21:36Z",
+    "last_scan_note": "1 signal(aux)",
     "last_summary": "2026-12-29T23:06:33Z",
-    "last_track": "2026-12-30T13:16:14Z",
+    "last_track": "2026-12-30T13:21:36Z",
     "last_summary_day": "2026-12-29",
     "pc_down": 1794622543,
     "pc_down_told": 1798410980,
@@ -8487,7 +8488,7 @@
     "avg_win": 14.4,
     "avg_loss": -81.08,
     "open_positions": 0,
-    "skipped": 39,
+    "skipped": 40,
     "risky": 4
   },
   "stress": {
@@ -28819,14 +28820,14 @@
           "entry_ts": 1798610700,
           "entry_at": "2026-12-30T06:05:00Z",
           "direction": "long",
-          "entry": 48806.732421875,
-          "risk": 777.470703,
-          "stop": 48029.261719,
+          "entry": 48809.46875,
+          "risk": 780.21875,
+          "stop": 48029.25,
           "status": "open",
           "reason": null,
           "exit_ts": null,
           "exit": null,
-          "last": 48582.4296875,
+          "last": 48552.6796875,
           "r_topstep": null,
           "r_bot": null,
           "notified_entry": "2026-12-30T06:21:37Z",
@@ -28835,16 +28836,16 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-12-30T13:00:00Z",
+      "checked_hour": "2026-12-30T13:15:00Z",
       "n": 28,
       "mean_r": -0.199,
       "levels": {
         "kind": "level",
         "from": 1798588800,
         "to": 1798675200,
-        "level": 48806.7324,
-        "stop": 48029.2617,
-        "range": 1554.9414
+        "level": 48809.4688,
+        "stop": 48029.25,
+        "range": 1560.4375
       }
     },
     "double7:nasdaq": {
