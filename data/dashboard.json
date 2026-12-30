@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:02:30.485867+01:00",
+  "updated_at": "2026-12-30T14:06:54.077945+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2393,7 +2393,7 @@
       "avg_pnl_pct": -0.0267
     },
     "open": 0,
-    "open_shadow": 0
+    "open_shadow": 1
   },
   "by_source": {
     "bot": {
@@ -5819,7 +5819,42 @@
       ]
     }
   ],
-  "open_signals": [],
+  "open_signals": [
+    {
+      "id": "e0badade6b",
+      "asset": "oil",
+      "asset_label": "Pétrole WTI (CL)",
+      "direction": "short",
+      "horizon": "1h",
+      "entry": 76.79,
+      "take_profit": 76.62,
+      "stop_loss": 76.93,
+      "risk_reward": 1.21,
+      "confidence": "fort",
+      "score": 5.75,
+      "criteria": [
+        "adx",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2026-12-30T13:06:40Z",
+      "closed_at": null,
+      "created_local": "30/12 14:06",
+      "expires_at": "2026-12-30T14:06:40Z",
+      "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 0.45 (0.59 %), TP = 38 % du range, SL = 32 % du range, probabilité de résolution sous 1 h ≈ 95%.",
+      "news_context": "actualité à surveiller (score 1) : Stock Futures Rise Ahead of Fed Meeting Minutes",
+      "manual_exit": null
+    }
+  ],
   "recent_trades": [
     {
       "id": "1728d0a87c",
@@ -8383,7 +8418,7 @@
     }
   },
   "state": {
-    "last_scan": "2026-12-30T13:02:16Z",
+    "last_scan": "2026-12-30T13:06:40Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2026-12-29T23:06:33Z",
     "last_track": "2026-12-30T12:56:32Z",
@@ -21279,18 +21314,13 @@
           "notified_exit": "2026-12-29T02:06:08Z"
         }
       ],
-      "checked_hour": "2026-12-30T12:00:00Z",
+      "checked_hour": "2026-12-30T13:00:00Z",
       "n": 63,
       "mean_r": 0.1061,
       "live": true,
       "levels": {
         "kind": "channel",
         "points": [
-          [
-            1798462800,
-            50301.7812,
-            47683.0312
-          ],
           [
             1798466400,
             50294.0,
@@ -21523,6 +21553,11 @@
           ],
           [
             1798632000,
+            48913.8906,
+            47649.7305
+          ],
+          [
+            1798635600,
             48913.8906,
             47649.7305
           ]
@@ -27461,7 +27496,7 @@
         }
       ],
       "live": false,
-      "checked_hour": "2026-12-30T12:00:00Z",
+      "checked_hour": "2026-12-30T13:00:00Z",
       "n": 23,
       "mean_r": 1.1262
     },
@@ -28743,7 +28778,7 @@
           "reason": null,
           "exit_ts": null,
           "exit": null,
-          "last": 48657.66015625,
+          "last": 48582.4296875,
           "r_topstep": null,
           "r_bot": null,
           "notified_entry": "2026-12-30T06:21:37Z",
@@ -28752,7 +28787,7 @@
         }
       ],
       "live": true,
-      "checked_hour": "2026-12-30T12:45:00Z",
+      "checked_hour": "2026-12-30T13:00:00Z",
       "n": 28,
       "mean_r": -0.199,
       "levels": {
