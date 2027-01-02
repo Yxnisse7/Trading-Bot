@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:16:22.630097+01:00",
+  "updated_at": "2027-01-02T01:21:50.528385+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2402,7 +2402,7 @@
       "avg_pnl_pct": -0.0267
     },
     "open": 0,
-    "open_shadow": 0
+    "open_shadow": 1
   },
   "by_source": {
     "bot": {
@@ -5845,7 +5845,43 @@
       ]
     }
   ],
-  "open_signals": [],
+  "open_signals": [
+    {
+      "id": "aa6079d937",
+      "asset": "bitcoin",
+      "asset_label": "Bitcoin (BTC/USD)",
+      "direction": "short",
+      "horizon": "1h",
+      "entry": 46860.0,
+      "take_profit": 46654.0,
+      "stop_loss": 46998.0,
+      "risk_reward": 1.49,
+      "confidence": "fort",
+      "score": 6.51,
+      "criteria": [
+        "adx",
+        "macd",
+        "pdhl",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2027-01-02T00:21:39Z",
+      "closed_at": null,
+      "created_local": "02/01 01:21",
+      "expires_at": "2027-01-02T01:21:39Z",
+      "rationale": "Vente : tendance forte (ADX), MACD en expansion, cassure des extrêmes de la veille, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 343.8 (0.73 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 99%.",
+      "news_context": "prudence post-Rapport emploi US (NFP) : critères renforcés · actualité calme sur les 2 dernières heures",
+      "manual_exit": null
+    }
+  ],
   "recent_trades": [
     {
       "id": "5695ff6932",
@@ -8407,7 +8443,7 @@
     }
   },
   "state": {
-    "last_scan": "2027-01-02T00:16:12Z",
+    "last_scan": "2027-01-02T00:21:39Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2027-01-01T23:06:31Z",
     "last_track": "2027-01-02T00:11:29Z",
@@ -29119,7 +29155,7 @@
         }
       ],
       "live": true,
-      "checked_hour": "2027-01-02T00:00:00Z",
+      "checked_hour": "2027-01-02T00:15:00Z",
       "n": 31,
       "mean_r": -0.1542,
       "levels": {
