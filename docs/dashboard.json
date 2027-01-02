@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:21:33.704681+01:00",
+  "updated_at": "2027-01-02T17:26:37.851318+01:00",
   "timezone": "Europe/Paris",
   "equity_curve": [
     {
@@ -2402,7 +2402,7 @@
       "avg_pnl_pct": -0.027
     },
     "open": 0,
-    "open_shadow": 0
+    "open_shadow": 1
   },
   "by_source": {
     "bot": {
@@ -5852,7 +5852,42 @@
       ]
     }
   ],
-  "open_signals": [],
+  "open_signals": [
+    {
+      "id": "90884159ce",
+      "asset": "ethereum",
+      "asset_label": "Ethereum (ETH/USD)",
+      "direction": "short",
+      "horizon": "1h",
+      "entry": 1487.5,
+      "take_profit": 1477.5,
+      "stop_loss": 1494.2,
+      "risk_reward": 1.49,
+      "confidence": "fort",
+      "score": 5.75,
+      "criteria": [
+        "adx",
+        "rsi",
+        "trend_15m",
+        "trend_1h",
+        "trend_5m",
+        "vwap"
+      ],
+      "source": "shadow",
+      "status": "open",
+      "pnl_pct": null,
+      "pnl_gross_pct": null,
+      "duration_minutes": null,
+      "close_price": null,
+      "created_at": "2027-01-02T16:26:29Z",
+      "closed_at": null,
+      "created_local": "02/01 17:26",
+      "expires_at": "2027-01-02T17:26:29Z",
+      "rationale": "Vente : tendance forte (ADX), RSI en momentum, tendance 15 min, tendance 1 h, tendance 5 min, prix du bon côté du VWAP. Range moyen sur 1 h ≈ 16.75 (1.13 %), TP = 60 % du range, SL = 40 % du range, probabilité de résolution sous 1 h ≈ 95%.",
+      "news_context": "actualité à surveiller (score 2) : Galaxy Digital Falls 14% as Crypto and AI Data-Center Stocks Slide; Freeport Jumps 10% on Copper Tariff",
+      "manual_exit": null
+    }
+  ],
   "recent_trades": [
     {
       "id": "5695ff6932",
@@ -8414,7 +8449,7 @@
     }
   },
   "state": {
-    "last_scan": "2027-01-02T16:21:22Z",
+    "last_scan": "2027-01-02T16:26:29Z",
     "last_scan_note": "0 signal(aux)",
     "last_summary": "2027-01-01T23:06:31Z",
     "last_track": "2027-01-02T15:46:40Z",
